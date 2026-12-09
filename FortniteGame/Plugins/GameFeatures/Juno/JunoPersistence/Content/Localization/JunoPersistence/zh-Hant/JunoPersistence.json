@@ -23,5 +23,9 @@
     "StalePlayerPersistenceHandlerErrorMessage": "完成初始化時，過時的玩家持久資料處理程序",
     "UnableToCreatePlayerPersistenceErrorMessage": "無法建立玩家持久資料處理程序",
     "InvalidPlayerPersistenceStorageErrorMessage": "無法檢索有效的玩家持久資料儲存空間"
+  },
+  "JunoSerializedStructStoreLibrary": {
+    "LoadStructure_UnresolvedOutValue": "已提供載入結構，但未指定置放該結構的位置。將一個結構連接至輸出值針腳。",
+    "SaveStructure_UnresolvedValue": "儲存結構未被給予任何可儲存的結構。將結構連接至「數值」腳位。"
   }
 }

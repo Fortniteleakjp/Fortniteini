@@ -18,6 +18,10 @@
     "LNFDropAll": "Serahkan semuanya padaku!",
     "LNFDropNOfX": "{WantItemCount} {WantItem}."
   },
+  "JunoConversationTaskNode_OfferingToNPC": {
+    "OfferXToNPC": "Tawarkan {ItemDisplayText}",
+    "OfferXToNPCMissing": "Penawaran {ItemDisplayText}"
+  },
   "JunoConversationTaskNode_RemoteCampRecruitment": {
     "JoinCamp": "Bergabung dengan Kamp"
   },
@@ -29,6 +33,9 @@
     "Finished": "Selesai!",
     "GetX": "Dapatkan {0}"
   },
+  "JunoCoreMutators": {
+    "InitialLoadingTimedOut": "Tidak dapat menyelesaikan pemuatan dunia ini. Silakan coba gabung lagi."
+  },
   "JunoGameStateComponent_GameEventStream": {
     "GameMemberAdded": "{0} <Yellow>masuk ke dunia</>",
     "GameMemberDisconnected": "{0} <Yellow>keluar dari dunia</>"
@@ -37,6 +44,16 @@
     "AddChargeCostUnits": "tambah energi",
     "ChargeCostUnits": "biaya",
     "CostFmtStr": "{CostValue} {ChargeType} {CostType}"
+  },
+  "JunoLandscapeIAD": {
+    "RequiredTerrainRecoveryFailed": "Medan yang diperlukan untuk melanjutkan bermain tidak bisa diunduh. Silakan coba lagi.",
+    "RequiredTerrainTimeout": "Medan yang diperlukan untuk lanjut bermain tidak dimuat tepat waktu. Silakan coba lagi."
+  },
+  "JunoSpeakRecruitmentRequirement": {
+    "DefaultFormatText": "(PH) Aku belum bisa bergabung dengan Desamu: {RequirementText}"
+  },
+  "JunoSpeakRelationshipQuest": {
+    "DefaultFormatText": "(PH) Kau tahu apa yang bisa membuat kita lebih dekat? {QuestText}"
   },
   "JunoSpeech": {
     "JunoSpeech_UnknownParticipant": "???",
@@ -58,7 +75,7 @@
     "ArbitratedWorldOwnerBannedUser": "Kamu telah diblokir dari dunia ini. Silakan pilih dunia lain untuk bergabung."
   },
   "UJunoGuidedBuildingInteractionComponent": {
-    "GetInteractionText": "Masuk ke Pembangunan Berpandu"
+    "GetInteractionText": "Mulai Membangun"
   },
   "UJunoPlayerBuildingComponent": {
     "MCPItemPlacedMessageDescription_ZeroLeft": "Ini dunia terakhir milik temanmu yang bisa kamu isi dengan konten milikmu untuk minggu ini.",

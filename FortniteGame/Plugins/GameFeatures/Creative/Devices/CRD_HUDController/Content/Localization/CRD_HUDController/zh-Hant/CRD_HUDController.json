@@ -449,6 +449,7 @@
     "Device_HUDController_V2_C.DisplayReticle.ShowPickaxeOnly.DisplayName": "僅顯示鎬準星",
     "Device_HUDController_V2_C.DisplayReticle.ShowNonPickaxeOnly.DisplayName": "僅顯示武器準星",
     "Device_HUDController_V2_C.OverrideTouchControlLayout.DisplayName": "覆蓋觸控控制配置",
+    "Device_HUDController_V2_C.Override Touch Control Pickup Button.DisplayName": "覆蓋觸控控制拾取按鈕",
     "Device_HUDController_V2_C.PlayerInfoWidgetOverride.DisplayName": "玩家資訊小工具覆寫",
     "EEnabledOnPhase.Pre-Game Only.DisplayName": "僅限遊戲前",
     "Device_HUDController_V2_C.Priority.DisplayName": "優先順序",

@@ -449,6 +449,7 @@
     "Device_HUDController_V2_C.DisplayReticle.ShowPickaxeOnly.DisplayName": "Nur Fadenkreuz für Spitzhacke anzeigen",
     "Device_HUDController_V2_C.DisplayReticle.ShowNonPickaxeOnly.DisplayName": "Nur Fadenkreuze für Waffen anzeigen",
     "Device_HUDController_V2_C.OverrideTouchControlLayout.DisplayName": "Touch-Steuerung-Layout überschreiben",
+    "Device_HUDController_V2_C.Override Touch Control Pickup Button.DisplayName": "Touch-Steuerung-Aufheben-Taste überschreiben",
     "Device_HUDController_V2_C.PlayerInfoWidgetOverride.DisplayName": "Spielerinfo-Widget-Überschreibung",
     "EEnabledOnPhase.Pre-Game Only.DisplayName": "Nur vor dem Spiel",
     "Device_HUDController_V2_C.Priority.DisplayName": "Priorität",

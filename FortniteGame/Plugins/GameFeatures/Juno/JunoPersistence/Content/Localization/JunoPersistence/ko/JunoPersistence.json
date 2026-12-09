@@ -23,5 +23,9 @@
     "StalePlayerPersistenceHandlerErrorMessage": "초기화 완료 시 플레이어 퍼시스턴스 핸들러가 오래되었습니다",
     "UnableToCreatePlayerPersistenceErrorMessage": "플레이어 퍼시스턴스를 생성할 수 없습니다",
     "InvalidPlayerPersistenceStorageErrorMessage": "유효하지 않은 플레이어 퍼시스턴스 스토리지를 불러올 수 없음"
+  },
+  "JunoSerializedStructStoreLibrary": {
+    "LoadStructure_UnresolvedOutValue": "구조물 불러오기에 불러온 구조물을 배치할 위치가 주어지지 않았습니다. 구조물을 Out Value 핀에 연결하세요.",
+    "SaveStructure_UnresolvedValue": "구조물 저장에 저장할 구조물이 주어지지 않았습니다. 구조물을 Value 핀에 연결하세요."
   }
 }

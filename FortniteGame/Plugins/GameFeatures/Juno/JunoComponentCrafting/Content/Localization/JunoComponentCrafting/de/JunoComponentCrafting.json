@@ -322,12 +322,12 @@
     "Sword_T1_Wood_DisplayName": "Holzschwert"
   },
   "Juno_CraftingFormulas_ComponentBased": {
-    "EC80D3D24CD2B0E4E26245A1FD66D515": "Axt",
-    "84E8FD774320CCF2D0FD0A9F26FB0059": "Armbrust",
-    "E7D3698448CC6A16DBDEE292298DE937": "Machete",
-    "59E0D16C4E56D1B6BDBDBCB25BE6F937": "Spitzhacke",
-    "B2751E9F465FC22FF4C84BA5672E55B8": "Speer",
-    "FCC36A3645FE0F6A36653E95DAF8022C": "Schwert"
+    "Axe_DisplayName": "Axt",
+    "Crossbow_DisplayName": "Armbrust",
+    "Machete_DisplayName": "Machete",
+    "Pickaxe_DisplayName": "Spitzhacke",
+    "Spear_DisplayName": "Speer",
+    "Sword_DisplayName": "Schwert"
   },
   "Juno_UpdateItemData": {
     "E71B148345D9F51ABA60BAA7715FFF8C": "Eine gewöhnliche Axt. Perfekt zum Abbauen von Bäumen – oder zur Selbstverteidigung.",

@@ -23,5 +23,9 @@
     "StalePlayerPersistenceHandlerErrorMessage": "Trình xử lý lưu trữ người chơi đã lỗi thời sau khi hoàn tất khởi tạo",
     "UnableToCreatePlayerPersistenceErrorMessage": "Không thể tạo trình xử lý lưu trữ người chơi",
     "InvalidPlayerPersistenceStorageErrorMessage": "Không thể truy xuất bộ nhớ lưu trữ dữ liệu người chơi hợp lệ"
+  },
+  "JunoSerializedStructStoreLibrary": {
+    "LoadStructure_UnresolvedOutValue": "Tính năng Tải Kiến Trúc chưa được đặt ở bất kỳ vị trí nào để đặt công trình đã tải. Kết nối một cấu trúc với chốt Giá Trị Đầu Ra.",
+    "SaveStructure_UnresolvedValue": "Không tìm thấy công trình nào để lưu công trình. Kết nối một công trình với chốt Giá Trị."
   }
 }

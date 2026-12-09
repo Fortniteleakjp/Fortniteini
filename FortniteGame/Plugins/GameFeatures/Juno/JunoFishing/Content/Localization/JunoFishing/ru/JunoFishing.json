@@ -173,16 +173,16 @@
     "BuildingActor": "Нажмите E, чтобы редактировать"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "A2C9445442E5F038D54B6A97FB364EC9": "Ведро с наживкой",
-    "87D94E184DCBBC4519702DBEA5A801BB": "Рыбный комбайн",
-    "D2621B4A4E0AEC5FD44E47A60E45F06F": "Сэндвич из летучей рыбы",
-    "822A40D6453171B61E8AFE8EF74C8DC3": "Самоцветная удочка",
-    "9936CA374CB00CC4736D218A666D99C1": "Металлическая удочка",
-    "0F527CFE45A87C860CC21E855B874CF4": "Отражающая копчёная рыба",
-    "F3D44C344E0309A00A0AF1BC5667FDC2": "Отражающее суши",
-    "00BC30D64D3FCF568CB57EA6634379E1": "Каменная удочка",
-    "B140429C4012A5ED7CBC68B7FAC85155": "Вампирское суши",
-    "313FA2A2462DD8B891D4A188D817BBC3": "Деревянная удочка"
+    "BaitBucket_T1_DisplayName": "Ведро с наживкой",
+    "FishProcessor_DisplayName": "Рыбный комбайн",
+    "SpicyFishSandwich_DisplayName": "Сэндвич из летучей рыбы",
+    "FishingRod_T4_DisplayName": "Самоцветная удочка",
+    "FishingRod_T3_DisplayName": "Металлическая удочка",
+    "SmokedFryFish_DisplayName": "Отражающая копчёная рыба",
+    "ShieldfishSushi_DisplayName": "Отражающее суши",
+    "FishingRod_T2_DisplayName": "Каменная удочка",
+    "SimpleSushi_DisplayName": "Вампирское суши",
+    "FishingRod_T1_DisplayName": "Деревянная удочка"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "Разделанная чёрно-синяя рыба-щит",

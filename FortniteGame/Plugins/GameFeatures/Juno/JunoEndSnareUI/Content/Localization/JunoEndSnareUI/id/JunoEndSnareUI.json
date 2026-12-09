@@ -1,0 +1,17 @@
+{
+  "": {
+    "F6493C1C44405991504CE2BECE15DE88": "Kamu Mengalahkan\n<Boss>Doombot</>"
+  },
+  "DT_Juno_EndSnare_POIAnnouncements": {
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_TaskDescription": "Kalahkan Doctor Doom!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_TaskDescription": "Kalahkan Pasukan Doctor Doom!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_TaskDescription": "Kalahkan Pasukan Doctor Doom!",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_TaskDescription": "Hancurkan Generator!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_POIName": "Pos Terluar Doom",
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_POIName": "Doomstadt",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_POIName": "Bor Doom FLuxstone",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_POIName": "Jammer Magitech",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_POIName": "Pengecoran Fluxstone Beracun",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_TaskDescription": "Gunakan Fluxstone Murni untuk Membangun Jammer Magitech!"
+  }
+}

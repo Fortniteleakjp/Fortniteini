@@ -322,12 +322,12 @@
     "Sword_T1_Wood_DisplayName": "Kiếm Gỗ"
   },
   "Juno_CraftingFormulas_ComponentBased": {
-    "EC80D3D24CD2B0E4E26245A1FD66D515": "Rìu",
-    "84E8FD774320CCF2D0FD0A9F26FB0059": "Nỏ",
-    "E7D3698448CC6A16DBDEE292298DE937": "Dao Rựa",
-    "59E0D16C4E56D1B6BDBDBCB25BE6F937": "Cuốc Chim",
-    "B2751E9F465FC22FF4C84BA5672E55B8": "Ngọn Giáo",
-    "FCC36A3645FE0F6A36653E95DAF8022C": "Kiếm"
+    "Axe_DisplayName": "Rìu",
+    "Crossbow_DisplayName": "Nỏ",
+    "Machete_DisplayName": "Dao Rựa",
+    "Pickaxe_DisplayName": "Cuốc Chim",
+    "Spear_DisplayName": "Ngọn Giáo",
+    "Sword_DisplayName": "Kiếm"
   },
   "Juno_UpdateItemData": {
     "E71B148345D9F51ABA60BAA7715FFF8C": "Rìu Thường. Lý tưởng cho việc thu hoạch cây để phòng thủ.",

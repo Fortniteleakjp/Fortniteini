@@ -173,16 +173,16 @@
     "BuildingActor": "Pressionar E para Editar"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "A2C9445442E5F038D54B6A97FB364EC9": "Balde de Isca",
-    "87D94E184DCBBC4519702DBEA5A801BB": "Processador de Peixe",
-    "D2621B4A4E0AEC5FD44E47A60E45F06F": "Sanduíche Peixe Voador",
-    "822A40D6453171B61E8AFE8EF74C8DC3": "Vara de Pesca de Gema",
-    "9936CA374CB00CC4736D218A666D99C1": "Vara de Pesca de Metal",
-    "0F527CFE45A87C860CC21E855B874CF4": "Peixe Defumado Refletivo",
-    "F3D44C344E0309A00A0AF1BC5667FDC2": "Sushi Refletivo",
-    "00BC30D64D3FCF568CB57EA6634379E1": "Vara de Pesca de Pedra",
-    "B140429C4012A5ED7CBC68B7FAC85155": "Sushi Vampírico",
-    "313FA2A2462DD8B891D4A188D817BBC3": "Vara de Pesca de Madeira"
+    "BaitBucket_T1_DisplayName": "Balde de Isca",
+    "FishProcessor_DisplayName": "Processador de Peixe",
+    "SpicyFishSandwich_DisplayName": "Sanduíche Peixe Voador",
+    "FishingRod_T4_DisplayName": "Vara de Pesca de Gema",
+    "FishingRod_T3_DisplayName": "Vara de Pesca de Metal",
+    "SmokedFryFish_DisplayName": "Peixe Defumado Refletivo",
+    "ShieldfishSushi_DisplayName": "Sushi Refletivo",
+    "FishingRod_T2_DisplayName": "Vara de Pesca de Pedra",
+    "SimpleSushi_DisplayName": "Sushi Vampírico",
+    "FishingRod_T1_DisplayName": "Vara de Pesca de Madeira"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "Peixescudo Preto e Azul Desconstrutor",

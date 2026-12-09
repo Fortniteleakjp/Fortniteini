@@ -1,0 +1,17 @@
+{
+  "": {
+    "F6493C1C44405991504CE2BECE15DE88": "Derrotaste al\n<Boss>doombot</>"
+  },
+  "DT_Juno_EndSnare_POIAnnouncements": {
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_TaskDescription": "¡Derrota a Doctor Doom!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_TaskDescription": "¡Derrota a las fuerzas de Doctor Doom!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_TaskDescription": "¡Derrota a las fuerzas de Doctor Doom!",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_TaskDescription": "¡Destruye los generadores!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_POIName": "Puesto de avanzada de Doom",
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_POIName": "Doomstadt",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_POIName": "Taladro de Doom con piedra de flujo",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_POIName": "Inhibidor de magitecnología",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_POIName": "Fábrica de piedra de flujo tóxica",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_TaskDescription": "¡Usa piedra de flujo refinada para construir el inhibidor de magitecnología!"
+  }
+}

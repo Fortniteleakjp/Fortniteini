@@ -7,6 +7,9 @@
     "ConvertSelectedActorsToIAsText": "[Juno] แปลง {0} เป็นวัตถุอินสแตนซ์",
     "RefreshPreviewISMCsText": "[จูโน่] รีเฟรชวัสดุตัวอย่าง {0} รายการ"
   },
+  "JunoPersistenceErrors": {
+    "TileGridUnresolvedTiles": "ไม่สามารถโหลดโลกนี้ได้"
+  },
   "JunoProceduralWorld": {
     "AttributeClash": "แอตทริบิวต์สำหรับ actor path '{0}', ชื่อแถวที่แก้ไขแล้ว '{1}'และ/หรือการเป็นตัวแทน '{2}' ขัดแย้งกับชื่อแอตทริบิวต์อื่น ๆ",
     "JunoResolveBiomeIngredients_Output": "R\"docs(เพิ่มแอตทริบิวต์ต่อไปนี้:{ActorPath} : String : เส้นทางสตริงสำหรับวัตถุให้เกิด (คัดลอกมาจากแถวตาราง){Representation} : Name : ค่า EJunoRepresentation สำหรับวิธีที่ควรสร้าง (คัดลอกมาจากแถวตาราง){RowName} : Float : ชื่อของแถวที่เลือก)docs",
@@ -15,9 +18,5 @@
     "UPCGJunoPathfindSettingsShapePin": "สร้างรูปร่างเพื่อหาทางข้าม (อาจจะเป็นภูมิประเทศ!)",
     "UnableToGetPointData": "ไม่สามารถรับข้อมูลจุดจากอินพุตได้",
     "UnableToGetSpatialData": "ไม่สามารถรับข้อมูลภูมิสารสนเทศจากอินพุตได้"
-  },
-  "PCGJunoGenerateLandscapeTexturesElement": {
-    "HeightTextureInitFailed": "ไม่สามารถดึงข้อมูลสำหรับพื้นผิวความสูงได้ การเริ่มต้นล้มเหลว",
-    "FailExtractGrassTypeOverrides": "ไม่สามารถดึงข้อมูลการตั้งค่าทับซ้อนของประเภทหญ้าได้"
   }
 }

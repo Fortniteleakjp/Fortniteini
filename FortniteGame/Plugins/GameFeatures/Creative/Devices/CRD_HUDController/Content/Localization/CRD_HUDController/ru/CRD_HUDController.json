@@ -449,6 +449,7 @@
     "Device_HUDController_V2_C.DisplayReticle.ShowPickaxeOnly.DisplayName": "Отображать только прицел кирки",
     "Device_HUDController_V2_C.DisplayReticle.ShowNonPickaxeOnly.DisplayName": "Отображать только прицел оружия",
     "Device_HUDController_V2_C.OverrideTouchControlLayout.DisplayName": "Приоритет перед настройками сенсорного управления",
+    "Device_HUDController_V2_C.Override Touch Control Pickup Button.DisplayName": "Приоритет перед настройками сенсорного управления: кнопка подбора",
     "Device_HUDController_V2_C.PlayerInfoWidgetOverride.DisplayName": "Переопределение виджета информации об игроке",
     "EEnabledOnPhase.Pre-Game Only.DisplayName": "До начала игры",
     "Device_HUDController_V2_C.Priority.DisplayName": "Приоритет",

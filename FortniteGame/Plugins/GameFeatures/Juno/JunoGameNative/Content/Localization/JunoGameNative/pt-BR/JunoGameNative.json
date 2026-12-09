@@ -18,6 +18,10 @@
     "LNFDropAll": "Me dá tudo!",
     "LNFDropNOfX": "{WantItemCount} {WantItem}."
   },
+  "JunoConversationTaskNode_OfferingToNPC": {
+    "OfferXToNPC": "Oferta {ItemDisplayText}",
+    "OfferXToNPCMissing": "Oferta {ItemDisplayText}"
+  },
   "JunoConversationTaskNode_RemoteCampRecruitment": {
     "JoinCamp": "Entrar para o Acampamento"
   },
@@ -29,6 +33,9 @@
     "Finished": "Pronto!",
     "GetX": "Obtenha {0}"
   },
+  "JunoCoreMutators": {
+    "InitialLoadingTimedOut": "Não foi possível concluir o carregamento deste mundo. Tente entrar novamente."
+  },
   "JunoGameStateComponent_GameEventStream": {
     "GameMemberAdded": "{0} <Yellow>entrou no mundo</>",
     "GameMemberDisconnected": "{0} <Yellow>saiu do mundo</>"
@@ -37,6 +44,16 @@
     "AddChargeCostUnits": "adicionar carga",
     "ChargeCostUnits": "carga",
     "CostFmtStr": "{CostValue} {ChargeType} {CostType}"
+  },
+  "JunoLandscapeIAD": {
+    "RequiredTerrainRecoveryFailed": "O terreno necessário para continuar jogando não pode ser baixado. Tente novamente.",
+    "RequiredTerrainTimeout": "O terreno necessário para continuar jogando não carregou a tempo. Tente novamente."
+  },
+  "JunoSpeakRecruitmentRequirement": {
+    "DefaultFormatText": "(PH) Ainda não posso entrar na sua Vila: {RequirementText}"
+  },
+  "JunoSpeakRelationshipQuest": {
+    "DefaultFormatText": "(PH) Você sabe o que nos deixaria mais perto? {QuestText}"
   },
   "JunoSpeech": {
     "JunoSpeech_UnknownParticipant": "???",
@@ -58,7 +75,7 @@
     "ArbitratedWorldOwnerBannedUser": "Você recebeu banimento neste mundo. Escolha outro mundo para entrar."
   },
   "UJunoGuidedBuildingInteractionComponent": {
-    "GetInteractionText": "Entrar na Construção Guiada"
+    "GetInteractionText": "Começar a Construção"
   },
   "UJunoPlayerBuildingComponent": {
     "MCPItemPlacedMessageDescription_ZeroLeft": "Este é o último mundo de colega em que você pode colocar seu próprio conteúdo nesta semana.",

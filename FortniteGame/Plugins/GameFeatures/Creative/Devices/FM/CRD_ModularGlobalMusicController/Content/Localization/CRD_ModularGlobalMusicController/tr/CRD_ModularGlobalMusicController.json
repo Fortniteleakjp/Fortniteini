@@ -1,14 +1,14 @@
 {
   "": {
-    "DDEE012947E31A3917662580FB922519": "0",
+    "5ADB0EA04250B0AD09E8448408267E00": "0",
     "DA762C1E498FAEEED9C89A91A8215157": "Tüm Patchwork cihazları için tempo ve anahtar gibi ortak ayarları tanımla. Ada başına yalnızca bir Müzik Yöneticisi yerleştirilebilir.",
-    "FBFF03364804673303F1AA8E8E8B092B": "Tüm Patchwork cihazları için tempo ve anahtar gibi ortak ayarları tanımla. Ada başına yalnızca bir Müzik Yöneticisi yerleştirilebilir.",
-    "CFDDBA7D4135D72047B95C8CF99EF755": "Örnek Cihaz",
+    "FFAF981A454FF32D13E988A837100208": "Tüm Patchwork cihazları için tempo ve anahtar gibi ortak ayarları tanımla. Ada başına yalnızca bir Müzik Yöneticisi yerleştirilebilir.",
+    "C0F4948345DDF5142EC947BD8BBB4C77": "Örnek Cihaz",
     "416DF86E40AAAC5BE2BDABAD145FEE1E": "Patchwork Global",
-    "9C0417B64497D18FCBCF56910FEE6B94": "Patchwork Müzik Yöneticisi",
+    "9A29923142F2D919FE6407ABB6CD6792": "Patchwork Müzik Yöneticisi",
     "C63C29394EB031FBFA48D1AB11F213AD": "Patchwork Müzik Yöneticisi",
-    "708C8B6C44CB965ECF3C80A308C0A427": "Zaman İşareti:",
-    "6CFD94D04ADAFBC4B058B48B9E8C0223": "Etkinleştirildiğinde, oynatma 0. ritimden başlar. Devre dışı bırakıldığında, hâlâ diğer cihazlarla etkileşime geçilebilir ve değişiklik yapılabilir fakat işlevsellikleri sınırlanır."
+    "3D6C15E8490955E04DAFAE9D80BE3876": "Zaman İşareti:",
+    "6E2D11564FD8677FF0ED8189DC6FE9A5": "Etkinleştirildiğinde, oynatma 0. ritimden başlar. Devre dışı bırakıldığında, hâlâ diğer cihazlarla etkileşime geçilebilir ve değişiklik yapılabilir fakat işlevsellikleri sınırlanır."
   },
   "Fort.Actor.Building.Defaults": {
     "OptionDefinitionContainer.LabelOverride": "Etiket"
@@ -71,7 +71,7 @@
     "Device_ModularGlobalMusicController_C.KeyMode.Description": "Diğer cihazların hangi notaların mevcut olduğunu belirlemek için kullanacağı notaların sırasını veya modunu ayarlar.",
     "Device_ModularGlobalMusicController_C.TempoValue.Description": "Müziğin hızını dakika başı vuruş cinsinden belirler.",
     "Device_ModularGlobalMusicController_C.Key.Description": "Diğer cihazların hangi notaların mevcut olduğunu belirlemek için kullanacağı ton merkezini veya anahtarını ayarlar.",
-    "6582B4FB44F1BF4C243D5AB1EAAE86D1": "Tempo",
+    "A0376676429EB7F3FB10E197D5C62C80": "Tempo",
     "Device_ModularGlobalMusicController_C.TempoIn.DisplayName": "Tempo Girişi",
     "Device_ModularGlobalMusicController_C.TimeSignatureBottomValue.Description": "Zaman işareti için en düşük değeri belirler. Vuruş başına nota uzunluğunu belirler.",
     "Device_ModularGlobalMusicController_C.TimeSignatureTopValue.Description": "Zaman işareti için en yüksek değeri belirler. Bu seçenek ölçü başına ritmi belirler.",

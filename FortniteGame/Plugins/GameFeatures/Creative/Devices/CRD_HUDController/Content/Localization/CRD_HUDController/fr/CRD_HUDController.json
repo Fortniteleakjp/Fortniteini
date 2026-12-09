@@ -449,6 +449,7 @@
     "Device_HUDController_V2_C.DisplayReticle.ShowPickaxeOnly.DisplayName": "Pioche uniquement",
     "Device_HUDController_V2_C.DisplayReticle.ShowNonPickaxeOnly.DisplayName": "Armes uniquement",
     "Device_HUDController_V2_C.OverrideTouchControlLayout.DisplayName": "Remplacer la configuration des commandes tactiles",
+    "Device_HUDController_V2_C.Override Touch Control Pickup Button.DisplayName": "Remplacer le bouton de ramassage des commandes tactiles",
     "Device_HUDController_V2_C.PlayerInfoWidgetOverride.DisplayName": "Remplacement de module des infos joueur",
     "EEnabledOnPhase.Pre-Game Only.DisplayName": "Avant-jeu",
     "Device_HUDController_V2_C.Priority.DisplayName": "Priorité",

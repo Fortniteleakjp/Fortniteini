@@ -18,6 +18,10 @@
     "LNFDropAll": "全部ちょうだい！",
     "LNFDropNOfX": "{WantItem}{WantItemCount}個。"
   },
+  "JunoConversationTaskNode_OfferingToNPC": {
+    "OfferXToNPC": "オファー{ItemDisplayText}",
+    "OfferXToNPCMissing": "オファー{ItemDisplayText}"
+  },
   "JunoConversationTaskNode_RemoteCampRecruitment": {
     "JoinCamp": "キャンプに参加する"
   },
@@ -29,6 +33,9 @@
     "Finished": "完了！",
     "GetX": "{0}を入手する"
   },
+  "JunoCoreMutators": {
+    "InitialLoadingTimedOut": "このワールドのロードを完了できません。もう一度参加してみてください。"
+  },
   "JunoGameStateComponent_GameEventStream": {
     "GameMemberAdded": "{0}<Yellow>がワールドに入りました</>",
     "GameMemberDisconnected": "{0}<Yellow>がワールドから退出しました</>"
@@ -37,6 +44,16 @@
     "AddChargeCostUnits": "チャージを追加",
     "ChargeCostUnits": "突進",
     "CostFmtStr": "{CostValue} {ChargeType} {CostType}"
+  },
+  "JunoLandscapeIAD": {
+    "RequiredTerrainRecoveryFailed": "プレイを続けるために必要な地形をダウンロードできませんでした。もう一度お試しください。",
+    "RequiredTerrainTimeout": "プレイを続けるために必要な地形が時間内にロードされませんでした。もう一度お試しください。"
+  },
+  "JunoSpeakRecruitmentRequirement": {
+    "DefaultFormatText": "(PH) まだ君の村には参加できないよ: {RequirementText}"
+  },
+  "JunoSpeakRelationshipQuest": {
+    "DefaultFormatText": "(仮)どうすればもっと仲良くなれると思う？{QuestText}"
   },
   "JunoSpeech": {
     "JunoSpeech_UnknownParticipant": "？？？",
@@ -58,7 +75,7 @@
     "ArbitratedWorldOwnerBannedUser": "このワールドから追放されました。参加する他のワールドを選択してください。"
   },
   "UJunoGuidedBuildingInteractionComponent": {
-    "GetInteractionText": "ガイド付き建築を開始"
+    "GetInteractionText": "建築を始める！"
   },
   "UJunoPlayerBuildingComponent": {
     "MCPItemPlacedMessageDescription_ZeroLeft": "フレンドのワールドに所有コンテンツを設置できるのは、今週はここで最後です。",

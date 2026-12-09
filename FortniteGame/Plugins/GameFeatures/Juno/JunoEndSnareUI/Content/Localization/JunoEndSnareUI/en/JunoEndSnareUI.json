@@ -1,0 +1,17 @@
+{
+  "": {
+    "F6493C1C44405991504CE2BECE15DE88": "You Defeated The\r\n<Boss>Doombot</>"
+  },
+  "DT_Juno_EndSnare_POIAnnouncements": {
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_TaskDescription": "Defeat Doctor Doom!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_TaskDescription": "Defeat Doctor Doom's Forces!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_TaskDescription": "Defeat Doctor Doom's Forces!",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_TaskDescription": "Destroy the Generators!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_POIName": "Doom Outpost",
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_POIName": "Doomstadt",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_POIName": "Fluxstone Doom Drill",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_POIName": "Magitech Jammer",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_POIName": "Toxic Fluxstone Foundry",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_TaskDescription": "Use Refined Fluxstone to Build the Magitech Jammer!"
+  }
+}

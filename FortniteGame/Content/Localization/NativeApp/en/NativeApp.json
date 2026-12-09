@@ -2,6 +2,9 @@
   "FORTMOBILE_HUDLAYOUTPROFILE": {
     "HUDProfileContainerSaveSlotTitle": "{0} Copy"
   },
+  "FortGameInstance": {
+    "OnDemandMapInstallFailed": "Unable to download the content required to join this match. Please check your connection and try again."
+  },
   "Fortnite": {
     "DoubleElimination": "Double Elimination",
     "Down": "Down",

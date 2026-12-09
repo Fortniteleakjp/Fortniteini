@@ -2,6 +2,9 @@
   "FORTMOBILE_HUDLAYOUTPROFILE": {
     "HUDProfileContainerSaveSlotTitle": "{0} Salinan"
   },
+  "FortGameInstance": {
+    "OnDemandMapInstallFailed": "Tidak dapat mengunduh konten yang diperlukan untuk bergabung dalam pertandingan ini. Periksa koneksimu dan coba lagi."
+  },
   "Fortnite": {
     "DoubleElimination": "Eliminasi Ganda",
     "Down": "Bawah",

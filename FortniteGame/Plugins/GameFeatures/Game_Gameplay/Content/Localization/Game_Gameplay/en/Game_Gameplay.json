@@ -1,0 +1,31 @@
+{
+  "": {
+    "845A78A643587F7A9AC0B59F5AEC2624": "AoEHealing Heal UtilityItem ",
+    "26FD88AF4CC3BF437A65D796448C3883": "Chug Splash",
+    "8D2304CF4AD1D93248DD86869B4FBE18": "GHOST",
+    "DB4440924C3BD8E9504853A2089520D4": "Go it alone in a battle to be the last one standing.",
+    "8FA40D624FC66AC9DDD4AE93871ED07C": "Hurls a grenade that knocks back all nearby players once it explodes.",
+    "44CEB385499EA6C41AB096947C53B8FC": "Hurls a grenade that knocks back all nearby players once it explodes. Goes on cooldown",
+    "2B996A7C431100A38AE0228D93687FD6": "Impulse Grenade",
+    "DCC707DB44393EDD79EA8EBA4C94CD31": "KnockGrenade UtilityItem Grenade",
+    "DF3792BF42A222A6D06078A3D3372C57": "KnockGrenade UtilityItem Grenade",
+    "47C7C1B04375BFD679BDC4AC85602D8C": "Lotus",
+    "2D71ACA84C4D74453A9B28818755AB27": "Marks enemies and chests",
+    "14C150654E0711DD12AAE18F4D74607E": "Mounted Turret",
+    "1B89114C48AE5166D25A1D92FF59E1DA": "PerfTest Empty",
+    "946CEBA7443D8EB22CF99DB9107679C8": "PerfTest Empty",
+    "8E753FE7463550065556FCA7EED96CD0": "Place the Infinity Blade for players to claim.",
+    "DCBA424E4099FEF4CFBEC88DC325BB7F": "Place the Infinity Blade for players to claim.",
+    "C094088F46C6E29A2686569186413825": "Pocket Impulse ",
+    "E48E0BE345720D5683733DB46E05A6B8": "Pocket Rift",
+    "DAE7BE734EAA6965A4EE5FA211D748FE": "Recon Scanner",
+    "BD5E1BD6429608F0AC0108A45DB28421": "Rift in a bottle! Please be careful when opening. Contents may be slightly unstable.",
+    "258A9A924491E8CCFF464BAC8E1B8931": "SHADOW",
+    "15E6EB554B6B8C29CD858EB2E16788E9": "Save the World",
+    "1C2D20E54F00A68C88CF60BCF0D46C10": "Solo",
+    "08D44386484D44A093B43692F5BB5984": "Spawns a mounted turret for players to use.",
+    "F89C9FAA42BB6262D5951384129B5018": "Sword in the Stone",
+    "D2244996472AA0E3197D9DA408C22495": "Toss to splash all nearby players. Instantly applies Health and Shields to those in splash area.",
+    "AE6385654E4A44F518460CB5608A772C": "UtilityItem Rift"
+  }
+}

@@ -322,12 +322,12 @@
     "Sword_T1_Wood_DisplayName": "木の剣"
   },
   "Juno_CraftingFormulas_ComponentBased": {
-    "EC80D3D24CD2B0E4E26245A1FD66D515": "斧",
-    "84E8FD774320CCF2D0FD0A9F26FB0059": "クロスボウ",
-    "E7D3698448CC6A16DBDEE292298DE937": "マチェーテ",
-    "59E0D16C4E56D1B6BDBDBCB25BE6F937": "ツルハシ",
-    "B2751E9F465FC22FF4C84BA5672E55B8": "槍",
-    "FCC36A3645FE0F6A36653E95DAF8022C": "剣"
+    "Axe_DisplayName": "斧",
+    "Crossbow_DisplayName": "クロスボウ",
+    "Machete_DisplayName": "マチェーテ",
+    "Pickaxe_DisplayName": "ツルハシ",
+    "Spear_DisplayName": "槍",
+    "Sword_DisplayName": "剣"
   },
   "Juno_UpdateItemData": {
     "E71B148345D9F51ABA60BAA7715FFF8C": "コモンの斧。木の伐採にも、身を守るのにもピッタリ。",

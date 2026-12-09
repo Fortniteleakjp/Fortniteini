@@ -449,6 +449,7 @@
     "Device_HUDController_V2_C.DisplayReticle.ShowPickaxeOnly.DisplayName": "Mostrar solo la retícula del pico",
     "Device_HUDController_V2_C.DisplayReticle.ShowNonPickaxeOnly.DisplayName": "Mostrar solo las retículas de armas",
     "Device_HUDController_V2_C.OverrideTouchControlLayout.DisplayName": "Anular disposición de control táctil",
+    "Device_HUDController_V2_C.Override Touch Control Pickup Button.DisplayName": "Anular botón de recogida del control táctil",
     "Device_HUDController_V2_C.PlayerInfoWidgetOverride.DisplayName": "Anular widget de información del jugador",
     "EEnabledOnPhase.Pre-Game Only.DisplayName": "Solo en fase anterior a la partida",
     "Device_HUDController_V2_C.Priority.DisplayName": "Prioridad",

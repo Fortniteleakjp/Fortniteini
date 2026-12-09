@@ -1,0 +1,14 @@
+{
+  "": {
+    "2D825DE84C8AD0CF8F718EB961C693C2": "패치워크",
+    "B11DB50E4BD6AABB7F7F9B885FDC1023": "패치워크 장치",
+    "F1E447D846C1DD86247B1983313DA29D": "패치워크 툴팁 토글",
+    "89D87C1C443E1E3C299F8F9CE3DFE89B": "패치워크 인터페이스 툴팁 켜기 및 끄기 토글",
+    "459329A245DA38FA35E2D585D7B38CFC": "툴팁"
+  },
+  "FabricSettingsUISetting": {
+    "FabricSettingsUITooltips_Description": "패치워크 장치에 툴팁을 표시합니다.",
+    "FabricSettingsUICollectionHUD_Name": "패치워크",
+    "FabricSettingsUITooltips_Name": "툴팁"
+  }
+}

@@ -173,16 +173,16 @@
     "BuildingActor": "E를 눌러 편집"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "A2C9445442E5F038D54B6A97FB364EC9": "미끼 양동이",
-    "87D94E184DCBBC4519702DBEA5A801BB": "물고기 처리 장치",
-    "D2621B4A4E0AEC5FD44E47A60E45F06F": "비행 생선 샌드위치",
-    "822A40D6453171B61E8AFE8EF74C8DC3": "보석 낚싯대",
-    "9936CA374CB00CC4736D218A666D99C1": "금속 낚싯대",
-    "0F527CFE45A87C860CC21E855B874CF4": "반사 훈제 생선",
-    "F3D44C344E0309A00A0AF1BC5667FDC2": "반사 초밥",
-    "00BC30D64D3FCF568CB57EA6634379E1": "돌 낚싯대",
-    "B140429C4012A5ED7CBC68B7FAC85155": "흡혈 초밥",
-    "313FA2A2462DD8B891D4A188D817BBC3": "나무 낚싯대"
+    "BaitBucket_T1_DisplayName": "미끼 양동이",
+    "FishProcessor_DisplayName": "물고기 처리 장치",
+    "SpicyFishSandwich_DisplayName": "비행 생선 샌드위치",
+    "FishingRod_T4_DisplayName": "보석 낚싯대",
+    "FishingRod_T3_DisplayName": "금속 낚싯대",
+    "SmokedFryFish_DisplayName": "반사 훈제 생선",
+    "ShieldfishSushi_DisplayName": "반사 초밥",
+    "FishingRod_T2_DisplayName": "돌 낚싯대",
+    "SimpleSushi_DisplayName": "흡혈 초밥",
+    "FishingRod_T1_DisplayName": "나무 낚싯대"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "검은색 및 파란색 보호막 물고기 해체",

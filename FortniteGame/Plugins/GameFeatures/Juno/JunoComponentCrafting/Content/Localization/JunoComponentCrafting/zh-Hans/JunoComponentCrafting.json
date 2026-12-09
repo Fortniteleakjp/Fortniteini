@@ -322,12 +322,12 @@
     "Sword_T1_Wood_DisplayName": "木剑"
   },
   "Juno_CraftingFormulas_ComponentBased": {
-    "EC80D3D24CD2B0E4E26245A1FD66D515": "斧",
-    "84E8FD774320CCF2D0FD0A9F26FB0059": "十字弓",
-    "E7D3698448CC6A16DBDEE292298DE937": "砍刀",
-    "59E0D16C4E56D1B6BDBDBCB25BE6F937": "镐",
-    "B2751E9F465FC22FF4C84BA5672E55B8": "矛",
-    "FCC36A3645FE0F6A36653E95DAF8022C": "剑"
+    "Axe_DisplayName": "斧",
+    "Crossbow_DisplayName": "十字弓",
+    "Machete_DisplayName": "砍刀",
+    "Pickaxe_DisplayName": "镐",
+    "Spear_DisplayName": "矛",
+    "Sword_DisplayName": "长剑"
   },
   "Juno_UpdateItemData": {
     "E71B148345D9F51ABA60BAA7715FFF8C": "普通斧头。可以用来砍树，也可以用来自卫。",

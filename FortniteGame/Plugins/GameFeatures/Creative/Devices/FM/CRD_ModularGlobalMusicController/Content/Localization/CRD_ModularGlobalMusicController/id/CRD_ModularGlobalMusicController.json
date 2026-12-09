@@ -1,14 +1,14 @@
 {
   "": {
-    "DDEE012947E31A3917662580FB922519": "0",
+    "5ADB0EA04250B0AD09E8448408267E00": "0",
     "DA762C1E498FAEEED9C89A91A8215157": "Menentukan pengaturan bersama seperti tempo dan kunci untuk semua perangkat Patchwork. Hanya boleh ada satu Manajer Musik di setiap pulau.",
-    "FBFF03364804673303F1AA8E8E8B092B": "Menentukan pengaturan bersama seperti tempo dan kunci untuk semua perangkat Patchwork. Hanya boleh ada satu Music Manager di setiap pulau.",
-    "CFDDBA7D4135D72047B95C8CF99EF755": "Perangkat Contoh",
+    "FFAF981A454FF32D13E988A837100208": "Menentukan pengaturan bersama seperti tempo dan kunci untuk semua perangkat Patchwork. Hanya boleh ada satu Manajer Musik di setiap pulau.",
+    "C0F4948345DDF5142EC947BD8BBB4C77": "Perangkat Contoh",
     "416DF86E40AAAC5BE2BDABAD145FEE1E": "Global Patchwork",
-    "9C0417B64497D18FCBCF56910FEE6B94": "Patchwork Music Manager",
+    "9A29923142F2D919FE6407ABB6CD6792": "Manajer Musik Patchwork",
     "C63C29394EB031FBFA48D1AB11F213AD": "Manajer Musik Patchwork",
-    "708C8B6C44CB965ECF3C80A308C0A427": "Tanda Birama:",
-    "6CFD94D04ADAFBC4B058B48B9E8C0223": "Jika diaktifkan, pemutaran akan dimulai dari ketukan 0. Jika dinonaktifkan, perangkat lain tetap bisa diajak berinteraksi dan dimodifikasi, tetapi fungsionalitasnya akan terbatas."
+    "3D6C15E8490955E04DAFAE9D80BE3876": "Tanda Birama:",
+    "6E2D11564FD8677FF0ED8189DC6FE9A5": "Jika diaktifkan, pemutaran akan dimulai dari ketukan 0. Jika dinonaktifkan, perangkat lain tetap bisa diajak berinteraksi dan dimodifikasi, tetapi fungsionalitasnya akan terbatas."
   },
   "Fort.Actor.Building.Defaults": {
     "OptionDefinitionContainer.LabelOverride": "Label"
@@ -71,7 +71,7 @@
     "Device_ModularGlobalMusicController_C.KeyMode.Description": "Mengatur urutan not, atau modus, yang akan digunakan perangkat lain untuk menentukan not mana saja yang tersedia.",
     "Device_ModularGlobalMusicController_C.TempoValue.Description": "Mengatur kecepatan musik dalam satuan ketukan per menit.",
     "Device_ModularGlobalMusicController_C.Key.Description": "Mengatur pusat nada, atau kunci, yang akan digunakan perangkat lain untuk menentukan not mana yang tersedia.",
-    "6582B4FB44F1BF4C243D5AB1EAAE86D1": "Tempo",
+    "A0376676429EB7F3FB10E197D5C62C80": "Tempo",
     "Device_ModularGlobalMusicController_C.TempoIn.DisplayName": "Input Tempo",
     "Device_ModularGlobalMusicController_C.TimeSignatureBottomValue.Description": "Nilai paling bawah untuk birama. Opsi ini akan mengatur panjang not per ketukan.",
     "Device_ModularGlobalMusicController_C.TimeSignatureTopValue.Description": "Nilai atas untuk tanda birama. Nilai ini mengatur ketukan per birama.",

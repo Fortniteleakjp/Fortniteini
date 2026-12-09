@@ -23,5 +23,9 @@
     "StalePlayerPersistenceHandlerErrorMessage": "Gestionnaire de la persistance du joueur obsolète une fois l'initialisation terminée.",
     "UnableToCreatePlayerPersistenceErrorMessage": "Impossible de créer un gestionnaire de persistance du joueur.",
     "InvalidPlayerPersistenceStorageErrorMessage": "Impossible de récupérer le rangement persistant du joueur"
+  },
+  "JunoSerializedStructStoreLibrary": {
+    "LoadStructure_UnresolvedOutValue": "Aucun emplacement pour charger la structure. Connectez une structure à l'emplacement Out Value.",
+    "SaveStructure_UnresolvedValue": "L'option de sauvegarde des structures n'a reçu aucune structure à sauvegarder. Connectez une structure à la broche Value."
   }
 }

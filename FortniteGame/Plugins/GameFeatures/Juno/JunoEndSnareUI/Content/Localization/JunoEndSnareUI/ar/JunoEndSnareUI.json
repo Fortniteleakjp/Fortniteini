@@ -1,0 +1,17 @@
+{
+  "": {
+    "F6493C1C44405991504CE2BECE15DE88": "لقد هزمت\r\n<Boss>روبوت دوم</>"
+  },
+  "DT_Juno_EndSnare_POIAnnouncements": {
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_TaskDescription": "اهزم دكتور دوم!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_TaskDescription": "اهزم قوات دكتور دوم!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_TaskDescription": "اهزم قوات دكتور دوم!",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_TaskDescription": "دمّر المولدات!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_POIName": "قاعدة دوم",
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_POIName": "بلدة دوم",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_POIName": "مثقاب أحجار تدفق دوم",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_POIName": "جهاز تشويش سحري",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_POIName": "مصهر أحجار التدفق السامة",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_TaskDescription": "استخدم حجر التدفق المصقول لبناء جهاز تشويش سحري!"
+  }
+}

@@ -23,5 +23,9 @@
     "StalePlayerPersistenceHandlerErrorMessage": "معالج بيانات استمرارية لاعب غير مُحدثة عند اكتمال البدء",
     "UnableToCreatePlayerPersistenceErrorMessage": "تعذر إنشاء معالج بيانات استمرارية اللاعب",
     "InvalidPlayerPersistenceStorageErrorMessage": "يتعذر استرجاع مساحة تخزين صالحة لبيانات استمرارية اللاعب"
+  },
+  "JunoSerializedStructStoreLibrary": {
+    "LoadStructure_UnresolvedOutValue": "لم يتم تحديد موقع لوضع الهيكل الذي تم تحميله. وصّل هيكلًا بدبوس قيمة الإخراج.",
+    "SaveStructure_UnresolvedValue": "لم يتم تزويد \"حفظ الهيكل\" بأي هيكل لحفظه. وصّل هيكلًا بدبوس القيمة."
   }
 }

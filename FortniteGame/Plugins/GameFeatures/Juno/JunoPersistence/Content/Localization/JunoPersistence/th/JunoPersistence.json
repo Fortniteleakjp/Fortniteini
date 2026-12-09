@@ -23,5 +23,9 @@
     "StalePlayerPersistenceHandlerErrorMessage": "ตัวจัดการมีตัวตยของผู้เล่นที่ล้าสมัยเมื่อเริ่มต้นเสร็จสิ้น",
     "UnableToCreatePlayerPersistenceErrorMessage": "ไม่สามารถสร้างตัวจัดการข้อมูลคงทนของผู้เล่น",
     "InvalidPlayerPersistenceStorageErrorMessage": "ไม่สามารถเรียกข้อมูลคงทนของผู้เล่นที่ถูกต้องได้"
+  },
+  "JunoSerializedStructStoreLibrary": {
+    "LoadStructure_UnresolvedOutValue": "โหลดโครงสร้างไม่ได้ เนื่องจากไม่มีที่ให้วางโครงสร้างที่จะโหลด เชื่อมต่อโครงสร้างเข้ากับ Value Pin เอาต์พุต",
+    "SaveStructure_UnresolvedValue": "บันทึกโครงสร้างไม่ได้ระบุโครงสร้างที่จะบันทึก เชื่อมต่อโครงสร้างกับ Value Pin"
   }
 }

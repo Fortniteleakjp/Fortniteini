@@ -15,18 +15,18 @@
     "1698974C46A90E20604D21BB850149FE": "スパイアの怒り IV",
     "96F30C124D97236C1039428F0ED3FB2C": "スパイアの怒り IV",
     "9AF379BD41AED1FFBDBC898B76D03198": "とてもイン\"スパイア\"されるものだ。",
-    "BD73B5584E28FBB049C627BCB4B934BA": "<EmphA>堕落のクリスタル</>と<EmphA>宝石切断機</>が必要だ。",
-    "19CC8E6C4A0EBC05523D13B480BC3BFA": "クラフト素材"
+    "856B4B334902DB15EEAD08B0643739F6": "<EmphA>堕落のクリスタル</>と<EmphA>宝石切断機</>が必要だ。",
+    "697CCDBD4BC50B13AE3E1989E2FD4D7B": "クラフト素材"
   },
   "Juno_GameplayItemCraftingFormulas_CutCorruptedCrystalMaterial": {
     "CutCorruptedCrystal_DisplayName": "カットした堕落のクリスタル",
     "EssenceOfSpireWrathIV_DisplayName": "スパイアの怒り IV"
   },
   "Juno_GameplayItemToTagMapping": {
-    "A623134E47F36B4867D2559117996AF6": "カットした堕落のクリスタル"
+    "E785F1724CBBC79ED068FD8877E1DFE9": "カットした堕落のクリスタル"
   },
   "Juno_UpdateItemData": {
-    "89238479458E64E9C358C986EFA5832A": "怖いほど鋭い。",
-    "6BA4926A4017F26CA4BA1E9607643091": "軽量な武器のクラフトに使用する。堕落のクリスタルを加工したもの。"
+    "0EFC9DC34B4DE777AC4EF1A37EAAA450": "クラフト用の素材。堕落のクリスタルを加工したもの。",
+    "BA5AA6814B4BEA88B27138B6B6D05DC2": "怖いほど鋭い。"
   }
 }

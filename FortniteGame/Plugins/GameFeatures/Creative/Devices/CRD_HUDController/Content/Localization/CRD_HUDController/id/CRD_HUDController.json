@@ -449,6 +449,7 @@
     "Device_HUDController_V2_C.DisplayReticle.ShowPickaxeOnly.DisplayName": "Perlihatkan Retikel Beliung Saja",
     "Device_HUDController_V2_C.DisplayReticle.ShowNonPickaxeOnly.DisplayName": "Perlihatkan Retikel Senjata Saja",
     "Device_HUDController_V2_C.OverrideTouchControlLayout.DisplayName": "Ganti Tata Letak Kontrol Sentuh",
+    "Device_HUDController_V2_C.Override Touch Control Pickup Button.DisplayName": "Ganti Pengaturan Tombol Ambil pada Kontrol Sentuh",
     "Device_HUDController_V2_C.PlayerInfoWidgetOverride.DisplayName": "Penimpaan Widget Info Pemain",
     "EEnabledOnPhase.Pre-Game Only.DisplayName": "Khusus Pra-Game",
     "Device_HUDController_V2_C.Priority.DisplayName": "Prioritas",

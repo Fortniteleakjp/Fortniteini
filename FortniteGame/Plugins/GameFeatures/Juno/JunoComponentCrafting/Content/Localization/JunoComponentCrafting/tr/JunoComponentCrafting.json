@@ -322,12 +322,12 @@
     "Sword_T1_Wood_DisplayName": "Ahşap Kılıç"
   },
   "Juno_CraftingFormulas_ComponentBased": {
-    "EC80D3D24CD2B0E4E26245A1FD66D515": "Balta",
-    "84E8FD774320CCF2D0FD0A9F26FB0059": "Arbalet",
-    "E7D3698448CC6A16DBDEE292298DE937": "Pala",
-    "59E0D16C4E56D1B6BDBDBCB25BE6F937": "Kazma",
-    "B2751E9F465FC22FF4C84BA5672E55B8": "Mızrak",
-    "FCC36A3645FE0F6A36653E95DAF8022C": "Kılıç"
+    "Axe_DisplayName": "Balta",
+    "Crossbow_DisplayName": "Arbalet",
+    "Machete_DisplayName": "Pala",
+    "Pickaxe_DisplayName": "Kazma",
+    "Spear_DisplayName": "Mızrak",
+    "Sword_DisplayName": "Kılıç"
   },
   "Juno_UpdateItemData": {
     "E71B148345D9F51ABA60BAA7715FFF8C": "Bir Yaygın Balta. Ağaç kesmek ya da kendini korumak için birebir.",

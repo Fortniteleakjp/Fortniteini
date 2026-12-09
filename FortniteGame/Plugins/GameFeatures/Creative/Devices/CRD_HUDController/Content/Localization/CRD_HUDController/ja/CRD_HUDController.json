@@ -449,6 +449,7 @@
     "Device_HUDController_V2_C.DisplayReticle.ShowPickaxeOnly.DisplayName": "ツルハシのレティクルのみ表示",
     "Device_HUDController_V2_C.DisplayReticle.ShowNonPickaxeOnly.DisplayName": "武器のレティクルのみ表示",
     "Device_HUDController_V2_C.OverrideTouchControlLayout.DisplayName": "タッチ操作のレイアウトを上書き",
+    "Device_HUDController_V2_C.Override Touch Control Pickup Button.DisplayName": "タッチコントロール応答ボタンを上書き",
     "Device_HUDController_V2_C.PlayerInfoWidgetOverride.DisplayName": "プレイヤー情報ウィジェットのオーバーライド",
     "EEnabledOnPhase.Pre-Game Only.DisplayName": "ゲーム前のみ",
     "Device_HUDController_V2_C.Priority.DisplayName": "優先度",

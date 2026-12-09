@@ -449,6 +449,7 @@
     "Device_HUDController_V2_C.DisplayReticle.ShowPickaxeOnly.DisplayName": "Yalnızca Kazma Nişan Noktasını Göster",
     "Device_HUDController_V2_C.DisplayReticle.ShowNonPickaxeOnly.DisplayName": "Yalnızca Silah Nişan Noktalarını Göster",
     "Device_HUDController_V2_C.OverrideTouchControlLayout.DisplayName": "Dokunmatik Kontrol Düzenini Geçersiz Kıl",
+    "Device_HUDController_V2_C.Override Touch Control Pickup Button.DisplayName": "Dokunmatik Kontrol Toplama Düğmesini Geçersiz Kıl",
     "Device_HUDController_V2_C.PlayerInfoWidgetOverride.DisplayName": "Oyuncu Bilgisi Aracını Geçersiz Kıl",
     "EEnabledOnPhase.Pre-Game Only.DisplayName": "Sadece Oyun Öncesi",
     "Device_HUDController_V2_C.Priority.DisplayName": "Öncelik",

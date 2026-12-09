@@ -15,18 +15,18 @@
     "1698974C46A90E20604D21BB850149FE": "Courroux du mégalithe IV",
     "96F30C124D97236C1039428F0ED3FB2C": "Courroux du mégalithe IV",
     "9AF379BD41AED1FFBDBC898B76D03198": "Méga pratique contre les mégalithes.",
-    "BD73B5584E28FBB049C627BCB4B934BA": "Vous aurez besoin d'un <EmphA>cristal corrompu</> et d'un <EmphA>tailleur de gemmes</>.",
-    "19CC8E6C4A0EBC05523D13B480BC3BFA": "ressource de fabrication"
+    "856B4B334902DB15EEAD08B0643739F6": "Vous aurez besoin d'un <EmphA>cristal corrompu</> et d'un <EmphA>tailleur de gemmes</>.",
+    "697CCDBD4BC50B13AE3E1989E2FD4D7B": "ressource de fabrication"
   },
   "Juno_GameplayItemCraftingFormulas_CutCorruptedCrystalMaterial": {
     "CutCorruptedCrystal_DisplayName": "Cristal corrompu taillé",
     "EssenceOfSpireWrathIV_DisplayName": "Courroux du mégalithe IV"
   },
   "Juno_GameplayItemToTagMapping": {
-    "A623134E47F36B4867D2559117996AF6": "Cristal corrompu taillé"
+    "E785F1724CBBC79ED068FD8877E1DFE9": "Cristal corrompu taillé"
   },
   "Juno_UpdateItemData": {
-    "89238479458E64E9C358C986EFA5832A": "Comme la lame d'un rasoir.",
-    "6BA4926A4017F26CA4BA1E9607643091": "Sert à fabriquer des armes légères. Taillé à partir d'un cristal corrompu."
+    "0EFC9DC34B4DE777AC4EF1A37EAAA450": "Sert à la fabrication. Taillé à partir d'un cristal corrompu.",
+    "BA5AA6814B4BEA88B27138B6B6D05DC2": "Comme la lame d'un rasoir."
   }
 }

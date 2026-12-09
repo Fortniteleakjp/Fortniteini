@@ -322,12 +322,12 @@
     "Sword_T1_Wood_DisplayName": "Espada de Madeira"
   },
   "Juno_CraftingFormulas_ComponentBased": {
-    "EC80D3D24CD2B0E4E26245A1FD66D515": "Machado",
-    "84E8FD774320CCF2D0FD0A9F26FB0059": "Balestra",
-    "E7D3698448CC6A16DBDEE292298DE937": "Facão",
-    "59E0D16C4E56D1B6BDBDBCB25BE6F937": "Picareta",
-    "B2751E9F465FC22FF4C84BA5672E55B8": "Lança",
-    "FCC36A3645FE0F6A36653E95DAF8022C": "Espada"
+    "Axe_DisplayName": "Machado",
+    "Crossbow_DisplayName": "Balestra",
+    "Machete_DisplayName": "Facão",
+    "Pickaxe_DisplayName": "Picareta",
+    "Spear_DisplayName": "Lança",
+    "Sword_DisplayName": "Espada"
   },
   "Juno_UpdateItemData": {
     "E71B148345D9F51ABA60BAA7715FFF8C": "Machado Comum. Perfeito para cortar madeira das árvores e se defender.",

@@ -1,14 +1,14 @@
 {
   "": {
-    "DDEE012947E31A3917662580FB922519": "0",
+    "5ADB0EA04250B0AD09E8448408267E00": "0",
     "DA762C1E498FAEEED9C89A91A8215157": "모든 패치워크 장치에 사용되는 템포, 키 등의 설정을 지정합니다. 섬 하나당 하나의 음악 관리 장치만 배치할 수 있습니다.",
-    "FBFF03364804673303F1AA8E8E8B092B": "모든 패치워크 장치에 사용되는 템포, 키 등의 설정을 지정합니다. 섬 하나당 하나의 음악 관리 장치만 배치할 수 있습니다.",
-    "CFDDBA7D4135D72047B95C8CF99EF755": "예시 장치",
+    "FFAF981A454FF32D13E988A837100208": "모든 패치워크 장치에 사용되는 템포, 키 등의 설정을 지정합니다. 섬 하나당 하나의 음악 관리 장치만 배치할 수 있습니다.",
+    "C0F4948345DDF5142EC947BD8BBB4C77": "예시 장치",
     "416DF86E40AAAC5BE2BDABAD145FEE1E": "패치워크 글로벌",
-    "9C0417B64497D18FCBCF56910FEE6B94": "패치워크 음악 관리 장치",
+    "9A29923142F2D919FE6407ABB6CD6792": "패치워크 음악 관리 장치",
     "C63C29394EB031FBFA48D1AB11F213AD": "패치워크 음악 관리 장치",
-    "708C8B6C44CB965ECF3C80A308C0A427": "타임 시그니처:",
-    "6CFD94D04ADAFBC4B058B48B9E8C0223": "사용 상태로 설정하면 비트 0부터 재생이 시작됩니다. 사용 안 함 상태로 설정하면 다른 장치와 상호작용하고 수정할 수 있지만 기능이 제한됩니다."
+    "3D6C15E8490955E04DAFAE9D80BE3876": "타임 시그니처:",
+    "6E2D11564FD8677FF0ED8189DC6FE9A5": "사용 상태로 설정하면 비트 0부터 재생이 시작됩니다. 사용 안 함 상태로 설정하면 다른 장치와 상호작용하고 수정할 수 있지만 기능이 제한됩니다."
   },
   "Fort.Actor.Building.Defaults": {
     "OptionDefinitionContainer.LabelOverride": "라벨"
@@ -71,7 +71,7 @@
     "Device_ModularGlobalMusicController_C.KeyMode.Description": "다른 장치가 사용할 수 있는 노트를 결정할 때 참고할 노트 시퀀스(모드)를 설정합니다.",
     "Device_ModularGlobalMusicController_C.TempoValue.Description": "음악의 속도를 분당 비트로 설정합니다.",
     "Device_ModularGlobalMusicController_C.Key.Description": "다른 장치가 사용할 수 있는 노트를 결정할 때 참고할 중심 음(키)를 설정합니다.",
-    "6582B4FB44F1BF4C243D5AB1EAAE86D1": "템포",
+    "A0376676429EB7F3FB10E197D5C62C80": "템포",
     "Device_ModularGlobalMusicController_C.TempoIn.DisplayName": "템포 인",
     "Device_ModularGlobalMusicController_C.TimeSignatureBottomValue.Description": "타임 시그니처의 하단 값입니다. 박자당 노트 길이를 설정합니다.",
     "Device_ModularGlobalMusicController_C.TimeSignatureTopValue.Description": "타임 시그니처의 상단 값입니다. 마디당 박자 수를 설정합니다.",

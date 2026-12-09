@@ -1,0 +1,17 @@
+{
+  "": {
+    "F6493C1C44405991504CE2BECE15DE88": "Hai sconfitto il\n<Boss>Doombot</>"
+  },
+  "DT_Juno_EndSnare_POIAnnouncements": {
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_TaskDescription": "Sconfiggi Doctor Doom!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_TaskDescription": "Sconfiggi le forze di Doctor Doom!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_TaskDescription": "Sconfiggi le forze di Doctor Doom!",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_TaskDescription": "Distruggi i generatori!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_POIName": "Avamposto di Doom",
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_POIName": "Doomstadt",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_POIName": "Trivella di Doom della pietra flussante",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_POIName": "Disturbatore magitecnico",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_POIName": "Fonderia di pietre flussanti tossiche",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_TaskDescription": "Usa la pietra flussante raffinata per costruire il disturbatore magitecnico!"
+  }
+}

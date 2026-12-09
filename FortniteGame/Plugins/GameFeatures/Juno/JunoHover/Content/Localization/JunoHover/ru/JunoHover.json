@@ -3,11 +3,16 @@
     "7DAA7C6648C0B3529C6E57B2CBB1EC3A": "({Display Name}) Error:{Error} Dist:{Distance} FilteredZVel:{FilteredZVel} XYVel:{XYVel} Drag:{Drag}",
     "3CC94F8F45297974E1C35D9685815A54": "({Display Name}) Error:{Error} Dist:{Distance} ZVel:{ZVell} FilteredZVel:{FilteredZVel} XYVel:{XYVel} Drag:{Drag}\n\nSpringTerm:{SpringTerm} DampingTerm:{DampingTerm} GravityComp:{GravityComp} StrengthMult@ratio:{NonLinearMult} AntiGravMult@Ratio:{AntiGravMult} MVCWeight:{MVCWeight} BaseStrength:{BaseStrength} BaseDamp:{BaseDamp} Force:{Force}",
     "206C90534C20352AFDBD7D9F0B750EEB": "Активно",
+    "14909CF746782754C10791B56D9F84F6": "Выс.",
     "324DE0984B2B296AF61C8FA4C0FE0809": "Парящий кирпичик",
+    "4C5DAF4946BB5A833CD8E6BAF9141105": "Высота подъёма",
+    "C18C085C44BBE098A97958A41DB73895": "Низк.",
+    "06E71A0E4BD743AEAA8265A2CB6152EF": "Средн.",
     "6E55EE474066CA53B893919614ED8813": "Выкл.",
     "AB741086499C6245881F09941E804BD4": "Включено",
     "C82F1F784841D92DC159CDA539241DB8": "Борьба",
     "80B6F1A241AB20F40B747F877293A2B0": "Поворотный круг",
+    "9B4CFEE64DD2A891FCBAC6822C2B4E6A": "Переключить",
     "9AD17A8F487AF67CC7EA62A5CC10CF56": "{Display Name}\nСкорость: {Velocity}\nМасса: {Mass} Угловая скорость:{AngularVelocity}"
   },
   "Juno_GameplayItemToTagMapping": {

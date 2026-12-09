@@ -322,12 +322,12 @@
     "Sword_T1_Wood_DisplayName": "Drewniany miecz"
   },
   "Juno_CraftingFormulas_ComponentBased": {
-    "EC80D3D24CD2B0E4E26245A1FD66D515": "Siekiera",
-    "84E8FD774320CCF2D0FD0A9F26FB0059": "Kusza",
-    "E7D3698448CC6A16DBDEE292298DE937": "Maczeta",
-    "59E0D16C4E56D1B6BDBDBCB25BE6F937": "Kilof",
-    "B2751E9F465FC22FF4C84BA5672E55B8": "Włócznia",
-    "FCC36A3645FE0F6A36653E95DAF8022C": "Miecz"
+    "Axe_DisplayName": "Siekiera",
+    "Crossbow_DisplayName": "Kusza",
+    "Machete_DisplayName": "Maczeta",
+    "Pickaxe_DisplayName": "Kilof",
+    "Spear_DisplayName": "Włócznia",
+    "Sword_DisplayName": "Miecz"
   },
   "Juno_UpdateItemData": {
     "E71B148345D9F51ABA60BAA7715FFF8C": "Zwykła siekiera. Doskonale nadaje się do zbierania drewna – albo do obrony.",

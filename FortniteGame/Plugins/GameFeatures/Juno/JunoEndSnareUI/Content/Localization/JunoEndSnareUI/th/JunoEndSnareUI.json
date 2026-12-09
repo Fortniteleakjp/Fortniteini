@@ -1,0 +1,17 @@
+{
+  "": {
+    "F6493C1C44405991504CE2BECE15DE88": "คุณเอาชนะ\n<Boss>ดูมบ็อต</>แล้ว"
+  },
+  "DT_Juno_EndSnare_POIAnnouncements": {
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_TaskDescription": "เอาชนะด็อกเตอร์ดูม!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_TaskDescription": "เอาชนะกองกำลังของด็อกเตอร์ดูม!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_TaskDescription": "โค่นกองกำลังของด็อกเตอร์ดูม!",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_TaskDescription": "ทำลายเครื่องปั่นไฟ!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_POIName": "จุดตรวจการณ์ดูม",
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_POIName": "ดูมสตัดท์",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_POIName": "สว่านดูมหินฟลักซ์",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_POIName": "เครื่องรบกวนสัญญาณมาจิเทค",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_POIName": "โรงหล่อหินฟลักซ์พิษร้าย",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_TaskDescription": "ใช้หินฟลักซ์แปรรูปเพื่อสร้างเครื่องรบกวนสัญญาณมาจิเทค!"
+  }
+}

@@ -2,6 +2,9 @@
   "FORTMOBILE_HUDLAYOUTPROFILE": {
     "HUDProfileContainerSaveSlotTitle": "{0} Копировать"
   },
+  "FortGameInstance": {
+    "OnDemandMapInstallFailed": "Не удалось загрузить данные, необходимые для участия в этом матче. Проверьте соединение и повторите попытку."
+  },
   "Fortnite": {
     "DoubleElimination": "Двойное убийство",
     "Down": "Тяжёлое ранение",

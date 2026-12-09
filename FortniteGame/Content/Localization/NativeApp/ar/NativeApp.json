@@ -2,6 +2,9 @@
   "FORTMOBILE_HUDLAYOUTPROFILE": {
     "HUDProfileContainerSaveSlotTitle": "{0} من النسخ"
   },
+  "FortGameInstance": {
+    "OnDemandMapInstallFailed": "تعذّر تنزيل المحتوى المطلوب للانضمام إلى هذه المواجهة. يرجى التحقق من اتصالك وإعادة المحاولة مرة أخرى."
+  },
   "Fortnite": {
     "DoubleElimination": "تصفية مزدوجة",
     "Down": "أسفل",

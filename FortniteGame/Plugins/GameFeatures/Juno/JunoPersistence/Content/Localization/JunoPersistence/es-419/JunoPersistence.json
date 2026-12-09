@@ -23,5 +23,9 @@
     "StalePlayerPersistenceHandlerErrorMessage": "Controlador de persistencia del jugador obsoleto al finalizar la inicialización",
     "UnableToCreatePlayerPersistenceErrorMessage": "No se puede crear el controlador de persistencia del jugador",
     "InvalidPlayerPersistenceStorageErrorMessage": "Almacenamiento de datos de persistencia del jugador válido no disponible"
+  },
+  "JunoSerializedStructStoreLibrary": {
+    "LoadStructure_UnresolvedOutValue": "No se especificó dónde colocar la estructura cargada mediante la función de carga de estructura. Conecta una estructura al pin Out Value.",
+    "SaveStructure_UnresolvedValue": "No se proporcionó ninguna estructura para guardar. Conecta una estructura al pin Value."
   }
 }

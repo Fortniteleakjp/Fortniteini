@@ -23,5 +23,9 @@
     "StalePlayerPersistenceHandlerErrorMessage": "Pengelola persistensi pemain tidak aktif setelah inisialisasi selesai",
     "UnableToCreatePlayerPersistenceErrorMessage": "Tidak bisa membuat pengelola persistensi pemain",
     "InvalidPlayerPersistenceStorageErrorMessage": "Tidak bisa mengambil penyimpanan persistensi pemain yang valid"
+  },
+  "JunoSerializedStructStoreLibrary": {
+    "LoadStructure_UnresolvedOutValue": "Muat Struktur tidak diberikan lokasi untuk menempatkan struktur yang dimuat. Hubungkan struktur ke pin Out Value.",
+    "SaveStructure_UnresolvedValue": "Tidak dapat menggunakan fitur Simpan Struktur. Hubungkan struktur ke pin Value."
   }
 }

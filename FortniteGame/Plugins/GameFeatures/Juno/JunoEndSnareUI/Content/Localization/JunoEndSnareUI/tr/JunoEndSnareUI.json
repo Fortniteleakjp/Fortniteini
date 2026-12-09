@@ -1,0 +1,17 @@
+{
+  "": {
+    "F6493C1C44405991504CE2BECE15DE88": "<Boss>Doombot'u</> \r\nMağlup Ettin"
+  },
+  "DT_Juno_EndSnare_POIAnnouncements": {
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_TaskDescription": "Doctor Doom'u Alt Et!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_TaskDescription": "Doctor Doom'un Kuvvetlerini Alt Et!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_TaskDescription": "Doctor Doom'un Kuvvetlerini Alt Et!",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_TaskDescription": "Jeneratörleri Yok Et!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_POIName": "Doom Karakolu",
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_POIName": "Doomstadt",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_POIName": "Akış Taşı Doom Matkabı",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_POIName": "Büyü Destekli Teknolojik Sinyal Bozucu",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_POIName": "Toksik Akış Taşı Dökümhanesi",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_TaskDescription": "Büyü Destekli Teknolojik Sinyal Bozucu'yu inşa etmek için İşlenmiş Akış Taşı kullan!"
+  }
+}

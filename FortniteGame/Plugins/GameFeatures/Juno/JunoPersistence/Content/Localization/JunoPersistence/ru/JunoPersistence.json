@@ -23,5 +23,9 @@
     "StalePlayerPersistenceHandlerErrorMessage": "Устаревший обработчик состояния игрока после завершения инициализации",
     "UnableToCreatePlayerPersistenceErrorMessage": "Не удалось создать обработчик состояния игрока",
     "InvalidPlayerPersistenceStorageErrorMessage": "Не удалось извлечь корректное хранилище сохранений"
+  },
+  "JunoSerializedStructStoreLibrary": {
+    "LoadStructure_UnresolvedOutValue": "Функция «Загрузить структуру» не получила данных о том, где её разместить. Подключите структуру к выводу выходного значения.",
+    "SaveStructure_UnresolvedValue": "Для сохранения структуры не было предоставлено никаких структур. Подключите структуру к контакту Value."
   }
 }

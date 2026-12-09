@@ -449,6 +449,7 @@
     "Device_HUDController_V2_C.DisplayReticle.ShowPickaxeOnly.DisplayName": "Pokazuj tylko celownik kilofa",
     "Device_HUDController_V2_C.DisplayReticle.ShowNonPickaxeOnly.DisplayName": "Pokazuj tylko celowniki broni",
     "Device_HUDController_V2_C.OverrideTouchControlLayout.DisplayName": "Zastąp układ sterowania dotykowego",
+    "Device_HUDController_V2_C.Override Touch Control Pickup Button.DisplayName": "Zastąp przycisk podnoszenia w sterowaniu dotykowym",
     "Device_HUDController_V2_C.PlayerInfoWidgetOverride.DisplayName": "Zastąpienie widżetu informacji gracza",
     "EEnabledOnPhase.Pre-Game Only.DisplayName": "Tylko przed grą",
     "Device_HUDController_V2_C.Priority.DisplayName": "Priorytet",

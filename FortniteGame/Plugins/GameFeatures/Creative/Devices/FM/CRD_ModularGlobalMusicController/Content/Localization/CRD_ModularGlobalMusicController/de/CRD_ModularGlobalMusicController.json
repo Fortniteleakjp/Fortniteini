@@ -1,14 +1,14 @@
 {
   "": {
-    "DDEE012947E31A3917662580FB922519": "0",
+    "5ADB0EA04250B0AD09E8448408267E00": "0",
     "DA762C1E498FAEEED9C89A91A8215157": "Bestimmt gemeinsame Einstellungen wie Tempo und Tonart für alle Patchwork-Geräte. Es kann nur ein Musikmanager pro Insel platziert werden.",
-    "FBFF03364804673303F1AA8E8E8B092B": "Bestimmt gemeinsame Einstellungen wie Tempo und Tonart für alle Patchwork-Geräte. Es kann nur ein Musikmanager pro Insel platziert werden.",
-    "CFDDBA7D4135D72047B95C8CF99EF755": "Beispielgerät",
+    "FFAF981A454FF32D13E988A837100208": "Bestimmt gemeinsame Einstellungen wie Tempo und Tonart für alle Patchwork-Geräte. Es kann nur ein Musikmanager pro Insel platziert werden.",
+    "C0F4948345DDF5142EC947BD8BBB4C77": "Beispielgerät",
     "416DF86E40AAAC5BE2BDABAD145FEE1E": "Patchwork global",
-    "9C0417B64497D18FCBCF56910FEE6B94": "Patchwork-Musikmanager",
+    "9A29923142F2D919FE6407ABB6CD6792": "Patchwork-Musikmanager",
     "C63C29394EB031FBFA48D1AB11F213AD": "Patchwork-Musikmanager",
-    "708C8B6C44CB965ECF3C80A308C0A427": "Zeitsignatur:",
-    "6CFD94D04ADAFBC4B058B48B9E8C0223": "Ist dies eingeschaltet, beginnt die Wiedergabe mit Beat 0. Ist dies ausgeschaltet, ist es noch möglich, mit anderen Geräten zu interagieren oder sie zu bearbeiten, aber ihre Funktionalität ist eingeschränkt."
+    "3D6C15E8490955E04DAFAE9D80BE3876": "Zeitsignatur:",
+    "6E2D11564FD8677FF0ED8189DC6FE9A5": "Ist dies eingeschaltet, beginnt die Wiedergabe mit Beat 0. Ist dies ausgeschaltet, ist es noch möglich, mit anderen Geräten zu interagieren oder sie zu bearbeiten, aber ihre Funktionalität ist eingeschränkt."
   },
   "Fort.Actor.Building.Defaults": {
     "OptionDefinitionContainer.LabelOverride": "Titel"
@@ -71,7 +71,7 @@
     "Device_ModularGlobalMusicController_C.KeyMode.Description": "Bestimmt die Reihenfolge der Noten (oder den Modus), die andere Geräte verwenden, um festzulegen, welche Noten verfügbar sind.",
     "Device_ModularGlobalMusicController_C.TempoValue.Description": "Bestimmt die Geschwindigkeit der Musik in Beats per minute (Schläge pro Minute).",
     "Device_ModularGlobalMusicController_C.Key.Description": "Bestimmt das tonale Zentrum (oder den Schlüssel), das andere Geräte verwenden, um festzulegen, welche Noten verfügbar sind.",
-    "6582B4FB44F1BF4C243D5AB1EAAE86D1": "Tempo",
+    "A0376676429EB7F3FB10E197D5C62C80": "Tempo",
     "Device_ModularGlobalMusicController_C.TempoIn.DisplayName": "Eingaben – Tempo-Regler",
     "Device_ModularGlobalMusicController_C.TimeSignatureBottomValue.Description": "Bestimmt den unteren Wert für die Zeitsignatur. Dies bestimmt die Notenlänge pro Beat.",
     "Device_ModularGlobalMusicController_C.TimeSignatureTopValue.Description": "Bestimmt den oberen Wert für die Zeitsignatur. Dies bestimmt die Beats pro Takt.",

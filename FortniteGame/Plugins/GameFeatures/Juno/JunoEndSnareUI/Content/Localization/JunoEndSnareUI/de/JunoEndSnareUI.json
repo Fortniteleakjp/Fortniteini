@@ -1,0 +1,17 @@
+{
+  "": {
+    "F6493C1C44405991504CE2BECE15DE88": "Du hast den\r\n<Boss>Doom-Bot</> besiegt"
+  },
+  "DT_Juno_EndSnare_POIAnnouncements": {
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_TaskDescription": "Besiege Doctor Doom!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_TaskDescription": "Besiege Doctor Dooms Streitkräfte!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_TaskDescription": "Besiege Doctor Dooms Streitkräfte!",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_TaskDescription": "Zerstöre die Generatoren!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_POIName": "Doom-Außenposten",
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_POIName": "Doomstadt",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_POIName": "Wellengangstein-Doom-Bohrer",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_POIName": "Magitech-Störsender",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_POIName": "Toxische Wellengangsteinschmiede",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_TaskDescription": "Verwende veredelten Wellengangstein, um einen Magitech-Störsender zu bauen!"
+  }
+}

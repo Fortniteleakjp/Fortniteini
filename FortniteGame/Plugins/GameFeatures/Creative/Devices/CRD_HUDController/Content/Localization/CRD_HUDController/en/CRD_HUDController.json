@@ -449,6 +449,7 @@
     "Device_HUDController_V2_C.DisplayReticle.ShowPickaxeOnly.DisplayName": "Only Show Pickaxe Reticle",
     "Device_HUDController_V2_C.DisplayReticle.ShowNonPickaxeOnly.DisplayName": "Only Show Weapon Reticles",
     "Device_HUDController_V2_C.OverrideTouchControlLayout.DisplayName": "Override Touch Control Layout",
+    "Device_HUDController_V2_C.Override Touch Control Pickup Button.DisplayName": "Override Touch Control Pickup Button",
     "Device_HUDController_V2_C.PlayerInfoWidgetOverride.DisplayName": "Player Info Widget Override",
     "EEnabledOnPhase.Pre-Game Only.DisplayName": "Pre-Game Only",
     "Device_HUDController_V2_C.Priority.DisplayName": "Priority",

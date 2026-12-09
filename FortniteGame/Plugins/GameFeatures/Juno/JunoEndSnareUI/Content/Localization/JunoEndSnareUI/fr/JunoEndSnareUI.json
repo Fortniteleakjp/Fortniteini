@@ -1,0 +1,17 @@
+{
+  "": {
+    "F6493C1C44405991504CE2BECE15DE88": "Vous avez vaincu le <Boss>Fatalibot</>"
+  },
+  "DT_Juno_EndSnare_POIAnnouncements": {
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_TaskDescription": "Battez le Docteur Fatalis !",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_TaskDescription": "Battez les forces du Docteur Fatalis !",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_TaskDescription": "Terrassez les forces du Docteur Fatalis !",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_TaskDescription": "Détruisez les générateurs !",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_POIName": "Avant-poste de Fatalis",
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_POIName": "Doomstadt",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_POIName": "Foreuse à fluxolithe de Fatalis",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_POIName": "Brouilleur magitronique",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_POIName": "Fonderie de fluxolithe toxique",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_TaskDescription": "Utiliser de la fluxolithe raffinée pour construire le brouilleur magitronique !"
+  }
+}

@@ -18,6 +18,10 @@
     "LNFDropAll": "전부 주세요!",
     "LNFDropNOfX": "{WantItemCount} {WantItem}."
   },
+  "JunoConversationTaskNode_OfferingToNPC": {
+    "OfferXToNPC": "{ItemDisplayText} 주기",
+    "OfferXToNPCMissing": "{ItemDisplayText} 주기"
+  },
   "JunoConversationTaskNode_RemoteCampRecruitment": {
     "JoinCamp": "캠프에 합류"
   },
@@ -29,6 +33,9 @@
     "Finished": "완료!",
     "GetX": "{0} 받기"
   },
+  "JunoCoreMutators": {
+    "InitialLoadingTimedOut": "이 세계를 불러오지 못했습니다. 다시 참가해 보세요."
+  },
   "JunoGameStateComponent_GameEventStream": {
     "GameMemberAdded": "{0} <Yellow>님이 세계에 들어왔습니다</>",
     "GameMemberDisconnected": "{0} <Yellow>님이 세계를 떠났습니다</>"
@@ -37,6 +44,16 @@
     "AddChargeCostUnits": "충전 추가",
     "ChargeCostUnits": "돌격",
     "CostFmtStr": "{CostValue} {ChargeType} {CostType}"
+  },
+  "JunoLandscapeIAD": {
+    "RequiredTerrainRecoveryFailed": "계속 플레이하는 데 필요한 지형을 다운로드하지 못했습니다. 다시 시도해 주세요.",
+    "RequiredTerrainTimeout": "계속 플레이하는 데 필요한 지형이 시간 내에 로드되지 않았습니다. 다시 시도해 주세요."
+  },
+  "JunoSpeakRecruitmentRequirement": {
+    "DefaultFormatText": "(PH) 아직 마을에 합류할 수 없습니다: {RequirementText}"
+  },
+  "JunoSpeakRelationshipQuest": {
+    "DefaultFormatText": "(PH) 우리를 더 가깝게 만들어 줄 게 뭔지 알아요? {QuestText}"
   },
   "JunoSpeech": {
     "JunoSpeech_UnknownParticipant": "???",
@@ -58,7 +75,7 @@
     "ArbitratedWorldOwnerBannedUser": "이 세계에서 이용정지되었습니다. 다른 세계를 선택해 참여하세요."
   },
   "UJunoGuidedBuildingInteractionComponent": {
-    "GetInteractionText": "안내 빌드 입장"
+    "GetInteractionText": "건설 시작"
   },
   "UJunoPlayerBuildingComponent": {
     "MCPItemPlacedMessageDescription_ZeroLeft": "이번 주에는 보유한 콘텐츠를 이 친구의 세계에 마지막으로 배치할 수 있습니다.",

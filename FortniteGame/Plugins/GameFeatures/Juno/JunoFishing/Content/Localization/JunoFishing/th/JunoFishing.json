@@ -173,16 +173,16 @@
     "BuildingActor": "กด E เพื่อแก้ไข"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "A2C9445442E5F038D54B6A97FB364EC9": "ถังใส่เหยื่อ",
-    "87D94E184DCBBC4519702DBEA5A801BB": "เครื่องแปรรูปปลา",
-    "D2621B4A4E0AEC5FD44E47A60E45F06F": "แซนด์วิชปลาบิน",
-    "822A40D6453171B61E8AFE8EF74C8DC3": "คันเบ็ดตกปลาอัญมณี",
-    "9936CA374CB00CC4736D218A666D99C1": "คันเบ็ดตกปลาโลหะ",
-    "0F527CFE45A87C860CC21E855B874CF4": "ปลารมควันสะท้อนกลับ",
-    "F3D44C344E0309A00A0AF1BC5667FDC2": "ซูชิสะท้อนกลับ",
-    "00BC30D64D3FCF568CB57EA6634379E1": "คันเบ็ดตกปลาหิน",
-    "B140429C4012A5ED7CBC68B7FAC85155": "ซูชิดูดเลือด",
-    "313FA2A2462DD8B891D4A188D817BBC3": "คันเบ็ดตกปลาไม้"
+    "BaitBucket_T1_DisplayName": "ถังใส่เหยื่อ",
+    "FishProcessor_DisplayName": "เครื่องแปรรูปปลา",
+    "SpicyFishSandwich_DisplayName": "แซนด์วิชปลาบิน",
+    "FishingRod_T4_DisplayName": "คันเบ็ดตกปลาอัญมณี",
+    "FishingRod_T3_DisplayName": "คันเบ็ดตกปลาโลหะ",
+    "SmokedFryFish_DisplayName": "ปลารมควันสะท้อนกลับ",
+    "ShieldfishSushi_DisplayName": "ซูชิสะท้อนกลับ",
+    "FishingRod_T2_DisplayName": "คันเบ็ดตกปลาหิน",
+    "SimpleSushi_DisplayName": "ซูชิดูดเลือด",
+    "FishingRod_T1_DisplayName": "คันเบ็ดตกปลาไม้"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "ปลาโล่สีดำและน้ำเงินแยกชิ้นส่วน",

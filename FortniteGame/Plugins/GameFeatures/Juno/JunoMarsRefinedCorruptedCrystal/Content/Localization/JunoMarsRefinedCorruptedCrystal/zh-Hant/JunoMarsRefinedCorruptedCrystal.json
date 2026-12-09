@@ -15,18 +15,18 @@
     "1698974C46A90E20604D21BB850149FE": "鉻塔之怒 IV",
     "96F30C124D97236C1039428F0ED3FB2C": "鉻塔之怒 IV",
     "9AF379BD41AED1FFBDBC898B76D03198": "靈感大激發。",
-    "BD73B5584E28FBB049C627BCB4B934BA": "你需要一顆<EmphA>腐化水晶</>和一部<EmphA>寶石切割機</>。",
-    "19CC8E6C4A0EBC05523D13B480BC3BFA": "製作用資源"
+    "856B4B334902DB15EEAD08B0643739F6": "你需要一顆<EmphA>腐化水晶</>和一部<EmphA>寶石切割機</>。",
+    "697CCDBD4BC50B13AE3E1989E2FD4D7B": "製作用資源"
   },
   "Juno_GameplayItemCraftingFormulas_CutCorruptedCrystalMaterial": {
     "CutCorruptedCrystal_DisplayName": "切割完畢的腐化水晶",
     "EssenceOfSpireWrathIV_DisplayName": "鉻塔之怒 IV"
   },
   "Juno_GameplayItemToTagMapping": {
-    "A623134E47F36B4867D2559117996AF6": "切割完畢的腐化水晶"
+    "E785F1724CBBC79ED068FD8877E1DFE9": "切割完畢的腐化水晶"
   },
   "Juno_UpdateItemData": {
-    "89238479458E64E9C358C986EFA5832A": "銳利到嚇人。",
-    "6BA4926A4017F26CA4BA1E9607643091": "用來製作輕巧的武器。從腐化水晶加工而成。"
+    "0EFC9DC34B4DE777AC4EF1A37EAAA450": "製作材料。從腐化水晶加工而成。",
+    "BA5AA6814B4BEA88B27138B6B6D05DC2": "銳利到嚇人。"
   }
 }

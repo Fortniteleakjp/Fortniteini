@@ -23,5 +23,9 @@
     "StalePlayerPersistenceHandlerErrorMessage": "初期化完了の際のプレイヤー持続データハンドラーが古いものでした",
     "UnableToCreatePlayerPersistenceErrorMessage": "プレイヤー持続データハンドラーを作成できません",
     "InvalidPlayerPersistenceStorageErrorMessage": "プレイヤーの持続データの有効な記憶域を取得できません"
+  },
+  "JunoSerializedStructStoreLibrary": {
+    "LoadStructure_UnresolvedOutValue": "読み込まれた構造物を配置する場所が、構造の読み込みに指定されていません。構造物を出力値ピンに接続します。",
+    "SaveStructure_UnresolvedValue": "構造物の保存に、保存する構造物が指定されませんでした。構造物をValueピンに接続します。"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "": {
+    "F6493C1C44405991504CE2BECE15DE88": "你击败了\n<Boss>毁灭博士机器人</>"
+  },
+  "DT_Juno_EndSnare_POIAnnouncements": {
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_TaskDescription": "击败毁灭博士！",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_TaskDescription": "击败毁灭博士的部队！",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_TaskDescription": "击败毁灭博士的军队！",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_TaskDescription": "摧毁发生器！",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_POIName": "毁灭哨站",
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_POIName": "毁灭领地",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_POIName": "涌动石毁灭钻机",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_POIName": "魔法科技干扰器",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_POIName": "剧毒涌动石铸造厂",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_TaskDescription": "使用精炼涌动石建造魔法科技干扰器！"
+  }
+}

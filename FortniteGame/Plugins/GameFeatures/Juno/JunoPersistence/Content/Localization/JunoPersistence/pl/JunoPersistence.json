@@ -23,5 +23,9 @@
     "StalePlayerPersistenceHandlerErrorMessage": "Problem z obsługą persystencji gracza podczas kończenia inicjalizacji",
     "UnableToCreatePlayerPersistenceErrorMessage": "Nie można stworzyć obsługi persystencji gracza",
     "InvalidPlayerPersistenceStorageErrorMessage": "Nie można pobrać poprawnego zapisu persystencji gracza"
+  },
+  "JunoSerializedStructStoreLibrary": {
+    "LoadStructure_UnresolvedOutValue": "Nie wskazano miejsca do umieszczenia wczytanej budowli. Połącz strukturę z pinem Wartość wyjściowa.",
+    "SaveStructure_UnresolvedValue": "Do funkcji „Zapisz budowlę” nie przekazano żadnej budowli do zapisania. Połącz strukturę z pinem Wartość."
   }
 }

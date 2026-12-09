@@ -3,9 +3,12 @@
     "984FECC94D70ACD8BDF02B8977D486D2": "Drag Joystick up to the <img id=\"Sprint\"/> to Sprint",
     "580AD75E4DD086D8AB5F61900285EBE4": "Press and drag to move your character",
     "DC0CE60949D359FC122231B33B0E753B": "Press and drag to rotate the camera",
+    "4EAA6A6140ECA8255B8415B848FE9CB9": "Swipe left or right to change target",
     "9D10CC5F45A79DA5A3621992A8B6A6F4": "Tap to Attack",
     "FEFB6F2346ABB63C8FEF10AE4FFC24FB": "Tap to Dodge",
     "2011078A4D4163AAD8A68395EE649DF0": "Tap to Jump",
+    "3285BBB64DE67DA76B858D9293D5341D": "Tap to disable target lock",
+    "1AEA35134A41FEC473441D949D4913AA": "Tap to lock onto target",
     "5388EC9E44C4575483D160905F19D4BB": "Tap to open the Map",
     "F8A0A81144D92B9653DA589D50C87929": "Tutorial Prompt"
   }

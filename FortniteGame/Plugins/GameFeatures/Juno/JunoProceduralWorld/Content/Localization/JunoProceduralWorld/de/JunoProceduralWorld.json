@@ -7,6 +7,9 @@
     "ConvertSelectedActorsToIAsText": "[JUNO] {0} umwandeln in Instanced Actors",
     "RefreshPreviewISMCsText": "[Juno] {0} Vorschaumaterialien aktualisieren"
   },
+  "JunoPersistenceErrors": {
+    "TileGridUnresolvedTiles": "Diese Welt konnte nicht geladen werden."
+  },
   "JunoProceduralWorld": {
     "AttributeClash": "Attribute für aufgelösten Actor-Pfad '{0}', aufgelöster Reihenname '{1}' und/oder Repräsentation '{2}' in Konflikt mit anderen Attributnamen",
     "JunoResolveBiomeIngredients_Output": "R\"docs(Fügt die folgenden Attribute hinzu:{ActorPath} : String : Ein String-Pfad für das Spawnen des Actors (aus der Tabellenreihe kopiert){Representation} : Name : Ein EJunoRepresentation-Wert für die Erschaffung (aus der Tabellenreihe kopiert){RowName} : Float : Der Name der ausgewählten Reihe.)docs",
@@ -15,9 +18,5 @@
     "UPCGJunoPathfindSettingsShapePin": "Form für das Pathfinding (vermutlich Landschaft!)",
     "UnableToGetPointData": "Punktdaten konnten nicht von der Eingabe erhalten werden",
     "UnableToGetSpatialData": "Raumdaten konnten nicht von der Eingabe erhalten werden"
-  },
-  "PCGJunoGenerateLandscapeTexturesElement": {
-    "HeightTextureInitFailed": "Daten für Höhentextur konnten nicht beschafft werden; Initialisierung fehlgeschlagen.",
-    "FailExtractGrassTypeOverrides": "Fehler beim Extrahieren der Überschreibungen für Gras-Typen."
   }
 }

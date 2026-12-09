@@ -15,18 +15,18 @@
     "1698974C46A90E20604D21BB850149FE": "Kadim Kule'nin Hiddeti IV",
     "96F30C124D97236C1039428F0ED3FB2C": "Kadim Kule'nin Hiddeti IV",
     "9AF379BD41AED1FFBDBC898B76D03198": "Kadim Kule kadar ilham verici.",
-    "BD73B5584E28FBB049C627BCB4B934BA": "Bir <EmphA>Yozlaşmış Kristal</>'e ve bir <EmphA>Mücevher İşleyici</>'ye ihtiyacın olacak.",
-    "19CC8E6C4A0EBC05523D13B480BC3BFA": "üretim kaynağı"
+    "856B4B334902DB15EEAD08B0643739F6": "Bir <EmphA>Yozlaşmış Kristal</>'e ve bir <EmphA>Mücevher İşleyici</>'ye ihtiyacın olacak.",
+    "697CCDBD4BC50B13AE3E1989E2FD4D7B": "üretim kaynağı"
   },
   "Juno_GameplayItemCraftingFormulas_CutCorruptedCrystalMaterial": {
     "CutCorruptedCrystal_DisplayName": "İşlenmiş Yozlaşmış Kristal",
     "EssenceOfSpireWrathIV_DisplayName": "Kadim Kule Hiddeti IV"
   },
   "Juno_GameplayItemToTagMapping": {
-    "A623134E47F36B4867D2559117996AF6": "İşlenmiş Yozlaşmış Kristal"
+    "E785F1724CBBC79ED068FD8877E1DFE9": "İşlenmiş Yozlaşmış Kristal"
   },
   "Juno_UpdateItemData": {
-    "89238479458E64E9C358C986EFA5832A": "Korkunç derecede keskin.",
-    "6BA4926A4017F26CA4BA1E9607643091": "Hafif silahlar üretmek için kullan. Yozlaşmış Kristal işleyerek elde edilir."
+    "0EFC9DC34B4DE777AC4EF1A37EAAA450": "Üretim malzemesi. Yozlaşmış Kristal işleyerek elde edilir.",
+    "BA5AA6814B4BEA88B27138B6B6D05DC2": "Korkunç derecede keskin."
   }
 }

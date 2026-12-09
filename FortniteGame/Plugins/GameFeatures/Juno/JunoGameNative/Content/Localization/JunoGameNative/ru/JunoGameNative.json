@@ -18,6 +18,10 @@
     "LNFDropAll": "Давай мне что угодно!",
     "LNFDropNOfX": "{WantItem} ({WantItemCount})"
   },
+  "JunoConversationTaskNode_OfferingToNPC": {
+    "OfferXToNPC": "Предложить {ItemDisplayText}",
+    "OfferXToNPCMissing": "Предложить {ItemDisplayText}"
+  },
   "JunoConversationTaskNode_RemoteCampRecruitment": {
     "JoinCamp": "Присоединиться к лагерю"
   },
@@ -29,6 +33,9 @@
     "Finished": "Готово",
     "GetX": "Получить: {0}"
   },
+  "JunoCoreMutators": {
+    "InitialLoadingTimedOut": "Не удалось завершить загрузку этого мира. Повторите попытку."
+  },
   "JunoGameStateComponent_GameEventStream": {
     "GameMemberAdded": "{0} <Yellow>заходит в мир</>",
     "GameMemberDisconnected": "{0} <Yellow>покидает мир</>"
@@ -37,6 +44,16 @@
     "AddChargeCostUnits": "доп. заряд",
     "ChargeCostUnits": "заряд",
     "CostFmtStr": "{CostValue} {ChargeType} {CostType}"
+  },
+  "JunoLandscapeIAD": {
+    "RequiredTerrainRecoveryFailed": "Не удалось загрузить ландшафт, необходимый для продолжения игры. Повторите попытку.",
+    "RequiredTerrainTimeout": "Необходимая местность не успела загрузиться для продолжения игры. Повторите попытку."
+  },
+  "JunoSpeakRecruitmentRequirement": {
+    "DefaultFormatText": "(PH) Я пока не могу присоединиться к вашему поселению: {RequirementText}"
+  },
+  "JunoSpeakRelationshipQuest": {
+    "DefaultFormatText": "(PH) Знаешь, что сблизило бы нас? (PH) Знаете, что сблизило бы нас? {QuestText}"
   },
   "JunoSpeech": {
     "JunoSpeech_UnknownParticipant": "???",
@@ -58,7 +75,7 @@
     "ArbitratedWorldOwnerBannedUser": "Вам запретили посещать этот мир. Выберите другой мир, который вы хотели бы посетить."
   },
   "UJunoGuidedBuildingInteractionComponent": {
-    "GetInteractionText": "В режим помощи со строительством"
+    "GetInteractionText": "Начать строительство"
   },
   "UJunoPlayerBuildingComponent": {
     "MCPItemPlacedMessageDescription_ZeroLeft": "Это последний мир друга, в котором вы можете разместить чужие материалы на этой неделе.",

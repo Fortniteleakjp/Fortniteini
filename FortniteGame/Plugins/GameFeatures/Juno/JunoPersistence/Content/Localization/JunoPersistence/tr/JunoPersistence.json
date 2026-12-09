@@ -23,5 +23,9 @@
     "StalePlayerPersistenceHandlerErrorMessage": "Başlatma tamamlandıktan sonra oyuncu sürekliliği işleyicisi zaman aşımına uğradı",
     "UnableToCreatePlayerPersistenceErrorMessage": "Oyuncu sürekliliği işleyicisi oluşturulamıyor",
     "InvalidPlayerPersistenceStorageErrorMessage": "Geçerli oyuncu süreklilik depolama alanı alınamıyor"
+  },
+  "JunoSerializedStructStoreLibrary": {
+    "LoadStructure_UnresolvedOutValue": "Yapı Yükle'ye yüklenen yapıyı yerleştirecek bir yer verilmedi. Bir yapıyı Çıkış Değeri Pini'ne bağla.",
+    "SaveStructure_UnresolvedValue": "Yapıyı Kaydet'e kaydedilecek bir yapı verilmedi. Değer Pini'ne bir yapı bağla."
   }
 }

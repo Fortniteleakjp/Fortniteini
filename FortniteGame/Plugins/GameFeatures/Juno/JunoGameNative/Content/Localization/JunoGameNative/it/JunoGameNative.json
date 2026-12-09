@@ -18,6 +18,10 @@
     "LNFDropAll": "Tutto a me!",
     "LNFDropNOfX": "{WantItemCount} {WantItem}."
   },
+  "JunoConversationTaskNode_OfferingToNPC": {
+    "OfferXToNPC": "Offerta {ItemDisplayText}",
+    "OfferXToNPCMissing": "Offerta {ItemDisplayText}"
+  },
   "JunoConversationTaskNode_RemoteCampRecruitment": {
     "JoinCamp": "Unisciti all'accampamento"
   },
@@ -29,6 +33,9 @@
     "Finished": "Terminato!",
     "GetX": "Ottieni {0}"
   },
+  "JunoCoreMutators": {
+    "InitialLoadingTimedOut": "Impossibile completare il caricamento di questo mondo. Riprova a unirti."
+  },
   "JunoGameStateComponent_GameEventStream": {
     "GameMemberAdded": "{0} <Yellow>ha effettuato l'accesso al mondo</>",
     "GameMemberDisconnected": "{0} <Yellow>ha effettuato l'uscita dal mondo</>"
@@ -37,6 +44,16 @@
     "AddChargeCostUnits": "aggiungi carica",
     "ChargeCostUnits": "carica",
     "CostFmtStr": "{CostValue} {ChargeType} {CostType}"
+  },
+  "JunoLandscapeIAD": {
+    "RequiredTerrainRecoveryFailed": "Impossibile effettuare il download del terreno necessario per continuare a giocare. Riprova.",
+    "RequiredTerrainTimeout": "Il terreno necessario per continuare a giocare non è stato caricato in tempo. Riprova."
+  },
+  "JunoSpeakRecruitmentRequirement": {
+    "DefaultFormatText": "(PH) Non posso ancora unirmi al tuo villaggio: {RequirementText}"
+  },
+  "JunoSpeakRelationshipQuest": {
+    "DefaultFormatText": "(PH) Sai cosa potrebbe avvicinarci? {QuestText}"
   },
   "JunoSpeech": {
     "JunoSpeech_UnknownParticipant": "???",
@@ -58,7 +75,7 @@
     "ArbitratedWorldOwnerBannedUser": "Sei stato espulso da questo mondo. Scegli un altro mondo a cui unirti."
   },
   "UJunoGuidedBuildingInteractionComponent": {
-    "GetInteractionText": "Entra in costruzione guidata"
+    "GetInteractionText": "Inizia a costruire"
   },
   "UJunoPlayerBuildingComponent": {
     "MCPItemPlacedMessageDescription_ZeroLeft": "Questo è l'ultimo dei mondi degli amici in cui puoi posizionare contenuti di proprietà questa settimana.",

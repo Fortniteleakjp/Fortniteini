@@ -1,0 +1,14 @@
+{
+  "": {
+    "2D825DE84C8AD0CF8F718EB961C693C2": "Vá Lỗi",
+    "B11DB50E4BD6AABB7F7F9B885FDC1023": "Thiết Bị Vá Lỗi",
+    "F1E447D846C1DD86247B1983313DA29D": "Bật/Tắt Chú Giải Công Cụ Vá Lỗi",
+    "89D87C1C443E1E3C299F8F9CE3DFE89B": "Bật Tắt giao diện Chú Giải Công Cụ Vá Lỗi",
+    "459329A245DA38FA35E2D585D7B38CFC": "Chú Giải"
+  },
+  "FabricSettingsUISetting": {
+    "FabricSettingsUITooltips_Description": "Hiển Thị Chú Giải trên Thiết Bị Patchwork.",
+    "FabricSettingsUICollectionHUD_Name": "Vá Lỗi",
+    "FabricSettingsUITooltips_Name": "Chú Giải"
+  }
+}

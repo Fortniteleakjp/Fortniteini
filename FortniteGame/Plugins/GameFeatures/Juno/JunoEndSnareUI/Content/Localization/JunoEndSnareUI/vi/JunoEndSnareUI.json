@@ -1,0 +1,17 @@
+{
+  "": {
+    "F6493C1C44405991504CE2BECE15DE88": "Bạn Đã Đánh Bại\r\n<Boss>Doombot</>"
+  },
+  "DT_Juno_EndSnare_POIAnnouncements": {
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_TaskDescription": "Đánh Bại Tiến Sĩ Doom!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_TaskDescription": "Đánh Bại Lực Lượng Của Tiến Sĩ Doom!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_TaskDescription": "Đánh bại lực lượng của Tiến Sĩ Doom's!",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_TaskDescription": "Phá hủy các Máy Phát Điện!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_POIName": "Tiền Đồn Doom",
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_POIName": "Doomstadt",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_POIName": "Mũi Khoan Doom Đá Trợ Dung",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_POIName": "Thiết Bị Gây Nhiễu Công Nghệ Ma Thuật",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_POIName": "Xưởng Đúc Đá Trợ Dung Độc Hại",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_TaskDescription": "Dùng Đá Trợ Dung Tinh Chế để xây dựng Bộ Gây Nhiễu Công Nghệ Ma Thuật!"
+  }
+}

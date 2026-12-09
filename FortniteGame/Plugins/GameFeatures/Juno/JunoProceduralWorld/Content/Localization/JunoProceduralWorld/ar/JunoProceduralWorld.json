@@ -7,6 +7,9 @@
     "ConvertSelectedActorsToIAsText": "[Juno] تحويل {0} إلى العوامل المُوضحة",
     "RefreshPreviewISMCsText": "[Juno] تحديث {0} مواد المعاينة"
   },
+  "JunoPersistenceErrors": {
+    "TileGridUnresolvedTiles": "تعذّر تحميل هذا العالم."
+  },
   "JunoProceduralWorld": {
     "AttributeClash": "تتعارض سمات مسار الممثل المختار\"{0}\"، واسم الصف الذي تم حله \"{1}\" و/أو التمثيل \"{2}\" مع أسماء السمات الأخرى",
     "JunoResolveBiomeIngredients_Output": "وثائق \"R (تضيف السمات التالية:{ActorPath} : سلسلة: مسار سلسلة للممثل لينتشر (منسوخ من صف الجدول){Representation} :اسم : قيمة EJunoRepresentation للطريقة التي يجب إنشائها بها (منسوخ من صف الجدول){RowName} :الطفو: اسم الصف المختار.) الوثائق",
@@ -15,9 +18,5 @@
     "UPCGJunoPathfindSettingsShapePin": "إعداد الشكل للمسار العابر (التضاريس على الأرجح!)",
     "UnableToGetPointData": "تعذر الحصول على بيانات النقطة من المُدخل",
     "UnableToGetSpatialData": "تعذر الحصول على البيانات المكانية من المُدخل"
-  },
-  "PCGJunoGenerateLandscapeTexturesElement": {
-    "HeightTextureInitFailed": "تعذر استرجاع بيانات إكساء الارتفاع، وفشلت التهيئة.",
-    "FailExtractGrassTypeOverrides": "فشل استخلاص تجاوزات نوع العشب."
   }
 }

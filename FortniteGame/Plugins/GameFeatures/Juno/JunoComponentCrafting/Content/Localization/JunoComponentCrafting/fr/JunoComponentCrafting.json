@@ -322,12 +322,12 @@
     "Sword_T1_Wood_DisplayName": "Épée en bois"
   },
   "Juno_CraftingFormulas_ComponentBased": {
-    "EC80D3D24CD2B0E4E26245A1FD66D515": "Hache",
-    "84E8FD774320CCF2D0FD0A9F26FB0059": "Arbalète",
-    "E7D3698448CC6A16DBDEE292298DE937": "Machette",
-    "59E0D16C4E56D1B6BDBDBCB25BE6F937": "Pioche",
-    "B2751E9F465FC22FF4C84BA5672E55B8": "Lance",
-    "FCC36A3645FE0F6A36653E95DAF8022C": "Épée"
+    "Axe_DisplayName": "Hache",
+    "Crossbow_DisplayName": "Arbalète",
+    "Machete_DisplayName": "Machette",
+    "Pickaxe_DisplayName": "Pioche",
+    "Spear_DisplayName": "Lance",
+    "Sword_DisplayName": "Épée"
   },
   "Juno_UpdateItemData": {
     "E71B148345D9F51ABA60BAA7715FFF8C": "Une hache typique. Parfaite pour récupérer du bois sur les arbres ou pour se défendre.",

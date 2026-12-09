@@ -18,6 +18,10 @@
     "LNFDropAll": "Give me everything!",
     "LNFDropNOfX": "{WantItemCount} {WantItem}."
   },
+  "JunoConversationTaskNode_OfferingToNPC": {
+    "OfferXToNPC": "Offer {ItemDisplayText}",
+    "OfferXToNPCMissing": "Offer {ItemDisplayText}"
+  },
   "JunoConversationTaskNode_RemoteCampRecruitment": {
     "JoinCamp": "Join Camp"
   },
@@ -29,6 +33,9 @@
     "Finished": "Finished!",
     "GetX": "Get {0}"
   },
+  "JunoCoreMutators": {
+    "InitialLoadingTimedOut": "Unable to finish loading this world. Please try joining again."
+  },
   "JunoGameStateComponent_GameEventStream": {
     "GameMemberAdded": "{0} <Yellow>entered world</>",
     "GameMemberDisconnected": "{0} <Yellow>exited world</>"
@@ -37,6 +44,16 @@
     "AddChargeCostUnits": "add charge",
     "ChargeCostUnits": "charge",
     "CostFmtStr": "{CostValue} {ChargeType} {CostType}"
+  },
+  "JunoLandscapeIAD": {
+    "RequiredTerrainRecoveryFailed": "The terrain needed to continue playing could not be downloaded. Please try again.",
+    "RequiredTerrainTimeout": "The terrain needed to continue playing did not load in time. Please try again."
+  },
+  "JunoSpeakRecruitmentRequirement": {
+    "DefaultFormatText": "(PH) I cannot join your Village yet: {RequirementText}"
+  },
+  "JunoSpeakRelationshipQuest": {
+    "DefaultFormatText": "(PH) You know what would bring us closer? {QuestText}"
   },
   "JunoSpeech": {
     "JunoSpeech_UnknownParticipant": "???",
@@ -58,7 +75,7 @@
     "ArbitratedWorldOwnerBannedUser": "You have been banned from this world. Please choose another world to join."
   },
   "UJunoGuidedBuildingInteractionComponent": {
-    "GetInteractionText": "Enter Guided Build"
+    "GetInteractionText": "Start Build"
   },
   "UJunoPlayerBuildingComponent": {
     "MCPItemPlacedMessageDescription_ZeroLeft": "This is the last of your friends' worlds in which you can place owned content this week.",

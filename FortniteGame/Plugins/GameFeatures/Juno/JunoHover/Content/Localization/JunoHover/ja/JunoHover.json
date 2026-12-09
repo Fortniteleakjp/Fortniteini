@@ -3,11 +3,16 @@
     "7DAA7C6648C0B3529C6E57B2CBB1EC3A": "({Display Name}) エラー: {Error} 距離: {Distance} フィルター済みZ速度: {FilteredZVel} XY速度: {XYVel} 抗力: {Drag}",
     "3CC94F8F45297974E1C35D9685815A54": "({Display Name}) エラー:{Error} 距離: {Distance} Z速度: {ZVell} フィルタリング済みZ速度: {FilteredZVel} XY速度: {XYVel} 抗力: {Drag}\n\nバネ項: {SpringTerm} 減衰項: {DampingTerm} 重力補正: {GravityComp} 強度倍率@比率: {NonLinearMult} 反重力倍率@比率: {AntiGravMult} MVCウェイト: {MVCWeight} ベース強度: {BaseStrength} ベース減衰: {BaseDamp} 力: {Force}",
     "206C90534C20352AFDBD7D9F0B750EEB": "アクティブ",
+    "14909CF746782754C10791B56D9F84F6": "高",
     "324DE0984B2B296AF61C8FA4C0FE0809": "ホバーブロック",
+    "4C5DAF4946BB5A833CD8E6BAF9141105": "リフトの高さ",
+    "C18C085C44BBE098A97958A41DB73895": "低",
+    "06E71A0E4BD743AEAA8265A2CB6152EF": "中",
     "6E55EE474066CA53B893919614ED8813": "オフ",
     "AB741086499C6245881F09941E804BD4": "オン",
     "C82F1F784841D92DC159CDA539241DB8": "戦い",
     "80B6F1A241AB20F40B747F877293A2B0": "回転プレート",
+    "9B4CFEE64DD2A891FCBAC6822C2B4E6A": "切り替える",
     "9AD17A8F487AF67CC7EA62A5CC10CF56": "{Display Name}\n速度: {Velocity}\n質量: {Mass} 角速度: {AngularVelocity}"
   },
   "Juno_GameplayItemToTagMapping": {

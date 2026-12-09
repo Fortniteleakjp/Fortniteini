@@ -1,0 +1,17 @@
+{
+  "": {
+    "F6493C1C44405991504CE2BECE15DE88": "Você derrotou o\n<Boss>Robô do Destino</>"
+  },
+  "DT_Juno_EndSnare_POIAnnouncements": {
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_TaskDescription": "Derrote o Doutor Destino!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_TaskDescription": "Derrote as Forças do Doutor Destino!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_TaskDescription": "Derrote as Forças do Doutor Destino!",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_TaskDescription": "Destrua os Geradores!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_POIName": "Posto Avançado do Destino",
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_POIName": "Doomstadt",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_POIName": "Broca do Destino de Pedra de Fluxo",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_POIName": "Inibidor de Magitech",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_POIName": "Metalúrgica de Pedra de Fluxo Tóxica",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_TaskDescription": "Use Pedra de Fluxo Refinada para Construir o Inibidor de Magitech!"
+  }
+}

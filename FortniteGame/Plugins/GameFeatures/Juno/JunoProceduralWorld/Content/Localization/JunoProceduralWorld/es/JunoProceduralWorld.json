@@ -7,6 +7,9 @@
     "ConvertSelectedActorsToIAsText": "[Juno] Convertir {0} en actores citados en",
     "RefreshPreviewISMCsText": "[Juno] Actualizar vista previa de materiales de {0}"
   },
+  "JunoPersistenceErrors": {
+    "TileGridUnresolvedTiles": "No se ha podido cargar este mundo."
+  },
   "JunoProceduralWorld": {
     "AttributeClash": "Los atributos para la ruta de actor resuelta '{0}', el nombre de la fila resuelto '{1}' o la representación '{2}' entran en conflicto con otros nombres de atributos",
     "JunoResolveBiomeIngredients_Output": "R\"docs(Añade los siguientes atributos:{ActorPath} : Cadena : una ruta de cadena para que aparezca el actor (copiado de la fila de la tabla){Representation} : Nombre : un valor EJunoRepresentation sobre cómo debe crearse (copiado de la fila de la tabla){RowName} : Flotante : el nombre de la fila elegida.)docs",
@@ -15,9 +18,5 @@
     "UPCGJunoPathfindSettingsShapePin": "Dale forma abriéndote camino (seguramente a través del paisaje)",
     "UnableToGetPointData": "No se puede obtener información de puntos de la entrada",
     "UnableToGetSpatialData": "No se puede obtener información geográfica de la entrada"
-  },
-  "PCGJunoGenerateLandscapeTexturesElement": {
-    "HeightTextureInitFailed": "No se han podido recuperar los datos de la textura de altura. Ha fallado la inicialización.",
-    "FailExtractGrassTypeOverrides": "Error al extraer las anulaciones del tipo de hierba."
   }
 }

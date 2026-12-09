@@ -7,6 +7,9 @@
     "ConvertSelectedActorsToIAsText": "[Juno] 轉換{0}為實例化對象",
     "RefreshPreviewISMCsText": "[Juno] 重新整理 {0} 預覽材料"
   },
+  "JunoPersistenceErrors": {
+    "TileGridUnresolvedTiles": "無法載入此世界。"
+  },
   "JunoProceduralWorld": {
     "AttributeClash": "已處理對象路徑的特性'{0}'、已處理列名稱'{1}'及/或代表'{2}'與其他特性名稱發生衝突",
     "JunoResolveBiomeIngredients_Output": "R\"docs（新增以下特性：{ActorPath}：String：用於生成對象的字串路徑（從表格的列複製）{Representation}：Name：指定建立方式的 EJunoRepresentation 值（從表格的列複製）{RowName}：Float：選定列的名稱。）docs",
@@ -15,9 +18,5 @@
     "UPCGJunoPathfindSettingsShapePin": "進行尋路的形狀（應該是地景！）",
     "UnableToGetPointData": "無法從輸入取得點資料",
     "UnableToGetSpatialData": "無法從輸入取得空間資料"
-  },
-  "PCGJunoGenerateLandscapeTexturesElement": {
-    "HeightTextureInitFailed": "無法擷取高度貼圖的資料，初始化失敗。",
-    "FailExtractGrassTypeOverrides": "擷取草地類型覆寫失敗。"
   }
 }

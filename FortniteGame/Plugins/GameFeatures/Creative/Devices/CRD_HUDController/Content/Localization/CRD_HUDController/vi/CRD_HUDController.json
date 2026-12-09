@@ -449,6 +449,7 @@
     "Device_HUDController_V2_C.DisplayReticle.ShowPickaxeOnly.DisplayName": "Chỉ Hiển Thị Tâm Ngắm Chiến Cụ",
     "Device_HUDController_V2_C.DisplayReticle.ShowNonPickaxeOnly.DisplayName": "Chỉ Hiển Thị Tâm Ngắm Vũ Khí",
     "Device_HUDController_V2_C.OverrideTouchControlLayout.DisplayName": "Ghi Đè Bố Cục Điều Khiển Cảm Ứng",
+    "Device_HUDController_V2_C.Override Touch Control Pickup Button.DisplayName": "Ghi Đè Nút Nhặt Bằng Điều Khiển Cảm Ứng",
     "Device_HUDController_V2_C.PlayerInfoWidgetOverride.DisplayName": "Ghi Đè Tiện Ích Thông Tin Người Chơi",
     "EEnabledOnPhase.Pre-Game Only.DisplayName": "Chỉ Có Trước Trận",
     "Device_HUDController_V2_C.Priority.DisplayName": "Ưu Tiên",

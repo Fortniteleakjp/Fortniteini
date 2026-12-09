@@ -1,0 +1,14 @@
+{
+  "": {
+    "2D825DE84C8AD0CF8F718EB961C693C2": "Patchwork",
+    "B11DB50E4BD6AABB7F7F9B885FDC1023": "Устройства Patchwork",
+    "F1E447D846C1DD86247B1983313DA29D": "Вкл./выкл. подсказки для инструментов Patchwork",
+    "89D87C1C443E1E3C299F8F9CE3DFE89B": "Позволяет включать и выключать подсказки для интерфейсов Patchwork.",
+    "459329A245DA38FA35E2D585D7B38CFC": "Подсказки"
+  },
+  "FabricSettingsUISetting": {
+    "FabricSettingsUITooltips_Description": "Показывать подсказки для устройств Patchwork",
+    "FabricSettingsUICollectionHUD_Name": "Patchwork",
+    "FabricSettingsUITooltips_Name": "Подсказки"
+  }
+}

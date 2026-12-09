@@ -173,16 +173,16 @@
     "BuildingActor": "按 E 开始编辑"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "A2C9445442E5F038D54B6A97FB364EC9": "鱼饵桶",
-    "87D94E184DCBBC4519702DBEA5A801BB": "鱼肉加工机",
-    "D2621B4A4E0AEC5FD44E47A60E45F06F": "飞行鱼肉三明治",
-    "822A40D6453171B61E8AFE8EF74C8DC3": "宝石鱼竿",
-    "9936CA374CB00CC4736D218A666D99C1": "金属鱼竿",
-    "0F527CFE45A87C860CC21E855B874CF4": "反射熏鱼",
-    "F3D44C344E0309A00A0AF1BC5667FDC2": "反射寿司",
-    "00BC30D64D3FCF568CB57EA6634379E1": "石鱼竿",
-    "B140429C4012A5ED7CBC68B7FAC85155": "吸血寿司",
-    "313FA2A2462DD8B891D4A188D817BBC3": "木鱼竿"
+    "BaitBucket_T1_DisplayName": "鱼饵桶",
+    "FishProcessor_DisplayName": "鱼肉加工机",
+    "SpicyFishSandwich_DisplayName": "飞行鱼肉三明治",
+    "FishingRod_T4_DisplayName": "宝石鱼竿",
+    "FishingRod_T3_DisplayName": "金属鱼竿",
+    "SmokedFryFish_DisplayName": "反射熏鱼",
+    "ShieldfishSushi_DisplayName": "反射寿司",
+    "FishingRod_T2_DisplayName": "石鱼竿",
+    "SimpleSushi_DisplayName": "吸血寿司",
+    "FishingRod_T1_DisplayName": "木鱼竿"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "蓝黑护盾鱼分解物",

@@ -1,0 +1,17 @@
+{
+  "": {
+    "F6493C1C44405991504CE2BECE15DE88": "你擊敗了\n<Boss>末日機器人</>"
+  },
+  "DT_Juno_EndSnare_POIAnnouncements": {
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_TaskDescription": "擊敗末日博士！",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_TaskDescription": "擊敗末日博士的軍隊！",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_TaskDescription": "擊敗末日博士的部隊！",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_TaskDescription": "摧毀發電機！",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_POIName": "末日博士前哨基地",
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_POIName": "末日城",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_POIName": "流轉石末日鑽機",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_POIName": "魔導科技干擾器",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_POIName": "劇毒流轉石鑄造廠",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_TaskDescription": "使用精煉流轉石建造魔導科技干擾器！"
+  }
+}

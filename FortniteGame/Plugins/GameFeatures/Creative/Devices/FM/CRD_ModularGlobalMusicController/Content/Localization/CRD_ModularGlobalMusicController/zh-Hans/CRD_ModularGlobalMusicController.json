@@ -1,14 +1,14 @@
 {
   "": {
-    "DDEE012947E31A3917662580FB922519": "0",
+    "5ADB0EA04250B0AD09E8448408267E00": "0",
     "DA762C1E498FAEEED9C89A91A8215157": "为所有Patchwork设备定义节奏和音调等共享设置。每个岛屿只能放置一个音乐管理器。",
-    "FBFF03364804673303F1AA8E8E8B092B": "为所有 Patchwork 设备定义节奏和音调等共享设置。每个岛屿只能放置一个音乐管理器。",
-    "CFDDBA7D4135D72047B95C8CF99EF755": "示例设备",
+    "FFAF981A454FF32D13E988A837100208": "为所有Patchwork设备定义节奏和音调等共享设置。每个岛屿只能放置一个音乐管理器。",
+    "C0F4948345DDF5142EC947BD8BBB4C77": "示例设备",
     "416DF86E40AAAC5BE2BDABAD145FEE1E": "Patchwork全局",
-    "9C0417B64497D18FCBCF56910FEE6B94": "Patchwork 音乐管理器",
+    "9A29923142F2D919FE6407ABB6CD6792": "Patchwork音乐管理器",
     "C63C29394EB031FBFA48D1AB11F213AD": "Patchwork音乐管理器",
-    "708C8B6C44CB965ECF3C80A308C0A427": "时间签名：",
-    "6CFD94D04ADAFBC4B058B48B9E8C0223": "禁用时，回放从 0 节拍开始。启用时，其他设备仍可作为互动对象并被变更，但功能将受限。"
+    "3D6C15E8490955E04DAFAE9D80BE3876": "时间签名：",
+    "6E2D11564FD8677FF0ED8189DC6FE9A5": "禁用时，回放从 0 节拍开始。启用时，其他设备仍可作为互动对象并被变更，但功能将受限。"
   },
   "Fort.Actor.Building.Defaults": {
     "OptionDefinitionContainer.LabelOverride": "标签"
@@ -71,7 +71,7 @@
     "Device_ModularGlobalMusicController_C.KeyMode.Description": "设置其他设备用来确定可用音符的音符序列或模式。",
     "Device_ModularGlobalMusicController_C.TempoValue.Description": "设置音乐速度，单位为每分钟几节拍。",
     "Device_ModularGlobalMusicController_C.Key.Description": "设置其他设备用来确定可用音符的音调中心或音调。",
-    "6582B4FB44F1BF4C243D5AB1EAAE86D1": "节奏",
+    "A0376676429EB7F3FB10E197D5C62C80": "节奏",
     "Device_ModularGlobalMusicController_C.TempoIn.DisplayName": "节奏输入",
     "Device_ModularGlobalMusicController_C.TimeSignatureBottomValue.Description": "拍号的最小值。设置每拍音符长度。",
     "Device_ModularGlobalMusicController_C.TimeSignatureTopValue.Description": "拍号的最大值。设置每小节几拍。",

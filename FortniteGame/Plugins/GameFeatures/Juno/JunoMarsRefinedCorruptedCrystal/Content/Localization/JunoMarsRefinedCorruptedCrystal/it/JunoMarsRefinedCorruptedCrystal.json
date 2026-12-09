@@ -15,18 +15,18 @@
     "1698974C46A90E20604D21BB850149FE": "Furia della Guglia IV",
     "96F30C124D97236C1039428F0ED3FB2C": "Furia della Guglia IV",
     "9AF379BD41AED1FFBDBC898B76D03198": "GRANDE ispirazione.",
-    "BD73B5584E28FBB049C627BCB4B934BA": "Ti serviranno un <EmphA>cristallo corrotto</> e un <EmphA>tagliagemme</>.",
-    "19CC8E6C4A0EBC05523D13B480BC3BFA": "risorsa per creazione"
+    "856B4B334902DB15EEAD08B0643739F6": "Ti serviranno un <EmphA>cristallo corrotto</> e un <EmphA>tagliagemme</>.",
+    "697CCDBD4BC50B13AE3E1989E2FD4D7B": "risorsa per creazione"
   },
   "Juno_GameplayItemCraftingFormulas_CutCorruptedCrystalMaterial": {
     "CutCorruptedCrystal_DisplayName": "Cristallo corrotto intagliato",
     "EssenceOfSpireWrathIV_DisplayName": "Furia della Guglia IV"
   },
   "Juno_GameplayItemToTagMapping": {
-    "A623134E47F36B4867D2559117996AF6": "Cristallo corrotto intagliato"
+    "E785F1724CBBC79ED068FD8877E1DFE9": "Cristallo corrotto intagliato"
   },
   "Juno_UpdateItemData": {
-    "89238479458E64E9C358C986EFA5832A": "Spaventosamente affilato.",
-    "6BA4926A4017F26CA4BA1E9607643091": "Si usa per creare armi leggere. Raffinato dal Cristallo corrotto."
+    "0EFC9DC34B4DE777AC4EF1A37EAAA450": "Materiale da creazione. Raffinato dal Cristallo corrotto.",
+    "BA5AA6814B4BEA88B27138B6B6D05DC2": "Spaventosamente affilato."
   }
 }

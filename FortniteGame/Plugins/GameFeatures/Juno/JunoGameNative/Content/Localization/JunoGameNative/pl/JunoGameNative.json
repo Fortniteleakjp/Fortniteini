@@ -18,6 +18,10 @@
     "LNFDropAll": "Daj mi wszystko!",
     "LNFDropNOfX": "{WantItemCount} {WantItem}."
   },
+  "JunoConversationTaskNode_OfferingToNPC": {
+    "OfferXToNPC": "Oferta {ItemDisplayText}",
+    "OfferXToNPCMissing": "Oferta {ItemDisplayText}"
+  },
   "JunoConversationTaskNode_RemoteCampRecruitment": {
     "JoinCamp": "Dołącz do obozu"
   },
@@ -29,6 +33,9 @@
     "Finished": "Gotowe!",
     "GetX": "Weź: {0}"
   },
+  "JunoCoreMutators": {
+    "InitialLoadingTimedOut": "Nie udało się dokończyć wczytywania tego świata. Spróbuj dołączyć ponownie."
+  },
   "JunoGameStateComponent_GameEventStream": {
     "GameMemberAdded": "{0} <Yellow> odwiedza świat</>",
     "GameMemberDisconnected": "{0}<Yellow> opuszcza świat</>"
@@ -37,6 +44,16 @@
     "AddChargeCostUnits": "dodaj ładunek",
     "ChargeCostUnits": "szarża",
     "CostFmtStr": "{CostValue} {ChargeType} {CostType}"
+  },
+  "JunoLandscapeIAD": {
+    "RequiredTerrainRecoveryFailed": "Nie można pobrać terenu potrzebnego do kontynuowania gry. Spróbuj ponownie.",
+    "RequiredTerrainTimeout": "Teren potrzebny do dalszej gry nie wczytał się na czas. Spróbuj ponownie."
+  },
+  "JunoSpeakRecruitmentRequirement": {
+    "DefaultFormatText": "(PH) Nie mogę jeszcze dołączyć do twojej wioski: {RequirementText}"
+  },
+  "JunoSpeakRelationshipQuest": {
+    "DefaultFormatText": "(PH) Wiesz, co by nas zbliżyło? {QuestText}"
   },
   "JunoSpeech": {
     "JunoSpeech_UnknownParticipant": "???",
@@ -58,7 +75,7 @@
     "ArbitratedWorldOwnerBannedUser": "Masz w tym świecie bana. Wybierz inny świat, do którego chcesz dołączyć."
   },
   "UJunoGuidedBuildingInteractionComponent": {
-    "GetInteractionText": "Przejdź do trybu budowania według schematu"
+    "GetInteractionText": "Zacznij budować!"
   },
   "UJunoPlayerBuildingComponent": {
     "MCPItemPlacedMessageDescription_ZeroLeft": "To ostatni świat znajomego, w którym możesz umieścić w tym tygodniu posiadaną zawartość.",

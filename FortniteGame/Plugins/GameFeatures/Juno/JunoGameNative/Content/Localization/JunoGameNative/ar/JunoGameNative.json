@@ -18,6 +18,10 @@
     "LNFDropAll": "أعطني كل شيء!",
     "LNFDropNOfX": "{WantItemCount} {WantItem}."
   },
+  "JunoConversationTaskNode_OfferingToNPC": {
+    "OfferXToNPC": "عرض {ItemDisplayText}",
+    "OfferXToNPCMissing": "العرض {ItemDisplayText}"
+  },
   "JunoConversationTaskNode_RemoteCampRecruitment": {
     "JoinCamp": "انضم إلى مخيم"
   },
@@ -29,6 +33,9 @@
     "Finished": "تم الانتهاء!",
     "GetX": "احصل على {0}"
   },
+  "JunoCoreMutators": {
+    "InitialLoadingTimedOut": "يتعذر إكمال تحميل هذا العالم. يُرجى محاولة الانضمام مجددًا."
+  },
   "JunoGameStateComponent_GameEventStream": {
     "GameMemberAdded": "{0} <Yellow>دخل العالم</>",
     "GameMemberDisconnected": "{0} <Yellow>خرج من العالم</>"
@@ -37,6 +44,16 @@
     "AddChargeCostUnits": "إضافة نفقة",
     "ChargeCostUnits": "شحن",
     "CostFmtStr": "{CostValue} {ChargeType} {CostType}"
+  },
+  "JunoLandscapeIAD": {
+    "RequiredTerrainRecoveryFailed": "تعذر تنزيل التضاريس اللازمة لاستكمال اللعب. يُرجى إعادة المحاولة.",
+    "RequiredTerrainTimeout": "لم يتم تحميل التضاريس اللازمة لاستكمال اللعب في الوقت المناسب. يُرجى إعادة المحاولة."
+  },
+  "JunoSpeakRecruitmentRequirement": {
+    "DefaultFormatText": "(PH) لا يمكنني الانضمام إلى قريتك بعد: {RequirementText}"
+  },
+  "JunoSpeakRelationshipQuest": {
+    "DefaultFormatText": "(PH) هل تعرف ما الذي سيقربنا؟ {QuestText}"
   },
   "JunoSpeech": {
     "JunoSpeech_UnknownParticipant": "؟؟؟",
@@ -58,7 +75,7 @@
     "ArbitratedWorldOwnerBannedUser": "لقد تم حظرك من هذا العالم. يُرجى اختيار عالم آخر للانضمام إليه."
   },
   "UJunoGuidedBuildingInteractionComponent": {
-    "GetInteractionText": "دخول البناء الموجه"
+    "GetInteractionText": "بدء البناء"
   },
   "UJunoPlayerBuildingComponent": {
     "MCPItemPlacedMessageDescription_ZeroLeft": "هذا آخر عوالم أصدقائك حيث يمكنك وضع محتوى مملوك هذا الأسبوع.",

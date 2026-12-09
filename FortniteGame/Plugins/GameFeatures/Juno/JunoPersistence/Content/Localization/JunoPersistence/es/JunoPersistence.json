@@ -23,5 +23,9 @@
     "StalePlayerPersistenceHandlerErrorMessage": "Inicio del controlador de persistencia de jugador control tras completarse obsoleto",
     "UnableToCreatePlayerPersistenceErrorMessage": "No se ha podido crear el controlador de persistencia de jugador",
     "InvalidPlayerPersistenceStorageErrorMessage": "No se puede recuperar el almacenamiento persistente del jugador válido"
+  },
+  "JunoSerializedStructStoreLibrary": {
+    "LoadStructure_UnresolvedOutValue": "No se ha recibido ninguna ubicación para colocar la estructura cargada con la función de carga de estructura. Conecta una estructura al pin de valor de salida.",
+    "SaveStructure_UnresolvedValue": "No se ha asignado ninguna estructura para guardar. Conecta una estructura al pin de valor."
   }
 }

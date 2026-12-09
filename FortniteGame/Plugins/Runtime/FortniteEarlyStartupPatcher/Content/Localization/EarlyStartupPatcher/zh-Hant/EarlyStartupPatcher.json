@@ -125,6 +125,7 @@
     "FortniteEarlyStartupPatcher.UpdateSizeEstimate": "更新檔案大小：{PatchSizeEstimate}",
     "EarlyStartupPatcher.NotificationsPermissionModalBody.Alt": "需要你回來完成安裝時，我們會再通知你。\n\n另外，還會收到組隊邀請、遊戲更新等各種通知。",
     "EarlyStartupPatcher.NotificationsPermissionModalBody.iOS": "需要你回來完成安裝時，我們會再通知你。\n\n另外，還會收到組隊邀請、遊戲更新等各種通知。",
-    "FortniteEarlyStartupPatcher.AppCanBeMinimized": "你可以在下載期間離開應用程式，我們會在下載完成時通知你。"
+    "FortniteEarlyStartupPatcher.AppCanBeMinimized": "你可以在下載期間離開應用程式，我們會在下載完成時通知你。",
+    "EarlyStartupPatcher.EvoProgress": "{0}/100"
   }
 }

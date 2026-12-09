@@ -173,16 +173,16 @@
     "BuildingActor": "Pulsa E para editar"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "A2C9445442E5F038D54B6A97FB364EC9": "Cubo de cebo",
-    "87D94E184DCBBC4519702DBEA5A801BB": "Procesador de pescado",
-    "D2621B4A4E0AEC5FD44E47A60E45F06F": "Sándwich de pez volador",
-    "822A40D6453171B61E8AFE8EF74C8DC3": "Caña de pescar de gemas",
-    "9936CA374CB00CC4736D218A666D99C1": "Caña de pescar de metal",
-    "0F527CFE45A87C860CC21E855B874CF4": "Pescado ahumado reflectante",
-    "F3D44C344E0309A00A0AF1BC5667FDC2": "Sushi reflectante",
-    "00BC30D64D3FCF568CB57EA6634379E1": "Caña de pescar de piedra",
-    "B140429C4012A5ED7CBC68B7FAC85155": "Sushi vampírico",
-    "313FA2A2462DD8B891D4A188D817BBC3": "Caña de pescar de madera"
+    "BaitBucket_T1_DisplayName": "Cubo de cebo",
+    "FishProcessor_DisplayName": "Procesador de pescado",
+    "SpicyFishSandwich_DisplayName": "Sándwich de pez volador",
+    "FishingRod_T4_DisplayName": "Caña de pescar de gemas",
+    "FishingRod_T3_DisplayName": "Caña de pescar de metal",
+    "SmokedFryFish_DisplayName": "Pescado ahumado reflectante",
+    "ShieldfishSushi_DisplayName": "Sushi reflectante",
+    "FishingRod_T2_DisplayName": "Caña de pescar de piedra",
+    "SimpleSushi_DisplayName": "Sushi vampírico",
+    "FishingRod_T1_DisplayName": "Caña de pescar de madera"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "Pez escudo negro y azul deconstruido",

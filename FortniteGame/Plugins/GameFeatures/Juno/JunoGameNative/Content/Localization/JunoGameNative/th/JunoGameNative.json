@@ -18,6 +18,10 @@
     "LNFDropAll": "เอาทุกอย่างมาให้ฉัน!",
     "LNFDropNOfX": "{WantItemCount} {WantItem}"
   },
+  "JunoConversationTaskNode_OfferingToNPC": {
+    "OfferXToNPC": "มอบ{ItemDisplayText}",
+    "OfferXToNPCMissing": "ข้อเสนอ {ItemDisplayText}"
+  },
   "JunoConversationTaskNode_RemoteCampRecruitment": {
     "JoinCamp": "เข้าร่วมค่าย"
   },
@@ -29,6 +33,9 @@
     "Finished": "เสร็จแล้ว!",
     "GetX": "รับ {0}"
   },
+  "JunoCoreMutators": {
+    "InitialLoadingTimedOut": "ไม่สามารถโหลดโลกนี้จนเสร็จได้ โปรดลองเข้าร่วมอีกครั้ง"
+  },
   "JunoGameStateComponent_GameEventStream": {
     "GameMemberAdded": "{0} <Yellow>เข้าสู่โลกแล้ว</>",
     "GameMemberDisconnected": "{0} <Yellow>ออกจากโลกแล้ว</>"
@@ -37,6 +44,16 @@
     "AddChargeCostUnits": "เพิ่มการชาร์จ",
     "ChargeCostUnits": "ชาร์จ",
     "CostFmtStr": "{CostValue} {ChargeType} {CostType}"
+  },
+  "JunoLandscapeIAD": {
+    "RequiredTerrainRecoveryFailed": "ไม่สามารถดาวน์โหลดภูมิประเทศที่จำเป็นสำหรับการเล่นต่อได้ โปรดลองอีกครั้ง",
+    "RequiredTerrainTimeout": "ไม่สามารถโหลดภูมิประเทศที่จำเป็นสำหรับการเล่นต่อได้ทันเวลา โปรดลองอีกครั้ง"
+  },
+  "JunoSpeakRecruitmentRequirement": {
+    "DefaultFormatText": "(PH) ฉันยังเข้าร่วมหมู่บ้านของคุณไม่ได้: {RequirementText}"
+  },
+  "JunoSpeakRelationshipQuest": {
+    "DefaultFormatText": "(PH) รู้ไหมว่าอะไรจะทำให้เราใกล้ชิดกันมากขึ้น? {QuestText}"
   },
   "JunoSpeech": {
     "JunoSpeech_UnknownParticipant": "???",
@@ -58,7 +75,7 @@
     "ArbitratedWorldOwnerBannedUser": "คุณถูกแบนจากโลกนี้ โปรดเลือกโลกอื่นเพื่อเข้าร่วม"
   },
   "UJunoGuidedBuildingInteractionComponent": {
-    "GetInteractionText": "เข้าคู่มือสร้าง"
+    "GetInteractionText": "เริ่มสร้าง!"
   },
   "UJunoPlayerBuildingComponent": {
     "MCPItemPlacedMessageDescription_ZeroLeft": "นี่คือโลกสุดท้ายของเพื่อนคุณที่คุณสามารถวางเนื้อหาที่คุณเป็นเจ้าของได้ในสัปดาห์นี้",

@@ -23,5 +23,9 @@
     "StalePlayerPersistenceHandlerErrorMessage": "完成初始化后玩家数据持久化处理程序失效",
     "UnableToCreatePlayerPersistenceErrorMessage": "无法创建玩家数据持久化处理程序",
     "InvalidPlayerPersistenceStorageErrorMessage": "无法获取有效的玩家永久存储"
+  },
+  "JunoSerializedStructStoreLibrary": {
+    "LoadStructure_UnresolvedOutValue": "未指定加载结构的放置位置。将结构连接至输出值引脚。",
+    "SaveStructure_UnresolvedValue": "未给保存建筑功能提供要保存的建筑。将结构连接至数值引脚。"
   }
 }

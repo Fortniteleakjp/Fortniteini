@@ -1,14 +1,14 @@
 {
   "": {
-    "DDEE012947E31A3917662580FB922519": "0",
+    "5ADB0EA04250B0AD09E8448408267E00": "0",
     "DA762C1E498FAEEED9C89A91A8215157": "Definisce le impostazioni condivise come ritmo e tonalità per tutti i dispositivi Patchwork. È possibile posizionare un solo Gestore musicale per isola.",
-    "FBFF03364804673303F1AA8E8E8B092B": "Definisce le impostazioni condivise come ritmo e tonalità per tutti i dispositivi Patchwork. È possibile posizionare un solo Gestore musicale per isola.",
-    "CFDDBA7D4135D72047B95C8CF99EF755": "Dispositivo d'esempio",
+    "FFAF981A454FF32D13E988A837100208": "Definisce le impostazioni condivise come ritmo e tonalità per tutti i dispositivi Patchwork. È possibile posizionare un solo Gestore musicale per isola.",
+    "C0F4948345DDF5142EC947BD8BBB4C77": "Dispositivo d'esempio",
     "416DF86E40AAAC5BE2BDABAD145FEE1E": "Globale Patchwork",
-    "9C0417B64497D18FCBCF56910FEE6B94": "Gestore musicale Patchwork",
+    "9A29923142F2D919FE6407ABB6CD6792": "Gestore musicale Patchwork",
     "C63C29394EB031FBFA48D1AB11F213AD": "Gestore musicale Patchwork",
-    "708C8B6C44CB965ECF3C80A308C0A427": "Indicazione del tempo:",
-    "6CFD94D04ADAFBC4B058B48B9E8C0223": "Quando abilitato, la riproduzione inizia dalla battuta 0. Quando disabilitato, è ancora possibile interagire con altri dispositivi e modificarli, ma la loro funzionalità sarà limitata."
+    "3D6C15E8490955E04DAFAE9D80BE3876": "Indicazione del tempo:",
+    "6E2D11564FD8677FF0ED8189DC6FE9A5": "Quando abilitato, la riproduzione inizia dalla battuta 0. Quando disabilitato, è ancora possibile interagire con altri dispositivi e modificarli, ma la loro funzionalità sarà limitata."
   },
   "Fort.Actor.Building.Defaults": {
     "OptionDefinitionContainer.LabelOverride": "Etichetta"
@@ -71,7 +71,7 @@
     "Device_ModularGlobalMusicController_C.KeyMode.Description": "Imposta la scala di tonalità o \"modo\" che gli altri dispositivi utilizzeranno per determinare le note disponibili.",
     "Device_ModularGlobalMusicController_C.TempoValue.Description": "Imposta la velocità della musica in battiti (quarti) al minuto.",
     "Device_ModularGlobalMusicController_C.Key.Description": "Imposta la tonalità o \"chiave\" che gli altri dispositivi utilizzeranno per determinare le note disponibili.",
-    "6582B4FB44F1BF4C243D5AB1EAAE86D1": "Tempo",
+    "A0376676429EB7F3FB10E197D5C62C80": "Tempo",
     "Device_ModularGlobalMusicController_C.TempoIn.DisplayName": "Ingresso Tempo",
     "Device_ModularGlobalMusicController_C.TimeSignatureBottomValue.Description": "Il numero inferiore per l'indicazione del tempo. Imposta la durata della nota per battuta.",
     "Device_ModularGlobalMusicController_C.TimeSignatureTopValue.Description": "Il numero superiore per l'indicazione del tempo. Imposta il numero di battiti in ogni battuta.",

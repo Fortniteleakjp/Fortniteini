@@ -449,6 +449,7 @@
     "Device_HUDController_V2_C.DisplayReticle.ShowPickaxeOnly.DisplayName": "곡괭이 조준선만 표시",
     "Device_HUDController_V2_C.DisplayReticle.ShowNonPickaxeOnly.DisplayName": "무기 조준선만 표시",
     "Device_HUDController_V2_C.OverrideTouchControlLayout.DisplayName": "터치 컨트롤 레이아웃 오버라이드",
+    "Device_HUDController_V2_C.Override Touch Control Pickup Button.DisplayName": "터치 컨트롤 줍기 버튼 오버라이드",
     "Device_HUDController_V2_C.PlayerInfoWidgetOverride.DisplayName": "플레이어 정보 위젯 오버라이드",
     "EEnabledOnPhase.Pre-Game Only.DisplayName": "게임 시작 전",
     "Device_HUDController_V2_C.Priority.DisplayName": "우선순위",

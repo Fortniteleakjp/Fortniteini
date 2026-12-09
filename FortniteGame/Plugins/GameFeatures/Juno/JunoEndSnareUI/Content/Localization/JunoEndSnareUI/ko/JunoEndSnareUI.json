@@ -1,0 +1,17 @@
+{
+  "": {
+    "F6493C1C44405991504CE2BECE15DE88": "<Boss>둠봇</>을 \r\n처치했습니다"
+  },
+  "DT_Juno_EndSnare_POIAnnouncements": {
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_TaskDescription": "닥터 둠을 처치하세요!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_TaskDescription": "닥터 둠의 병력을 물리치세요!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_TaskDescription": "닥터 둠의 병력을 처치하세요!",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_TaskDescription": "발전기를 파괴하세요!",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_POIName": "둠 초소",
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_POIName": "둠슈타트",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_POIName": "흐름석 둠 드릴",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_POIName": "마법공학 전파방해기",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_POIName": "독성 흐름석 주조장",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_TaskDescription": "정제된 흐름석을 사용해 마법공학 전파방해기를 제작하세요!"
+  }
+}

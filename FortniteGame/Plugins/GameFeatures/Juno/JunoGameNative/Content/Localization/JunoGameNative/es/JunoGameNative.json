@@ -18,6 +18,10 @@
     "LNFDropAll": "¡Dámelo todo!",
     "LNFDropNOfX": "{WantItemCount} {WantItem}."
   },
+  "JunoConversationTaskNode_OfferingToNPC": {
+    "OfferXToNPC": "Ofrecer {ItemDisplayText}",
+    "OfferXToNPCMissing": "Oferta {ItemDisplayText}"
+  },
   "JunoConversationTaskNode_RemoteCampRecruitment": {
     "JoinCamp": "Unirse al campamento"
   },
@@ -29,6 +33,9 @@
     "Finished": "¡Terminado!",
     "GetX": "Coger {0}"
   },
+  "JunoCoreMutators": {
+    "InitialLoadingTimedOut": "No se ha podido terminar de cargar este mundo. Vuelve a intentar unirte."
+  },
   "JunoGameStateComponent_GameEventStream": {
     "GameMemberAdded": "{0} <Yellow>ha entrado en el mundo</>",
     "GameMemberDisconnected": "{0} <Yellow>ha salido del mundo</>"
@@ -37,6 +44,16 @@
     "AddChargeCostUnits": "añadir carga",
     "ChargeCostUnits": "cargar",
     "CostFmtStr": "{CostValue} {ChargeType} {CostType}"
+  },
+  "JunoLandscapeIAD": {
+    "RequiredTerrainRecoveryFailed": "No se ha podido descargar el terreno necesario para seguir jugando. Inténtalo de nuevo.",
+    "RequiredTerrainTimeout": "El terreno necesario para seguir jugando no ha cargado a tiempo. Inténtalo de nuevo."
+  },
+  "JunoSpeakRecruitmentRequirement": {
+    "DefaultFormatText": "(PH) Todavía no me puedo unir a tu aldea: {RequirementText}"
+  },
+  "JunoSpeakRelationshipQuest": {
+    "DefaultFormatText": "(PH) ¿Sabes qué nos uniría más? {QuestText}"
   },
   "JunoSpeech": {
     "JunoSpeech_UnknownParticipant": "¿?",
@@ -58,7 +75,7 @@
     "ArbitratedWorldOwnerBannedUser": "Te han suspendido en este mundo. Elige otro mundo al que quieras unirte."
   },
   "UJunoGuidedBuildingInteractionComponent": {
-    "GetInteractionText": "Construcción guiada"
+    "GetInteractionText": "Empezar construcción"
   },
   "UJunoPlayerBuildingComponent": {
     "MCPItemPlacedMessageDescription_ZeroLeft": "Este es el último mundo de tus amigos en el que podrás colocar contenido en propiedad esta semana.",

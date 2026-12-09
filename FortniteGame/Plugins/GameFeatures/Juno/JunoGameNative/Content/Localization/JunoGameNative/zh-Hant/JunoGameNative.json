@@ -18,6 +18,10 @@
     "LNFDropAll": "給我全部的東西！",
     "LNFDropNOfX": "{WantItemCount} 個{WantItem}。"
   },
+  "JunoConversationTaskNode_OfferingToNPC": {
+    "OfferXToNPC": "提供 {ItemDisplayText}",
+    "OfferXToNPCMissing": "提供 {ItemDisplayText}"
+  },
   "JunoConversationTaskNode_RemoteCampRecruitment": {
     "JoinCamp": "加入營地"
   },
@@ -29,6 +33,9 @@
     "Finished": "完成！",
     "GetX": "取得{0}"
   },
+  "JunoCoreMutators": {
+    "InitialLoadingTimedOut": "無法完成載入此世界。請嘗試重新加入。"
+  },
   "JunoGameStateComponent_GameEventStream": {
     "GameMemberAdded": "{0} <Yellow>已進入世界</>",
     "GameMemberDisconnected": "{0} <Yellow>已退出世界</>"
@@ -37,6 +44,16 @@
     "AddChargeCostUnits": "增加充能",
     "ChargeCostUnits": "充能",
     "CostFmtStr": "{CostValue} {ChargeType} {CostType}"
+  },
+  "JunoLandscapeIAD": {
+    "RequiredTerrainRecoveryFailed": "繼續遊玩所需的地形無法下載。請稍後再試。請再試一次。",
+    "RequiredTerrainTimeout": "繼續遊玩所需的地形未能及時載入。請再試一次。"
+  },
+  "JunoSpeakRecruitmentRequirement": {
+    "DefaultFormatText": "(PH) 我現在還無法加入你的村莊：{RequirementText}"
+  },
+  "JunoSpeakRelationshipQuest": {
+    "DefaultFormatText": "(PH) 你知道怎麼樣能拉近我們之間的關係嗎？{QuestText}"
   },
   "JunoSpeech": {
     "JunoSpeech_UnknownParticipant": "？？？",
@@ -58,7 +75,7 @@
     "ArbitratedWorldOwnerBannedUser": "你已被此世界封鎖。請選擇另一個世界加入。"
   },
   "UJunoGuidedBuildingInteractionComponent": {
-    "GetInteractionText": "進入引導建物"
+    "GetInteractionText": "開始建造"
   },
   "UJunoPlayerBuildingComponent": {
     "MCPItemPlacedMessageDescription_ZeroLeft": "這個好友世界是你這週最後可以放置擁有的內容的世界。",

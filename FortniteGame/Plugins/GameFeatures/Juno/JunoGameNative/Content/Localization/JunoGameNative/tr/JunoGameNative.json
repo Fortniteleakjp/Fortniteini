@@ -18,6 +18,10 @@
     "LNFDropAll": "Her şeyi bana ver!",
     "LNFDropNOfX": "{WantItemCount} {WantItem}."
   },
+  "JunoConversationTaskNode_OfferingToNPC": {
+    "OfferXToNPC": "Teklif {ItemDisplayText}",
+    "OfferXToNPCMissing": "Teklif {ItemDisplayText}"
+  },
   "JunoConversationTaskNode_RemoteCampRecruitment": {
     "JoinCamp": "Kampa Katıl"
   },
@@ -29,6 +33,9 @@
     "Finished": "Tamamlandı!",
     "GetX": "{0} topla"
   },
+  "JunoCoreMutators": {
+    "InitialLoadingTimedOut": "Bu dünya yüklenemedi. Lütfen tekrar katılmayı dene."
+  },
   "JunoGameStateComponent_GameEventStream": {
     "GameMemberAdded": "{0} <Yellow>dünyaya girdi</>",
     "GameMemberDisconnected": "{0} <Yellow>dünyadan ayrıldı</>"
@@ -37,6 +44,16 @@
     "AddChargeCostUnits": "bedel ekle",
     "ChargeCostUnits": "Hızlı Koş",
     "CostFmtStr": "{CostValue} {ChargeType} {CostType}"
+  },
+  "JunoLandscapeIAD": {
+    "RequiredTerrainRecoveryFailed": "Oyuna devam etmek için gereken arazi indirilemedi. Lütfen tekrar dene.",
+    "RequiredTerrainTimeout": "Oyuna devam etmek için gereken arazi zamanında yüklenmedi. Lütfen tekrar dene."
+  },
+  "JunoSpeakRecruitmentRequirement": {
+    "DefaultFormatText": "(PH) Henüz köyüne katılamam: {RequirementText}"
+  },
+  "JunoSpeakRelationshipQuest": {
+    "DefaultFormatText": "(PH) Bizi neyin yakınlaştıracağını biliyor musun? {QuestText}"
   },
   "JunoSpeech": {
     "JunoSpeech_UnknownParticipant": "???",
@@ -58,7 +75,7 @@
     "ArbitratedWorldOwnerBannedUser": "Bu dünyadan uzaklaştırıldın. Lütfen katılmak için başka bir dünya seç."
   },
   "UJunoGuidedBuildingInteractionComponent": {
-    "GetInteractionText": "Rehberli İnşa Seti Gir"
+    "GetInteractionText": "İnşaya Başla!"
   },
   "UJunoPlayerBuildingComponent": {
     "MCPItemPlacedMessageDescription_ZeroLeft": "Bu, sahip olduğun içeriği bu hafta yerleştirebileceğin son arkadaş dünyası.",

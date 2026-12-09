@@ -1,14 +1,14 @@
 {
   "": {
-    "DDEE012947E31A3917662580FB922519": "0",
+    "5ADB0EA04250B0AD09E8448408267E00": "0",
     "DA762C1E498FAEEED9C89A91A8215157": "定義所有 Patchwork 裝置的共享設定，如拍速和調性。每座島嶼只能放置一個音樂管理器。",
-    "FBFF03364804673303F1AA8E8E8B092B": "定義所有 Patchwork 裝置的共享設定，如拍速和調性。每座島嶼只能放置一個音樂管理器。",
-    "CFDDBA7D4135D72047B95C8CF99EF755": "範例裝置",
+    "FFAF981A454FF32D13E988A837100208": "定義所有 Patchwork 裝置的共享設定，如拍速和調性。每座島嶼只能放置一個音樂管理器。",
+    "C0F4948345DDF5142EC947BD8BBB4C77": "範例裝置",
     "416DF86E40AAAC5BE2BDABAD145FEE1E": "Patchwork 全球",
-    "9C0417B64497D18FCBCF56910FEE6B94": "Patchwork 音樂管理器",
+    "9A29923142F2D919FE6407ABB6CD6792": "Patchwork 音樂管理器",
     "C63C29394EB031FBFA48D1AB11F213AD": "Patchwork 音樂管理器",
-    "708C8B6C44CB965ECF3C80A308C0A427": "拍號：",
-    "6CFD94D04ADAFBC4B058B48B9E8C0223": "啟用後從 0 節拍開始播放。停用後依然能和其他裝置互動並做修改，但功能會受限。"
+    "3D6C15E8490955E04DAFAE9D80BE3876": "拍號：",
+    "6E2D11564FD8677FF0ED8189DC6FE9A5": "啟用後從 0 節拍開始播放。停用後依然能和其他裝置互動並做修改，但功能會受限。"
   },
   "Fort.Actor.Building.Defaults": {
     "OptionDefinitionContainer.LabelOverride": "標籤"
@@ -71,7 +71,7 @@
     "Device_ModularGlobalMusicController_C.KeyMode.Description": "設定音符序列（即調式），讓其他裝置用來決定有哪些音符可用。",
     "Device_ModularGlobalMusicController_C.TempoValue.Description": "以每分鐘的節拍設定音樂的速度。",
     "Device_ModularGlobalMusicController_C.Key.Description": "設定音調中心（即調性），讓其他裝置用來決定有哪些音符可用。",
-    "6582B4FB44F1BF4C243D5AB1EAAE86D1": "節奏",
+    "A0376676429EB7F3FB10E197D5C62C80": "節奏",
     "Device_ModularGlobalMusicController_C.TempoIn.DisplayName": "拍速輸入",
     "Device_ModularGlobalMusicController_C.TimeSignatureBottomValue.Description": "拍號的下方數字。這是在設定每一拍的音符長度。",
     "Device_ModularGlobalMusicController_C.TimeSignatureTopValue.Description": "拍號的上方數字。這是設定每小節的節拍。",

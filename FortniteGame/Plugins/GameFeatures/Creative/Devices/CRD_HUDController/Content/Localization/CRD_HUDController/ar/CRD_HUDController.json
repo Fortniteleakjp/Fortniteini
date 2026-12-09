@@ -449,6 +449,7 @@
     "Device_HUDController_V2_C.DisplayReticle.ShowPickaxeOnly.DisplayName": "أظهر شبكة رماية الفأس فقط",
     "Device_HUDController_V2_C.DisplayReticle.ShowNonPickaxeOnly.DisplayName": "إظهار شبكات رماية الأسلحة فقط",
     "Device_HUDController_V2_C.OverrideTouchControlLayout.DisplayName": "تجاوز مخطط عناصر التحكم باللمس",
+    "Device_HUDController_V2_C.Override Touch Control Pickup Button.DisplayName": "تجاوز زر الالتقاط في عناصر التحكم باللمس",
     "Device_HUDController_V2_C.PlayerInfoWidgetOverride.DisplayName": "تجاوز أداة معلومات اللاعب",
     "EEnabledOnPhase.Pre-Game Only.DisplayName": "ما قبل اللعبة فقط",
     "Device_HUDController_V2_C.Priority.DisplayName": "الأولوية",

@@ -23,5 +23,9 @@
     "StalePlayerPersistenceHandlerErrorMessage": "Fortbestehende-Spielerdaten-Handler lief beim Abschluss der Initialisierung ab",
     "UnableToCreatePlayerPersistenceErrorMessage": "Fortbestehende-Spielerdaten-Handler konnte nicht erstellt werden",
     "InvalidPlayerPersistenceStorageErrorMessage": "„Fortbestehende Spielerdaten“-Speicherstand konnte nicht abgerufen werden"
+  },
+  "JunoSerializedStructStoreLibrary": {
+    "LoadStructure_UnresolvedOutValue": "„Gebäude laden“ wurde kein Ziel zum Ablegen des geladenen Gebäudes vorgegeben. Verbinde ein Gebäude mit dem „Ausgangs-Pin“.",
+    "SaveStructure_UnresolvedValue": "„Gebäude speichern“ hat kein Gebäude zum Speichern. Verbinde eine Struktur mit dem Wert-Pin."
   }
 }

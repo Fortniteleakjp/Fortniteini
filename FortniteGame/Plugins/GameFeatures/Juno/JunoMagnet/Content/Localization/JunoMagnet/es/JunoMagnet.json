@@ -1,0 +1,30 @@
+{
+  "": {
+    "3FDAA36543FF3800E281E1B4C303FA14": "Pestillo eléctrico",
+    "4C102C2E4C575C68999052B8C7D4A25F": "Frenesí de piedrafluida",
+    "B480689546A1ED50D2B411A4010CE8E8": "Frenesí de piedrafluida",
+    "CA5DE5B340224944DA35B5BAC4B650A7": "Frenesí de piedrafluida",
+    "23ADD09D450B03E9A848799559FE7EA0": "Firme y con las patas en la tierra.",
+    "870E6B5043484C7004CC48AC3BC5AC21": "Firme y con las patas en la tierra.",
+    "E9B1DC2A452484F33329BA912463EA46": "Firme y con las patas en la tierra.",
+    "39C5522E470F66AD317C129A2B7EA850": "Pestillo eléctrico montado",
+    "D7BD5EBC441E0AE54FFD38AF5D4D6B7E": "Pestillo eléctrico pequeño"
+  },
+  "Juno_GameplayItemToTagMapping": {
+    "58F39423429AAB328D30E89574E5B538": "Coloca vigas gravitatorias en estructuras existentes y objetos dinámicos.",
+    "8BBFC76544E7969C512999AB6557F61C": "Coloca vigas gravitatorias en estructuras existentes y objetos dinámicos.",
+    "E61108EC4B510E4D8607C39B077033B9": "Coloca vigas gravitatorias en estructuras existentes y objetos dinámicos.",
+    "483444FD45C6EF99CF763EABA983A8FF": "Pestillo eléctrico",
+    "13A38F6B48D52F031299E0B33EB0D64B": "Pestillo eléctrico montado",
+    "C179506648E3B0687A2306940442F9B9": "Pestillo eléctrico pequeño"
+  },
+  "PP_CraftingFormulas_GravityBeam": {
+    "0F7BCA344E796A04E6D1B98539612BBC": "Pestillo eléctrico",
+    "D67D8851413F6E97B9C905B92C60AC3E": "Pestillo eléctrico montado",
+    "CB6C79E642B69881EB1CF4B0BB79A72D": "Pestillo eléctrico pequeño"
+  },
+  "PP_CraftingFormulas_MagnetHinge": {
+    "SocketJoint_M_01_A_DisplayName": "Unión de encaje (M) (A)",
+    "SocketJoint_M_01_B_DisplayName": "Unión de encaje M (B)"
+  }
+}

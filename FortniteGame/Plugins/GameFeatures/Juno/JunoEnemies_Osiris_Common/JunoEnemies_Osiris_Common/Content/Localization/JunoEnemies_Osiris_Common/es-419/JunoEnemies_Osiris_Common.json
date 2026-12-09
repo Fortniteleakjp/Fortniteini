@@ -1,0 +1,23 @@
+{
+  "": {
+    "7B548EC9442D3E8083B79D9799BABD92": "Un pico básico que se usa para recolectar madera y piedra.",
+    "261DE297464BCA6DB1BAB1B5130AA411": "Hueso",
+    "4D846C9F4D7CDB54C5ACAA9A1627103E": "Hueso",
+    "84358AC0438EAFEAFFF806AB668F41FE": "Hueso",
+    "B68072394377385407FEDDA45839851D": "Hueso",
+    "F17DB10844ABDAFE2F2190A26D4B1F3A": "Hueso",
+    "5C58B09348C8EE7B4A2E97993068F48B": "Pico de hueso",
+    "81FA5C054339D7216EFDF59AED1AC67B": "Dinamita",
+    "A44952904BA1009798AF91B801439EA6": "Artefacto, objeto de utilidad, M80, granada",
+    "1994D3B64B4A2DB95973539A22D9954E": "Cuerpo a cuerpo tablón palo rama",
+    "B3C5BA2D459E31BB80DD45AA6C7CC7AF": "Arco a distancia",
+    "C641635E432CCCDEF2666EA847A52F6A": "Arco a distancia",
+    "EFF5A12443A1B4D32C590B87CC4AB9E4": "Arco a distancia",
+    "E3F4554E472AD539E5D546B1082AA5ED": "Se usa para hacer explotar cosas."
+  },
+  "Juno_UpdateItemData": {
+    "64E601EA400D919E66B1AA9E643630A7": "Una daga fuerte, ideal para el combate cuerpo a cuerpo. Inflige golpes críticos al estar detrás del objetivo.",
+    "17D77703489EF316BDE62BA6F1BA09D0": "Daga de cacería",
+    "23AE170C48EB20AD674B98A5B0CE5F69": "Será mejor que se cuiden las espaldas."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "": {
+    "F6493C1C44405991504CE2BECE15DE88": "<Boss>ドゥームボット</>を撃破した"
+  },
+  "DT_Juno_EndSnare_POIAnnouncements": {
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_TaskDescription": "ドクター・ドゥームを倒せ！",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_TaskDescription": "ドクター・ドゥームの軍勢を撃破しよう！",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_TaskDescription": "ドクター・ドゥームの軍勢を撃破しよう！",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_TaskDescription": "発電機を破壊せよ！",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Castle_POIName": "ドゥームの前哨基地",
+    "Juno.Encounters.POI.EndSnare.Type.DoomKeep_POIName": "ドゥーム・シュタット",
+    "Juno.Encounters.POI.EndSnare.Type.Destruction_POIName": "フラックスストーン ドゥームドリル",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_POIName": "マジテック・ジャマー",
+    "Juno.Encounters.POI.EndSnare.Type.Combat.Exclusive.Waves.Factory_POIName": "トキシック・フラックスストーンの鋳造所",
+    "Juno.Encounters.POI.EndSnare.Type.FinishBuild_TaskDescription": "加工済のフラックスストーンを使い、マジテック・ジャマーを作ろう！"
+  }
+}

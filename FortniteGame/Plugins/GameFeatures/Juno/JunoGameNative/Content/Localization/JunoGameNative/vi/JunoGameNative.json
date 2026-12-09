@@ -18,6 +18,10 @@
     "LNFDropAll": "Cho tôi mọi thứ!",
     "LNFDropNOfX": "{WantItemCount} {WantItem}."
   },
+  "JunoConversationTaskNode_OfferingToNPC": {
+    "OfferXToNPC": "Cung Cấp {ItemDisplayText}",
+    "OfferXToNPCMissing": "Ưu Đãi {ItemDisplayText}"
+  },
   "JunoConversationTaskNode_RemoteCampRecruitment": {
     "JoinCamp": "Tham Gia Trại"
   },
@@ -29,6 +33,9 @@
     "Finished": "Đã hoàn thành!",
     "GetX": "Nhận {0}"
   },
+  "JunoCoreMutators": {
+    "InitialLoadingTimedOut": "Không thể tải xong thế giới này. Vui lòng thử tham gia lại."
+  },
   "JunoGameStateComponent_GameEventStream": {
     "GameMemberAdded": "{0} <Yellow>đã vào thế giới</>",
     "GameMemberDisconnected": "{0} <Yellow>đã rời khỏi thế giới</>"
@@ -37,6 +44,16 @@
     "AddChargeCostUnits": "thêm lượt nạp",
     "ChargeCostUnits": "tiến công",
     "CostFmtStr": "{CostValue} {ChargeType} {CostType}"
+  },
+  "JunoLandscapeIAD": {
+    "RequiredTerrainRecoveryFailed": "Không thể tải xuống địa hình cần thiết để tiếp tục chơi. Xin hãy thử lại.",
+    "RequiredTerrainTimeout": "Địa hình cần thiết để tiếp tục chơi không kịp tải. Xin hãy thử lại."
+  },
+  "JunoSpeakRecruitmentRequirement": {
+    "DefaultFormatText": "(PH) Tôi chưa thể tham gia Ngôi Làng của bạn: {RequirementText}"
+  },
+  "JunoSpeakRelationshipQuest": {
+    "DefaultFormatText": "(PH) Bạn biết điều gì sẽ mang chúng ta lại gần hơn không? {QuestText}"
   },
   "JunoSpeech": {
     "JunoSpeech_UnknownParticipant": "???",
@@ -58,7 +75,7 @@
     "ArbitratedWorldOwnerBannedUser": "Bạn đã bị cấm khỏi thế giới này. Vui lòng chọn thế giới khác để tham gia."
   },
   "UJunoGuidedBuildingInteractionComponent": {
-    "GetInteractionText": "Vào Chế Độ Lắp Ráp Theo Hướng Dẫn"
+    "GetInteractionText": "Bắt Đầu Xây Dựng"
   },
   "UJunoPlayerBuildingComponent": {
     "MCPItemPlacedMessageDescription_ZeroLeft": "Đây là thế giớig bạn bè cuối cùng mà bạn có thể đặt nội dung thuộc sở hữu của mình trong tuần này.",

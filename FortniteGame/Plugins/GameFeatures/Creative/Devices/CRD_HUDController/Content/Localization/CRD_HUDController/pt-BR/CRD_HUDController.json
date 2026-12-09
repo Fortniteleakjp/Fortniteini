@@ -449,6 +449,7 @@
     "Device_HUDController_V2_C.DisplayReticle.ShowPickaxeOnly.DisplayName": "Apenas Picareta",
     "Device_HUDController_V2_C.DisplayReticle.ShowNonPickaxeOnly.DisplayName": "Apenas Armas",
     "Device_HUDController_V2_C.OverrideTouchControlLayout.DisplayName": "Sobrescrever Layout de Controles por Toque",
+    "Device_HUDController_V2_C.Override Touch Control Pickup Button.DisplayName": "Sobrescrever Botão de Coleta do Controle por Toque",
     "Device_HUDController_V2_C.PlayerInfoWidgetOverride.DisplayName": "Substituir Widget de Info do Jogador",
     "EEnabledOnPhase.Pre-Game Only.DisplayName": "Apenas Pré-jogo",
     "Device_HUDController_V2_C.Priority.DisplayName": "Prioridade",

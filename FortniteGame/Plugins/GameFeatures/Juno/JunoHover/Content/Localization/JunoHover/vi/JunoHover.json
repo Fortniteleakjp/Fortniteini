@@ -3,11 +3,16 @@
     "7DAA7C6648C0B3529C6E57B2CBB1EC3A": "({Display Name}) Lỗi:{Error} Khoảng Cách:{Distance} Vận Tốc Z Đã Lọc:{FilteredZVel} Vận Tốc XY:{XYVel} Lực Cản:{Drag}",
     "3CC94F8F45297974E1C35D9685815A54": "({Display Name}) Lỗi:{Error} Khoảng Cách:{Distance} Vận Tốc Z:{ZVell} Vận Tốc Z Đã Lọc:{FilteredZVel} Vận Tốc XY:{XYVel} Lực Cản:{Drag}\n\nSố Hạng Lò Xo:{SpringTerm} Số Hạng Giảm Chấn:{DampingTerm} Bù Trọng Lực:{GravityComp} Hệ Số Sức Mạnh@tỷ lệ:{NonLinearMult} Hệ Số Chống Trọng Lực@Tỷ Lệ:{AntiGravMult} Trọng Lượng MVC:{MVCWeight} Sức Mạnh Cơ Bản:{BaseStrength} Giảm Chấn Cơ Bản:{BaseDamp} Lực:{Force}",
     "206C90534C20352AFDBD7D9F0B750EEB": "Hoạt Động",
+    "14909CF746782754C10791B56D9F84F6": "Cao",
     "324DE0984B2B296AF61C8FA4C0FE0809": "Gạch Lơ Lửng",
+    "4C5DAF4946BB5A833CD8E6BAF9141105": "Chiều Cao Nâng",
+    "C18C085C44BBE098A97958A41DB73895": "Thấp",
+    "06E71A0E4BD743AEAA8265A2CB6152EF": "Vừa",
     "6E55EE474066CA53B893919614ED8813": "Tắt",
     "AB741086499C6245881F09941E804BD4": "Bật",
     "C82F1F784841D92DC159CDA539241DB8": "Đấu Tranh",
     "80B6F1A241AB20F40B747F877293A2B0": "Tấm Phẳng Khớp Xoay",
+    "9B4CFEE64DD2A891FCBAC6822C2B4E6A": "Bật/Tắt",
     "9AD17A8F487AF67CC7EA62A5CC10CF56": "{Display Name}\nVận Tốc: {Velocity}\nKhối Lượng: {Mass} Vận Tốc Góc:{AngularVelocity}"
   },
   "Juno_GameplayItemToTagMapping": {

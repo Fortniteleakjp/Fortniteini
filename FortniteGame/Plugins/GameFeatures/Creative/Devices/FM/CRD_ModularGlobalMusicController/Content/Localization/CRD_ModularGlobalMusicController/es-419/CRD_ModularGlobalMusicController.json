@@ -1,14 +1,14 @@
 {
   "": {
-    "DDEE012947E31A3917662580FB922519": "0",
+    "5ADB0EA04250B0AD09E8448408267E00": "0",
     "DA762C1E498FAEEED9C89A91A8215157": "Determina los ajustes compartidos, como el tempo y la tonalidad, para todos los dispositivos de Patchwork. Solo puede colocarse un gestor musical por isla.",
-    "FBFF03364804673303F1AA8E8E8B092B": "Determina los ajustes compartidos, como el tempo y la tonalidad, para todos los dispositivos de Patchwork. Solo puede colocarse un gestor musical por isla.",
-    "CFDDBA7D4135D72047B95C8CF99EF755": "Dispositivo de ejemplo",
+    "FFAF981A454FF32D13E988A837100208": "Determina los ajustes compartidos, como el tempo y la tonalidad, para todos los dispositivos de Patchwork. Solo puede colocarse un gestor musical por isla.",
+    "C0F4948345DDF5142EC947BD8BBB4C77": "Dispositivo de ejemplo",
     "416DF86E40AAAC5BE2BDABAD145FEE1E": "Patchwork global",
-    "9C0417B64497D18FCBCF56910FEE6B94": "Gestor musical de Patchwork",
+    "9A29923142F2D919FE6407ABB6CD6792": "Gestor musical de Patchwork",
     "C63C29394EB031FBFA48D1AB11F213AD": "Gestor musical de Patchwork",
-    "708C8B6C44CB965ECF3C80A308C0A427": "Compás:",
-    "6CFD94D04ADAFBC4B058B48B9E8C0223": "Si se habilita, la reproducción comenzará desde el principio (beat 0). Si se deshabilita, se podrá interactuar con otros dispositivos y modificarlos, pero su funcionalidad será limitada."
+    "3D6C15E8490955E04DAFAE9D80BE3876": "Compás:",
+    "6E2D11564FD8677FF0ED8189DC6FE9A5": "Si se habilita, la reproducción comenzará desde el principio (beat 0). Si se deshabilita, se podrá interactuar con otros dispositivos y modificarlos, pero su funcionalidad será limitada."
   },
   "Fort.Actor.Building.Defaults": {
     "OptionDefinitionContainer.LabelOverride": "Etiqueta"
@@ -71,7 +71,7 @@
     "Device_ModularGlobalMusicController_C.KeyMode.Description": "Establece la secuencia de notas, o el modo, que otros dispositivos usarán para determinar qué notas están disponibles.",
     "Device_ModularGlobalMusicController_C.TempoValue.Description": "Establece la velocidad de la música en beats por minuto.",
     "Device_ModularGlobalMusicController_C.Key.Description": "Establece el centro de la tonalidad, o del tono, que otros dispositivos usarán para determinar qué notas están disponibles.",
-    "6582B4FB44F1BF4C243D5AB1EAAE86D1": "Tempo",
+    "A0376676429EB7F3FB10E197D5C62C80": "Tempo",
     "Device_ModularGlobalMusicController_C.TempoIn.DisplayName": "Entrada de tempo",
     "Device_ModularGlobalMusicController_C.TimeSignatureBottomValue.Description": "El valor inferior para el compás. Esto establece la longitud de notas por beat.",
     "Device_ModularGlobalMusicController_C.TimeSignatureTopValue.Description": "El valor superior para el compás. Esto establece los beats por compás.",

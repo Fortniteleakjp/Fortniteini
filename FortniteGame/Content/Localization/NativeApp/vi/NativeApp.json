@@ -2,6 +2,9 @@
   "FORTMOBILE_HUDLAYOUTPROFILE": {
     "HUDProfileContainerSaveSlotTitle": "{0} Sao Chép"
   },
+  "FortGameInstance": {
+    "OnDemandMapInstallFailed": "Không thể tải xuống nội dung cần thiết để tham gia trận đấu này. Vui lòng kiểm tra kết nối của bạn và thử lại."
+  },
   "Fortnite": {
     "DoubleElimination": "Hạ Gục Kép",
     "Down": "Xuống",

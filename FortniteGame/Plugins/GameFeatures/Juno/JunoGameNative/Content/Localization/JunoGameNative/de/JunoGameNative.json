@@ -18,6 +18,10 @@
     "LNFDropAll": "Gib mir alles!",
     "LNFDropNOfX": "{WantItemCount} {WantItem}"
   },
+  "JunoConversationTaskNode_OfferingToNPC": {
+    "OfferXToNPC": "Angebot {ItemDisplayText}",
+    "OfferXToNPCMissing": "Angebot {ItemDisplayText}"
+  },
   "JunoConversationTaskNode_RemoteCampRecruitment": {
     "JoinCamp": "Dem Lager anschließen"
   },
@@ -29,6 +33,9 @@
     "Finished": "Abgeschlossen!",
     "GetX": "{0} erhalten"
   },
+  "JunoCoreMutators": {
+    "InitialLoadingTimedOut": "Diese Welt konnte nicht fertig geladen werden. Bitte versuche erneut beizutreten."
+  },
   "JunoGameStateComponent_GameEventStream": {
     "GameMemberAdded": "{0} <Yellow>hat die Welt betreten</>",
     "GameMemberDisconnected": "{0} <Yellow>hat die Welt verlassen</>"
@@ -37,6 +44,16 @@
     "AddChargeCostUnits": "Ladung hinzufügen",
     "ChargeCostUnits": "ladung",
     "CostFmtStr": "{CostValue} {ChargeType} {CostType}"
+  },
+  "JunoLandscapeIAD": {
+    "RequiredTerrainRecoveryFailed": "Das Terrain, das zum Weiterspielen benötigt wird, konnte nicht heruntergeladen werden. Bitte versuche es erneut.",
+    "RequiredTerrainTimeout": "Das benötigte Terrain zum Weiterspielen wurde nicht rechtzeitig geladen. Bitte versuche es erneut."
+  },
+  "JunoSpeakRecruitmentRequirement": {
+    "DefaultFormatText": "(PH) Ich kann deinem Dorf noch nicht beitreten: {RequirementText}"
+  },
+  "JunoSpeakRelationshipQuest": {
+    "DefaultFormatText": "(PH) Weißt du, was uns näherbringen würde? {QuestText}"
   },
   "JunoSpeech": {
     "JunoSpeech_UnknownParticipant": "???",
@@ -58,7 +75,7 @@
     "ArbitratedWorldOwnerBannedUser": "Du wurdest von dieser Welt gesperrt. Bitte wähle eine andere Welt, der du beitreten möchtest."
   },
   "UJunoGuidedBuildingInteractionComponent": {
-    "GetInteractionText": "Angeleitetes Bauen starten"
+    "GetInteractionText": "Starte mit dem Bauen!"
   },
   "UJunoPlayerBuildingComponent": {
     "MCPItemPlacedMessageDescription_ZeroLeft": "Dies ist die letzte Welt eines Freundes, auf der du diese Woche Inhalte im Besitz platzieren kannst.",

@@ -1,14 +1,14 @@
 {
   "": {
-    "DDEE012947E31A3917662580FB922519": "0",
+    "5ADB0EA04250B0AD09E8448408267E00": "0",
     "DA762C1E498FAEEED9C89A91A8215157": "Determina as configurações compartilhadas, como compasso e nota fundamental, para todos os dispositivos Patchwork. Apenas um Gerenciador de Música pode ser colocado por Ilha.",
-    "FBFF03364804673303F1AA8E8E8B092B": "Determina as configurações compartilhadas, como compasso e nota fundamental, para todos os dispositivos Patchwork. Apenas um Gerenciador de Música pode ser colocado por Ilha.",
-    "CFDDBA7D4135D72047B95C8CF99EF755": "Exemplo de dispositivo",
+    "FFAF981A454FF32D13E988A837100208": "Determina as configurações compartilhadas, como compasso e nota fundamental, para todos os dispositivos Patchwork. Apenas um Gerenciador de Música pode ser colocado por Ilha.",
+    "C0F4948345DDF5142EC947BD8BBB4C77": "Dispositivo de Exemplo",
     "416DF86E40AAAC5BE2BDABAD145FEE1E": "Composição Global",
-    "9C0417B64497D18FCBCF56910FEE6B94": "Gerenciador de Música do Patchwork",
+    "9A29923142F2D919FE6407ABB6CD6792": "Gerenciador de Música do Patchwork",
     "C63C29394EB031FBFA48D1AB11F213AD": "Gerenciador de Música do Patchwork",
-    "708C8B6C44CB965ECF3C80A308C0A427": "Tempo Rítmico:",
-    "6CFD94D04ADAFBC4B058B48B9E8C0223": "Quando habilitado, a reprodução da batida começa em 0. Quando desabilitado, ainda é possível interagir e modificar outros dispositivos, mas a funcionalidade deles será limitada."
+    "3D6C15E8490955E04DAFAE9D80BE3876": "Tempo Rítmico:",
+    "6E2D11564FD8677FF0ED8189DC6FE9A5": "Quando habilitado, a reprodução da batida começa em 0. Quando desabilitado, ainda é possível interagir e modificar outros dispositivos, mas a funcionalidade deles será limitada."
   },
   "Fort.Actor.Building.Defaults": {
     "OptionDefinitionContainer.LabelOverride": "Rótulo"
@@ -71,7 +71,7 @@
     "Device_ModularGlobalMusicController_C.KeyMode.Description": "Determina a sequência de notas, ou modo, que outros dispositivos usarão para determinar as notas disponíveis.",
     "Device_ModularGlobalMusicController_C.TempoValue.Description": "Determina a velocidade da música em batidas por minuto.",
     "Device_ModularGlobalMusicController_C.Key.Description": "Determina o centro tonal, ou o tom, que outros dispositivos usarão para determinar as notas disponíveis.",
-    "6582B4FB44F1BF4C243D5AB1EAAE86D1": "Compasso",
+    "A0376676429EB7F3FB10E197D5C62C80": "Compasso",
     "Device_ModularGlobalMusicController_C.TempoIn.DisplayName": "Entrada do Compasso",
     "Device_ModularGlobalMusicController_C.TimeSignatureBottomValue.Description": "O menor valor possível do tempo rítmico. Determina a duração da nota por batida.",
     "Device_ModularGlobalMusicController_C.TimeSignatureTopValue.Description": "O maior valor possível do tempo rítmico. Determina as batidas por compasso.",

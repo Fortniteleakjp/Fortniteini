@@ -125,6 +125,7 @@
     "FortniteEarlyStartupPatcher.UpdateSizeEstimate": "Tamaño de la actualización: {PatchSizeEstimate}",
     "EarlyStartupPatcher.NotificationsPermissionModalBody.Alt": "Te avisaremos cuando tengas que volver y terminar la instalación.\n\nAdemás, recibe notificaciones de invitaciones de grupo, actualizaciones de juego y mucho más.",
     "EarlyStartupPatcher.NotificationsPermissionModalBody.iOS": "Te avisaremos cuando tengas que volver y terminar la instalación.\n\nAdemás, recibe notificaciones de invitaciones de grupo, actualizaciones de juego y mucho más.",
-    "FortniteEarlyStartupPatcher.AppCanBeMinimized": "Es posible salir de la aplicación durante la descarga, te notificaremos cuando puedas volver."
+    "FortniteEarlyStartupPatcher.AppCanBeMinimized": "Es posible salir de la aplicación durante la descarga, te notificaremos cuando puedas volver.",
+    "EarlyStartupPatcher.EvoProgress": "{0}/100"
   }
 }

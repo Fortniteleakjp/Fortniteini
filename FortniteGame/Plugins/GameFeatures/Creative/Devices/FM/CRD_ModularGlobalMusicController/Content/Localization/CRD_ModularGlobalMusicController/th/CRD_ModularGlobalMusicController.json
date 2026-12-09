@@ -1,14 +1,14 @@
 {
   "": {
-    "DDEE012947E31A3917662580FB922519": "0",
+    "5ADB0EA04250B0AD09E8448408267E00": "0",
     "DA762C1E498FAEEED9C89A91A8215157": "กำหนดการตั้งค่าที่แบ่งปันร่วมกัน เช่น เทมโปและคีย์สำหรับอุปกรณ์ Patchwork ทุกเครื่อง สามารถวางตัวจัดการดนตรีได้เพียงหนึ่งเครื่องต่อหนึ่งเกาะ",
-    "FBFF03364804673303F1AA8E8E8B092B": "กำหนดการตั้งค่าที่แบ่งปันร่วมกัน เช่น เทมโปและคีย์สำหรับอุปกรณ์ Patchwork ทุกเครื่อง สามารถวางตัวจัดการดนตรีได้เพียงหนึ่งเครื่องต่อหนึ่งเกาะ",
-    "CFDDBA7D4135D72047B95C8CF99EF755": "ตัวอย่างอุปกรณ์",
+    "FFAF981A454FF32D13E988A837100208": "กำหนดการตั้งค่าที่แบ่งปันร่วมกัน เช่น เทมโปและคีย์สำหรับอุปกรณ์ Patchwork ทุกเครื่อง สามารถวางตัวจัดการดนตรีได้เพียงหนึ่งเครื่องต่อหนึ่งเกาะ",
+    "C0F4948345DDF5142EC947BD8BBB4C77": "ตัวอย่างอุปกรณ์",
     "416DF86E40AAAC5BE2BDABAD145FEE1E": "Patchwork Global",
-    "9C0417B64497D18FCBCF56910FEE6B94": "ตัวจัดการดนตรี Patchwork",
+    "9A29923142F2D919FE6407ABB6CD6792": "ตัวจัดการดนตรี Patchwork",
     "C63C29394EB031FBFA48D1AB11F213AD": "ตัวจัดการดนตรี Patchwork",
-    "708C8B6C44CB965ECF3C80A308C0A427": "เครื่องหมายกำหนดจังหวะ:",
-    "6CFD94D04ADAFBC4B058B48B9E8C0223": "เมื่อเปิดใช้งาน การเล่นจะเริ่มจากจังหวะที่ 0 เมื่อปิดใช้งาน จะยังสามารถโต้ตอบและแก้ไขอุปกรณ์อื่น ๆ ได้ แต่ฟังก์ชันการใช้งานจะถูกจำกัด"
+    "3D6C15E8490955E04DAFAE9D80BE3876": "เครื่องหมายกำหนดจังหวะ:",
+    "6E2D11564FD8677FF0ED8189DC6FE9A5": "เมื่อเปิดใช้งาน การเล่นจะเริ่มจากจังหวะที่ 0 เมื่อปิดใช้งาน จะยังสามารถโต้ตอบและแก้ไขอุปกรณ์อื่น ๆ ได้ แต่ฟังก์ชันการใช้งานจะถูกจำกัด"
   },
   "Fort.Actor.Building.Defaults": {
     "OptionDefinitionContainer.LabelOverride": "ป้าย"
@@ -24,7 +24,7 @@
     "EFabricMetasoundMusicEventPriority.BelowEmotes.DisplayName": "ต่ำกว่าอีโมต",
     "EJamFabricSyncType.Bidirectional.DisplayName": "สองทิศทาง",
     "EMusicKey.C.DisplayName": "C",
-    "EEnabledOnPhase.Create Only.DisplayName": "เฉพาะสร์าง",
+    "EEnabledOnPhase.Create Only.DisplayName": "สร้างเท่านั้น",
     "EMusicKey.Db.DisplayName": "C♯/D♭",
     "EMusicKey.D.DisplayName": "D",
     "Device_ModularGlobalMusicController_C.AllowPortSelection.Description": "กำหนดว่าเครื่องมือ Patchwork สามารถเข้าถึงพอร์ตอินพุตหรือเอาต์พุตของสายเคเบิลบนอุปกรณ์ได้หรือไม่",
@@ -61,8 +61,8 @@
     "E_Fabric_LegalText.Patchwork.DisplayName": "Patchwork",
     "Device_ModularGlobalMusicController_C.JamSettingsControl.FabricControlsJam.DisplayName": "การควบคุมของ Patchwork",
     "Device_ModularGlobalMusicController_C.LegalInfo.Description": "โปรดทราบ: การใช้อุปกรณ์เสียง Patchwork จะจำกัดเฉพาะการสร้างสรรค์ผลงานดนตรีใหม่และเป็นผลงานต้นฉบับเท่านั้น",
-    "Device_ModularGlobalMusicController_C.PowerButtonIn.DisplayName": "ปุ่มเปิด/ปิดขาเข้า",
-    "EEnabledOnPhase.Pre-Game Only.DisplayName": "เฉพาะแมตช์ที่รอเริ่ม",
+    "Device_ModularGlobalMusicController_C.PowerButtonIn.DisplayName": "ปุ่มเปิด/ปิด",
+    "EEnabledOnPhase.Pre-Game Only.DisplayName": "ช่วงก่อนเริ่มเกมเท่านั้น",
     "Device_ModularGlobalMusicController_C.KeyIn.Description": "กำหนดอินพุตให้กับเมนูแบบหมุนสำหรับคีย์ของอุปกรณ์นี้",
     "Device_ModularGlobalMusicController_C.ModeIn.Description": "กำหนดอินพุตให้กับเมนูแบบหมุนสำหรับโหมดของอุปกรณ์นี้",
     "Device_ModularGlobalMusicController_C.TempoIn.Description": "กำหนดอินพุตให้กับปุ่มหมุนปรับเทมโปของอุปกรณ์นี้",
@@ -71,7 +71,7 @@
     "Device_ModularGlobalMusicController_C.KeyMode.Description": "กำหนดลำดับของโน้ต หรือโหมด ที่อุปกรณ์อื่นจะใช้ในการกำหนดว่าโน้ตใดสามารถใช้งานได้",
     "Device_ModularGlobalMusicController_C.TempoValue.Description": "กำหนดความเร็วของดนตรีในหน่วยจังหวะต่อนาที",
     "Device_ModularGlobalMusicController_C.Key.Description": "กำหนดศูนย์กลางของโทนเสียง หรือคีย์ ที่อุปกรณ์อื่นจะใช้ในการกำหนดว่าโน้ตใดบ้างที่สามารถใช้ได้",
-    "6582B4FB44F1BF4C243D5AB1EAAE86D1": "เทมโป",
+    "A0376676429EB7F3FB10E197D5C62C80": "เทมโป",
     "Device_ModularGlobalMusicController_C.TempoIn.DisplayName": "เทมโปขาเข้า",
     "Device_ModularGlobalMusicController_C.TimeSignatureBottomValue.Description": "ค่าตัวเลขด้านล่างของเครื่องหมายกำหนดจังหวะ ค่านี้ใช้กำหนดความยาวของโน้ตต่อหนึ่งจังหวะ",
     "Device_ModularGlobalMusicController_C.TimeSignatureTopValue.Description": "ค่าตัวเลขด้านบนของเครื่องหมายกำหนดจังหวะ ค่านี้ใช้กำหนดจำนวนจังหวะต่อหนึ่งห้อง",

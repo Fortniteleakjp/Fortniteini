@@ -15,18 +15,18 @@
     "1698974C46A90E20604D21BB850149FE": "غضب قمة 4",
     "96F30C124D97236C1039428F0ED3FB2C": "غضب قمة 4",
     "9AF379BD41AED1FFBDBC898B76D03198": "قمة الإلهام.",
-    "BD73B5584E28FBB049C627BCB4B934BA": "ستحتاج إلى <EmphA>بلورة تالفة</> و<EmphA>قاطعة جواهر</>.",
-    "19CC8E6C4A0EBC05523D13B480BC3BFA": "مورد تصنيع"
+    "856B4B334902DB15EEAD08B0643739F6": "ستحتاج إلى <EmphA>بلورة تالفة</> و<EmphA>قاطعة جواهر</>.",
+    "697CCDBD4BC50B13AE3E1989E2FD4D7B": "مورد تصنيع"
   },
   "Juno_GameplayItemCraftingFormulas_CutCorruptedCrystalMaterial": {
     "CutCorruptedCrystal_DisplayName": "بلورة تالفة مصقولة",
     "EssenceOfSpireWrathIV_DisplayName": "غضب القمة 4"
   },
   "Juno_GameplayItemToTagMapping": {
-    "A623134E47F36B4867D2559117996AF6": "بلورة تالفة مصقولة"
+    "E785F1724CBBC79ED068FD8877E1DFE9": "بلورة تالفة مصقولة"
   },
   "Juno_UpdateItemData": {
-    "89238479458E64E9C358C986EFA5832A": "حادة للغاية.",
-    "6BA4926A4017F26CA4BA1E9607643091": "لتصنيع أسلحة خفيفة. مصقولة من بلورة تالفة."
+    "0EFC9DC34B4DE777AC4EF1A37EAAA450": "مادة تصنيع. مصقولة من بلورة تالفة.",
+    "BA5AA6814B4BEA88B27138B6B6D05DC2": "حادة للغاية."
   }
 }

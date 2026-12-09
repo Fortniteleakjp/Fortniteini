@@ -23,5 +23,9 @@
     "StalePlayerPersistenceHandlerErrorMessage": "Stale player persistence handler upon completing initialization",
     "UnableToCreatePlayerPersistenceErrorMessage": "Unable to create player persistence handler",
     "InvalidPlayerPersistenceStorageErrorMessage": "Unable to retrieve valid player persistence storage"
+  },
+  "JunoSerializedStructStoreLibrary": {
+    "LoadStructure_UnresolvedOutValue": "Load Structure was given nowhere to put the loaded structure. Connect a structure to the Out Value pin.",
+    "SaveStructure_UnresolvedValue": "Save Structure was given no structure to save. Connect a structure to the Value pin."
   }
 }

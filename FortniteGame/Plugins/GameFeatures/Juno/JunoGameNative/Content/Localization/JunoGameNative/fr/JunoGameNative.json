@@ -18,6 +18,10 @@
     "LNFDropAll": "Donnez-moi tout !",
     "LNFDropNOfX": "{WantItem} x{WantItemCount}."
   },
+  "JunoConversationTaskNode_OfferingToNPC": {
+    "OfferXToNPC": "Offrir {ItemDisplayText}",
+    "OfferXToNPCMissing": "Offre {ItemDisplayText}"
+  },
   "JunoConversationTaskNode_RemoteCampRecruitment": {
     "JoinCamp": "Rejoindre le camp"
   },
@@ -29,6 +33,9 @@
     "Finished": "Terminé !",
     "GetX": "{0}"
   },
+  "JunoCoreMutators": {
+    "InitialLoadingTimedOut": "Impossible de terminer le chargement de ce monde. Veuillez essayer de rejoindre à nouveau."
+  },
   "JunoGameStateComponent_GameEventStream": {
     "GameMemberAdded": "{0} <Yellow>a rejoint le monde</>.",
     "GameMemberDisconnected": "{0} <Yellow>a quitté le monde</>."
@@ -37,6 +44,16 @@
     "AddChargeCostUnits": "ajouter une charge",
     "ChargeCostUnits": "Charge",
     "CostFmtStr": "{CostValue} {ChargeType} {CostType}"
+  },
+  "JunoLandscapeIAD": {
+    "RequiredTerrainRecoveryFailed": "Le terrain requis pour continuer à jouer n'a pas pu être téléchargé. Veuillez réessayer.",
+    "RequiredTerrainTimeout": "Le terrain requis pour continuer à jouer n'a pas pu être chargé à temps. Veuillez réessayer."
+  },
+  "JunoSpeakRecruitmentRequirement": {
+    "DefaultFormatText": "(PH) Je ne peux pas encore rejoindre votre village : {RequirementText}"
+  },
+  "JunoSpeakRelationshipQuest": {
+    "DefaultFormatText": "(PH) Vous savez ce qui nous rapprocherait ? {QuestText}"
   },
   "JunoSpeech": {
     "JunoSpeech_UnknownParticipant": "???",
@@ -58,7 +75,7 @@
     "ArbitratedWorldOwnerBannedUser": "Vous avez été banni(e) de ce monde. Veuillez choisir un autre monde."
   },
   "UJunoGuidedBuildingInteractionComponent": {
-    "GetInteractionText": "Commencer la construction guidée"
+    "GetInteractionText": "Commencer la construction"
   },
   "UJunoPlayerBuildingComponent": {
     "MCPItemPlacedMessageDescription_ZeroLeft": "Il s'agit du dernier des mondes de vos amis dans lequel vous pouvez placer du contenu acheté cette semaine.",
