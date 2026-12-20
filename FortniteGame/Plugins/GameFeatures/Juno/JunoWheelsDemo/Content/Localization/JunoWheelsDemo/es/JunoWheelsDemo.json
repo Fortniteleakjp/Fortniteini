@@ -72,15 +72,5 @@
     "D175A9924B233DE99ECF928D5093C55E": "Gira cuando recibe una señal desde un asiento del conductor. Consume una cantidad moderada de energía por segundo de un centro de energía.",
     "9D108FBF47E0E6C320FD73A2BF3331B2": "Gira cuando recibe una señal desde un asiento del conductor. Consume cierta cantidad de energía por segundo de un centro de energía.",
     "D5634AB14129E49555EB3092D966BC2F": "Gira cuando recibe una señal desde un asiento del conductor. Consume cierta cantidad de energía por segundo de un centro de energía."
-  },
-  "PP_CraftingFormulas_WheelPlacer": {
-    "WheelPowerLarge_DisplayName": "Rueda energizada (grande)",
-    "WheelLarge_DisplayName": "Rueda sencilla (grande)",
-    "WheelSteerLarge_DisplayName": "Rueda girable (grande)",
-    "WheelPowerMedium_DisplayName": "Rueda energizada (mediana)",
-    "WheelSteerMedium_DisplayName": "Rueda girable (mediana)",
-    "WheelPowerSmall_DisplayName": "Rueda energizada (pequeña) ",
-    "Wheel_DisplayName": "Rueda sencilla (pequeña)",
-    "WheelSteerSmall_DisplayName": "Rueda girable (pequeña)"
   }
 }

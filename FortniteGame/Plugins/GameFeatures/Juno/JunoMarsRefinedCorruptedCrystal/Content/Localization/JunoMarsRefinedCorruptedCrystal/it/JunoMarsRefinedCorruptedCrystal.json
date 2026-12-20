@@ -18,10 +18,6 @@
     "856B4B334902DB15EEAD08B0643739F6": "Ti serviranno un <EmphA>cristallo corrotto</> e un <EmphA>tagliagemme</>.",
     "697CCDBD4BC50B13AE3E1989E2FD4D7B": "risorsa per creazione"
   },
-  "Juno_GameplayItemCraftingFormulas_CutCorruptedCrystalMaterial": {
-    "CutCorruptedCrystal_DisplayName": "Cristallo corrotto intagliato",
-    "EssenceOfSpireWrathIV_DisplayName": "Furia della Guglia IV"
-  },
   "Juno_GameplayItemToTagMapping": {
     "E785F1724CBBC79ED068FD8877E1DFE9": "Cristallo corrotto intagliato"
   },

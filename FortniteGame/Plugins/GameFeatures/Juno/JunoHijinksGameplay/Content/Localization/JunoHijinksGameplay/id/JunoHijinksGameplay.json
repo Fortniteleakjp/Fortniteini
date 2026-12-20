@@ -24,24 +24,6 @@
     "C47866DF4D1617BCB9170DA533B73B3D": "[PH] Steal life on kill!",
     "71A315D041D4D11C9C91CCB789CC2249": "[PH] Survive Lethal Damage!"
   },
-  "Juno_GameplayItemCraftingFormulas_Hijinks": {
-    "BaitBucket_T2_DisplayName": "Ember Umpan",
-    "BaitBucket_T3_DisplayName": "Ember Umpan",
-    "BaitBucket_T4_DisplayName": "Ember Umpan",
-    "CauldronWorkBench_DisplayName": "Ketel",
-    "IceCream_Snowberry_Potion_DisplayName": "Es Krim Chillberi",
-    "DeftCheese_DisplayName": "Keju Deft",
-    "SlapPotion_DisplayName": "Ramuan Gegabah",
-    "FoodProcessorT2_DisplayName": "Mesin Jus",
-    "LargeHealthPotion_DisplayName": "Ramuan HP Jumbo",
-    "KlomHomePotion_DisplayName": "Ramuan Rumah Klom",
-    "SnowberryPotion_DisplayName": "Ramuan Terampil",
-    "SlurpPotion_DisplayName": "Ramuan Slurp",
-    "SmallHealthPotion_DisplayName": "Ramuan HP Kecil",
-    "IceCream_Spicy_Potion_DisplayName": "Es Krim Pedas",
-    "StormPotion_DisplayName": "Ramuan Buah Badai",
-    "TropicalPotion_DisplayName": "Ramuan Kokoh"
-  },
   "Juno_GameplayItemToTagMapping": {
     "FF57B7FC4313F112B1386F8664A02965": "Stasiun perakitan untuk meracik ramuan kuat untuk boost dan manfaat singkat."
   },

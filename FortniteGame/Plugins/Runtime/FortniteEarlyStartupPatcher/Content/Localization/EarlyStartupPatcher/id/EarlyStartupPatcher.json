@@ -115,6 +115,7 @@
     "EarlyStartupPatcher.InstallingFiles": "MENGINSTAL",
     "EarlyStartupPatcher.Initializing": "Menginisialisasi",
     "FortniteEarlyStartupPatcher.AppMustBeInForeground": "Biarkan Fortnite terbuka untuk menyelesaikan penginstalan.",
+    "FortniteEarlyStartupPatcher.AppMustBeInForeground_Evo": "Biarkan aplikasi terbuka untuk menyelesaikan instalasi.",
     "EarlyStartupPatcher.NotificationsPermissionModal_DeclineButton_iOS": "MUNGKIN NANTI",
     "EarlyStartupPatcher.BackgroundAppRefreshSettingsModal_DeclineButton": "Tidak, terima kasih",
     "EarlyStartupPatcher.NotificationsPermissionModal_DeclineButton": "Tidak sekarang",

@@ -1,6 +1,7 @@
 {
   "": {
     "1BB5573D41B442D36C46FFAC292AF786": "<img id=\"Move\"/> Taşı, <img id=\"Delete\"/>Sil veya <img id=\"Save\"/> Parçayı/Parçaları Kaydet",
+    "455967E7404980E4720FC18CBF6520F7": "Bir parçaya nişan al ve parçayı seçmek için <keybind>MultiSelect</> tuşuna bas",
     "6D28B18A4BCD46B520CCF4B2CE98E1C6": "İptal",
     "C05E3DEC468DD00D87D286B153F816D4": "İptal Et",
     "754DE06B4489E338AF8ADDAD2A23D040": "Sil",
@@ -9,6 +10,7 @@
     "3C8A49304139E712E1EAC2B32B1F15F9": "DÜZENLEME MODU",
     "95CEB5B04F2AC886B2CD00AAB26C3D55": "DüzenlemeModu",
     "6C04DF4D49D4D197DE4E5C82BFB82AB6": "Tüm bağlı parçaları seçmek için <img id=\"SelectBuild\"/> basılı tut",
+    "BF64CDD64EAC5742B469BDA2EB4F6F32": "Bağlı tüm parçaları seçmek için <keybind>SelectAll</> tuşuna basılı tut ",
     "05563E80401908D7AFB2EEA6C117E987": "Hareket Ettir",
     "FD661D894EC1111051E73EB89E4735F8": "Hareket Et",
     "1FCE96764F416DB9CF96BE85B6A8AC66": "Yerleştir",

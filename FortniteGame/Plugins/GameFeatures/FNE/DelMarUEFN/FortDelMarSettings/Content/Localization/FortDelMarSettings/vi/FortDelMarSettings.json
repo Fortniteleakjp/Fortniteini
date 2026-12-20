@@ -135,7 +135,7 @@
     "F89541B6438960B823E282AC3680BF67": "Phương Tiện - Rocket Racing"
   },
   "FortDelMarSetting": {
-    "DelMarAerialPitchActivation_Description": "Cần phải nhấn thêm một nút nữa ngoài các nút hất phương tiện lên/xuống để hất phương tiện trên không trung khi không sử dụng tay cầm (xem đặt phím tắt Kích Hoạt Hất Xe Trên Không trong tab Gán Nút Bộ Điều Khiển). \nKhi tắt cài đặt này, phương tiện sẽ hất trên không ngay khi nhấn phím Hất Phương Tiện Lên hoặc Hất Phương Tiện Xuống.",
+    "DelMarAerialPitchActivation_Description": "Cần phải nhấn thêm một nút nữa ngoài các nút hất phương tiện lên/xuống để hất phương tiện trên không trung khi không sử dụng tay cầm (xem đặt phím tắt Kích Hoạt Hất Xe Trên Không trong tab Gán Nút Bàn Phím). \nKhi tắt cài đặt này, phương tiện sẽ hất trên không ngay khi nhấn phím Hất Phương Tiện Lên hoặc Hất Phương Tiện Xuống.",
     "DelMarCameraDeadzone_Name": "Vùng Chết Khớp Xoay Camera",
     "DelMarTouchControlsDpad": "D-Pad Điều Hướng",
     "CeilingReleaseInput": "Mặc Định",

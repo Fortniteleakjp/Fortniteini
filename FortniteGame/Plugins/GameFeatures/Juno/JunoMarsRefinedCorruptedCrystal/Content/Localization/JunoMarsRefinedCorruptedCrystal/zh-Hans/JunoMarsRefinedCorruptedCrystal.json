@@ -18,10 +18,6 @@
     "856B4B334902DB15EEAD08B0643739F6": "你需要一颗<EmphA>腐化水晶</>和一台<EmphA>宝石切割机</>。",
     "697CCDBD4BC50B13AE3E1989E2FD4D7B": "制作资源"
   },
-  "Juno_GameplayItemCraftingFormulas_CutCorruptedCrystalMaterial": {
-    "CutCorruptedCrystal_DisplayName": "切割腐化水晶",
-    "EssenceOfSpireWrathIV_DisplayName": "魔塔之怒IV"
-  },
   "Juno_GameplayItemToTagMapping": {
     "E785F1724CBBC79ED068FD8877E1DFE9": "切割腐化水晶"
   },

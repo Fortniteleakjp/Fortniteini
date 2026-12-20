@@ -135,7 +135,7 @@
     "F89541B6438960B823E282AC3680BF67": "Voitures - Rocket Racing"
   },
   "FortDelMarSetting": {
-    "DelMarAerialPitchActivation_Description": "Au clavier et à la souris, détermine s'il est nécessaire d'appuyer sur la commande Activer le tangage aérien (dans l'onglet Contrôle au clavier) en plus des commandes Tangage vers le haut/bas pour pouvoir tanguer dans les airs.Lorsque ce paramètre est désactivé, le véhicule tangue immédiatement dans les airs lorsque les commandes Tangage vers le haut/bas sont enclenchées.",
+    "DelMarAerialPitchActivation_Description": "Au clavier et à la souris, détermine s'il est nécessaire d'appuyer sur la commande Activer le tangage aérien (dans l'onglet Contrôle au clavier) en plus des commandes Tangage vers le haut/bas pour pouvoir tanguer dans les airs.\nLorsque ce paramètre est désactivé, le véhicule tangue immédiatement dans les airs lorsque les commandes Tangage vers le haut/bas sont enclenchées.",
     "DelMarCameraDeadzone_Name": "Zone morte du pivotement de caméra",
     "DelMarTouchControlsDpad": "Croix directionnelle",
     "CeilingReleaseInput": "Par défaut",

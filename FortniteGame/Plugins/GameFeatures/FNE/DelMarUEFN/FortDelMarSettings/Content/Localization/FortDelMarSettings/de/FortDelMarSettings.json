@@ -135,7 +135,7 @@
     "F89541B6438960B823E282AC3680BF67": "Fahrzeuge – Rocket Racing"
   },
   "FortDelMarSetting": {
-    "DelMarAerialPitchActivation_Description": "Wenn du keinen Controller verwendest, musst du zusätzlich zu den Tasten „Fahrzeug auf-/abwärts kippen“ eine weitere Taste drücken, um das Fahrzeug in der Luft zu kippen (siehe Controller-Tastenbelegung für „Kippen im Flug aktivieren“). \nWenn diese Einstellung auf „aus“ gestellt ist, kippt das Fahrzeug in der Luft, sobald du die Tasten für „Fahrzeug aufwärts kippen“ oder „Fahrzeug abwärts kippen“ drückst.",
+    "DelMarAerialPitchActivation_Description": "Wenn du keinen Controller verwendest, musst du zusätzlich zu den Tasten „Fahrzeug auf-/abwärts kippen“ eine weitere Taste drücken, um das Fahrzeug in der Luft zu kippen (siehe Tastaturbelegung für „Kippen im Flug aktivieren“). \nWenn diese Einstellung auf „aus“ gestellt ist, kippt das Fahrzeug in der Luft, sobald du die Tasten für „Fahrzeug aufwärts kippen“ oder „Fahrzeug abwärts kippen“ drückst.",
     "DelMarCameraDeadzone_Name": "Totzone Kameraschwenk",
     "DelMarTouchControlsDpad": "Steuerkreuz",
     "CeilingReleaseInput": "Standard",

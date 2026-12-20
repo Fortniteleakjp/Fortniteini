@@ -73,14 +73,6 @@
     "C52E52754418BD3D0262E89661C551B5": "제작 자원",
     "D770753443DF9302D8AA72938928D022": "제작 자원"
   },
-  "Juno_CraftingFormulas_TabascoLemon": {
-    "NinjaScroll_Lightning_T2_DisplayName": "고급 번개 스핀짓주 두루마리",
-    "Focus_LightningStorm_T7_DisplayName": "전기력 유물",
-    "NinjaScroll_Lightning_T3_DisplayName": "마스터 번개 스핀짓주 두루마리",
-    "NinjaScroll_Lightning_T1_DisplayName": "초급 번개 스핀짓주 두루마리",
-    "Focus_LightningTravel_T6_DisplayName": "전력 서지 유물",
-    "Focus_LightningTravel_T7_DisplayName": "전력 서지 유물"
-  },
   "Juno_GameplayItemToTagMapping": {
     "83EBF3DE4A3AE2D7175127ABA0D3BE72": "전기력 유물",
     "B2965D684FE67EBB4ADABDA0FE1CC64D": "전기력 유물",

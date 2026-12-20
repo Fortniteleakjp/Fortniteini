@@ -75,14 +75,6 @@
     "E36EEDF74A507451CCAE9A889C5CA9AD": "クラフト素材",
     "F5843FF5404C01051166A7AB2D816090": "クラフト素材"
   },
-  "Juno_CraftingFormulas_TabascoMint": {
-    "NinjaScroll_Ice_T2_DisplayName": "上級アイスのスピン術の巻物",
-    "Focus_IceBeam_T6_DisplayName": "クライオキネシスのレリック",
-    "Focus_IceBeam_T7_DisplayName": "クライオキネシスのレリック",
-    "Focus_Blizzard_T7_DisplayName": "アイスストームのレリック",
-    "NinjaScroll_Ice_T3_DisplayName": "マスター級アイスのスピン術の巻物",
-    "NinjaScroll_Ice_T1_DisplayName": "初級アイスのスピン術の巻物"
-  },
   "Juno_GameplayItemToTagMapping": {
     "29A5560B4AF985F7907259A84F9B421A": "クライオキネシスのレリック",
     "92DD5AA84DDB92CF011796B72079D9FC": "クライオキネシスのレリック",

@@ -115,6 +115,7 @@
     "EarlyStartupPatcher.InstallingFiles": "YÜKLENİYOR",
     "EarlyStartupPatcher.Initializing": "Başlatılıyor",
     "FortniteEarlyStartupPatcher.AppMustBeInForeground": "İndirmeyi tamamlamak için Fortnite'ı açık tut.",
+    "FortniteEarlyStartupPatcher.AppMustBeInForeground_Evo": "İndirmeyi tamamlamak için uygulamayı açık tut.",
     "EarlyStartupPatcher.NotificationsPermissionModal_DeclineButton_iOS": "BELKİ SONRA",
     "EarlyStartupPatcher.BackgroundAppRefreshSettingsModal_DeclineButton": "Hayır, teşekkürler.",
     "EarlyStartupPatcher.NotificationsPermissionModal_DeclineButton": "Şimdi değil",

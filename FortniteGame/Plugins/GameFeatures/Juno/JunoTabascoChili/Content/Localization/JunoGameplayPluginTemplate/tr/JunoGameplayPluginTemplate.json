@@ -73,14 +73,6 @@
     "EFA3057349AF60797B929FB39C0572D0": "üretim kaynağı",
     "FBFABF3B4E486A6ED86399AC4D0B4354": "üretim kaynağı"
   },
-  "Juno_CraftingFormulas_TabascoChili": {
-    "NinjaScroll_Fire_T2_DisplayName": "Gelişmiş Ateş Spinjitzu Parşömeni",
-    "NinjaScroll_Fire_T3_DisplayName": "Usta Ateş Spinjitzu Parşömeni",
-    "NinjaScroll_Fire_T1_DisplayName": "Acemi Ateş Spinjitzu Parşömeni",
-    "Focus_Fireball_T6_DisplayName": "Pirokinezi Eseri",
-    "Focus_Fireball_T7_DisplayName": "Pirokinezi Eseri",
-    "Focus_BabyDragon_T7_DisplayName": "Yavru Çağırma Eseri"
-  },
   "Juno_GameplayItemToTagMapping": {
     "13532EBE4B28186BD0D71F8FDFA8CF4B": "Pirokinezi Eseri",
     "E8CC5CF34320FCEF63D19DA653A1D876": "Pirokinezi Eseri",

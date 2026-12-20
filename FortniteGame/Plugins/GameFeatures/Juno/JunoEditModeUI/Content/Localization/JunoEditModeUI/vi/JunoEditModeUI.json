@@ -1,6 +1,7 @@
 {
   "": {
     "1BB5573D41B442D36C46FFAC292AF786": "<img id=\"Move\"/> Di chuyển, <img id=\"Delete\"/>Xóa hoặc <img id=\"Save\"/> Lưu (các) mảnh ghép",
+    "455967E7404980E4720FC18CBF6520F7": "Nhắm vào một mảnh và nhấn <keybind>MultiSelect</> để chọn",
     "6D28B18A4BCD46B520CCF4B2CE98E1C6": "Hủy",
     "C05E3DEC468DD00D87D286B153F816D4": "Hủy",
     "754DE06B4489E338AF8ADDAD2A23D040": "Xóa",
@@ -9,6 +10,7 @@
     "3C8A49304139E712E1EAC2B32B1F15F9": "CHẾ ĐỘ CHỈNH SỬA",
     "95CEB5B04F2AC886B2CD00AAB26C3D55": "Chỉnh Sửa Chế Độ",
     "6C04DF4D49D4D197DE4E5C82BFB82AB6": "Giữ <img id=\"SelectBuild\"/> để chọn tất cả các mảnh kết nối",
+    "BF64CDD64EAC5742B469BDA2EB4F6F32": "Giữ <keybind>SelectAll</> để chọn tất cả các mảnh kết nối ",
     "05563E80401908D7AFB2EEA6C117E987": "Di Chuyển",
     "FD661D894EC1111051E73EB89E4735F8": "Di Chuyển",
     "1FCE96764F416DB9CF96BE85B6A8AC66": "Vị Trí",

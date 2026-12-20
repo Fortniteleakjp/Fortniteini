@@ -15,5 +15,17 @@
     "AC0CB042488B2EC9F03B579A7890745D": "X",
     "4DA8CAD94CDE042DD8FE68B1DEC6D3A3": "Y",
     "33D15A6D437318D23BAA8498E8B2BA1E": "Z"
+  },
+  "UObjectToolTips": {
+    "Transform:Scale3D": "벡터 형식의 3D 스케일(항상 로컬 공간에 적용)입니다.",
+    "RigUnit_HierarchyAddControlTransform_Settings:bUsePreferredRotationOrder": "선호 회전 순서 오버라이드를 사용 상태로 설정합니다.",
+    "Rotator:Pitch": "Y 축을 중심으로 하는 피치입니다(각도 단위).",
+    "Rotator:Roll": "X 축을 중심으로 하는 롤입니다(각도 단위).",
+    "Transform:Rotation": "이 변환의 회전을 쿼터니언으로 나타낸 값입니다.",
+    "EulerTransform:Rotation": "이 변환의 회전입니다.",
+    "EulerTransform:Scale": "이 변환의 스케일입니다.",
+    "EulerTransform:Location": "이 변환의 이동입니다.",
+    "Transform:Translation": "이 변환의 위치를 벡터로 나타낸 값입니다.",
+    "Rotator:Yaw": "Z 축을 중심으로 하는 요입니다(각도 단위)."
   }
 }

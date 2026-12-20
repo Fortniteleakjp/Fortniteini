@@ -24,24 +24,6 @@
     "C47866DF4D1617BCB9170DA533B73B3D": "[PH] Steal life on kill!",
     "71A315D041D4D11C9C91CCB789CC2249": "[PH] Survive Lethal Damage!"
   },
-  "Juno_GameplayItemCraftingFormulas_Hijinks": {
-    "BaitBucket_T2_DisplayName": "Cubo de cebo",
-    "BaitBucket_T3_DisplayName": "Cubo de cebo",
-    "BaitBucket_T4_DisplayName": "Cubo de cebo",
-    "CauldronWorkBench_DisplayName": "Caldero",
-    "IceCream_Snowberry_Potion_DisplayName": "Helado de bayaescarcha",
-    "DeftCheese_DisplayName": "Queso diestro",
-    "SlapPotion_DisplayName": "Poción veloz",
-    "FoodProcessorT2_DisplayName": "Licuadora",
-    "LargeHealthPotion_DisplayName": "Poción de salud gigante",
-    "KlomHomePotion_DisplayName": "Poción de klombo en casa",
-    "SnowberryPotion_DisplayName": "Poción habilidosa",
-    "SlurpPotion_DisplayName": "Poción de sorbete",
-    "SmallHealthPotion_DisplayName": "Poción de salud pequeña",
-    "IceCream_Spicy_Potion_DisplayName": "Helado picante",
-    "StormPotion_DisplayName": "Poción de fruta de la tormenta",
-    "TropicalPotion_DisplayName": "Poción resistente"
-  },
   "Juno_GameplayItemToTagMapping": {
     "FF57B7FC4313F112B1386F8664A02965": "Un puesto de fabricación para elaborar pociones potentes que ofrecen potenciadores y beneficios a corto plazo."
   },

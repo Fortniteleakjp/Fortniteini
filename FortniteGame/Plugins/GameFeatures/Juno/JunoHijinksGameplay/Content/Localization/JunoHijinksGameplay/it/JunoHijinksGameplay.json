@@ -24,24 +24,6 @@
     "C47866DF4D1617BCB9170DA533B73B3D": "[PH] Steal life on kill!",
     "71A315D041D4D11C9C91CCB789CC2249": "[PH] Survive Lethal Damage!"
   },
-  "Juno_GameplayItemCraftingFormulas_Hijinks": {
-    "BaitBucket_T2_DisplayName": "Secchio di esce",
-    "BaitBucket_T3_DisplayName": "Secchio di esce",
-    "BaitBucket_T4_DisplayName": "Secchio di esce",
-    "CauldronWorkBench_DisplayName": "Calderone",
-    "IceCream_Snowberry_Potion_DisplayName": "Gelato di bacca delle nevi",
-    "DeftCheese_DisplayName": "Formaggio astuto",
-    "SlapPotion_DisplayName": "Pozione raffazzonata",
-    "FoodProcessorT2_DisplayName": "Spremitore",
-    "LargeHealthPotion_DisplayName": "Pozione di salute gigante",
-    "KlomHomePotion_DisplayName": "Pozione Klombacasa",
-    "SnowberryPotion_DisplayName": "Pozione abile",
-    "SlurpPotion_DisplayName": "Pozione succosa",
-    "SmallHealthPotion_DisplayName": "Pozione di salute piccola",
-    "IceCream_Spicy_Potion_DisplayName": "Gelato piccante",
-    "StormPotion_DisplayName": "Pozione di Frutto della Tempesta",
-    "TropicalPotion_DisplayName": "Pozione resistente"
-  },
   "Juno_GameplayItemToTagMapping": {
     "FF57B7FC4313F112B1386F8664A02965": "Una postazione da creazione per preparare potenti pozioni che garantiscono brevi potenziamenti e benefici."
   },

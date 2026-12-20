@@ -18,9 +18,5 @@
     "09B0D2C541A99797883C7DA6CCC2BA5E": "Pivot libre",
     "D4AD0F494A466ED794D02EA06080D8BE": "Une pièce intermédiaire qui permet la libre rotation des éléments qui sont connectés à elle.",
     "FFAFD28F449C309BD21CBD888E7A5A4F": "TBD"
-  },
-  "PP_CraftingFormulas_SwivelPlate": {
-    "SwivelPlate_Controlled_DisplayName": "Plaque pivotante (contrôlée)",
-    "SwivelPlate_Free_DisplayName": "Plaque pivotante (libre)"
   }
 }

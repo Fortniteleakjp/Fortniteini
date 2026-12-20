@@ -33,11 +33,6 @@
     "66B1A84F47FB08122A0E16816273E703": "ressource de fabrication",
     "A226A2B5411BFB644B75EAA92D70CCC8": "ressource de fabrication"
   },
-  "Juno_GameplayItemCraftingFormulas_DragonIce": {
-    "DragonStorageChest_L_DisplayName": "Coffre de provisions de dragon (L)",
-    "DragonStorageChest_M_DisplayName": "Coffre de provisions de dragon (M)",
-    "SteamedDragonScale_DisplayName": "Écailles de dragon vapeur"
-  },
   "Juno_UpdateItemData": {
     "4DC75EA343E0E3F5D71450A789231889": "Une écaille gelée.",
     "88888A5F4BE754A43335AFA8175AF3F4": "Le FEU et la GLACE entrent fusion ? Comme c'est bEAU !"

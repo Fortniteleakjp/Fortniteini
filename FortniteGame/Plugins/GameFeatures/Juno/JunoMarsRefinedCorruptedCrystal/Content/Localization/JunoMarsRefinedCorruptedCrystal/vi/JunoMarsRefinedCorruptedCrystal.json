@@ -18,10 +18,6 @@
     "856B4B334902DB15EEAD08B0643739F6": "Bạn sẽ cần một <EmphA>Pha Lê Tha Hóa</> và một <EmphA>Máy Cắt Ngọc</>.",
     "697CCDBD4BC50B13AE3E1989E2FD4D7B": "tài nguyên chế tạo"
   },
-  "Juno_GameplayItemCraftingFormulas_CutCorruptedCrystalMaterial": {
-    "CutCorruptedCrystal_DisplayName": "Pha Lê Tha Hóa Đã Gia Công",
-    "EssenceOfSpireWrathIV_DisplayName": "Sự Phẫn Nộ Của Tháp Xoắn IV"
-  },
   "Juno_GameplayItemToTagMapping": {
     "E785F1724CBBC79ED068FD8877E1DFE9": "Pha Lê Tha Hóa Đã Gia Công"
   },

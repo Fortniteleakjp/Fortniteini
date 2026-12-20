@@ -73,14 +73,6 @@
     "EFA3057349AF60797B929FB39C0572D0": "제작 자원",
     "FBFABF3B4E486A6ED86399AC4D0B4354": "제작 자원"
   },
-  "Juno_CraftingFormulas_TabascoChili": {
-    "NinjaScroll_Fire_T2_DisplayName": "고급 불 스핀짓주 두루마리",
-    "NinjaScroll_Fire_T3_DisplayName": "마스터 불 스핀짓주 두루마리",
-    "NinjaScroll_Fire_T1_DisplayName": "초급 불 스핀짓주 두루마리",
-    "Focus_Fireball_T6_DisplayName": "염화력 유물",
-    "Focus_Fireball_T7_DisplayName": "염화력 유물",
-    "Focus_BabyDragon_T7_DisplayName": "해츨링 소환 유물"
-  },
   "Juno_GameplayItemToTagMapping": {
     "13532EBE4B28186BD0D71F8FDFA8CF4B": "염화력 유물",
     "E8CC5CF34320FCEF63D19DA653A1D876": "염화력 유물",

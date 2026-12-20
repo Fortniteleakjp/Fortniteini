@@ -173,16 +173,7 @@
     "BuildingActor": "Press E to Edit"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "BaitBucket_T1_DisplayName": "Bait Bucket",
-    "FishProcessor_DisplayName": "Fish Processor",
-    "SpicyFishSandwich_DisplayName": "Flying Fish Sandwich",
-    "FishingRod_T4_DisplayName": "Gem Fishing Rod",
-    "FishingRod_T3_DisplayName": "Metal Fishing Rod",
-    "SmokedFryFish_DisplayName": "Reflective Smoked Fish",
-    "ShieldfishSushi_DisplayName": "Reflective Sushi",
-    "FishingRod_T2_DisplayName": "Stone Fishing Rod",
-    "SimpleSushi_DisplayName": "Vampiric Sushi",
-    "FishingRod_T1_DisplayName": "Wooden Fishing Rod"
+    "BaitBucket_T1_DisplayName": "Bait Bucket"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "Black and Blue Shield Fish Deconstruct",

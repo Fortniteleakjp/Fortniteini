@@ -19,9 +19,7 @@
     "B007D95344C458E23652D897346A66AE": "Funciona mejor bajo presión."
   },
   "PP_CraftingFormulas_KlomboPhysics": {
-    "PressurePlate_DisplayName": "Placa de presión",
     "670410B748AA5143FB03E093FD70F86E": "Placa de presión GC",
-    "TriggerPlate_DisplayName": "Placa de activación",
     "2E94DCD446F72B8C5355FC8FBEEC74E9": "Placa de activación GC"
   }
 }

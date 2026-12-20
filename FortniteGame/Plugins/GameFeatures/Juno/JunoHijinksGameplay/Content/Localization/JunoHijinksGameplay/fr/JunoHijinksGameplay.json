@@ -24,24 +24,6 @@
     "C47866DF4D1617BCB9170DA533B73B3D": "[PH] Steal life on kill!",
     "71A315D041D4D11C9C91CCB789CC2249": "[PH] Survive Lethal Damage!"
   },
-  "Juno_GameplayItemCraftingFormulas_Hijinks": {
-    "BaitBucket_T2_DisplayName": "Seau à appâts",
-    "BaitBucket_T3_DisplayName": "Seau à appâts",
-    "BaitBucket_T4_DisplayName": "Seau à appâts",
-    "CauldronWorkBench_DisplayName": "Chaudron",
-    "IceCream_Snowberry_Potion_DisplayName": "Glace à la sorbaie",
-    "DeftCheese_DisplayName": "Fromage habile",
-    "SlapPotion_DisplayName": "Potion de hâte",
-    "FoodProcessorT2_DisplayName": "Pressoir",
-    "LargeHealthPotion_DisplayName": "Gigantesque potion de soin",
-    "KlomHomePotion_DisplayName": "Potion de doux foyer",
-    "SnowberryPotion_DisplayName": "Potion d'adresse",
-    "SlurpPotion_DisplayName": "Potion au bleuvage",
-    "SmallHealthPotion_DisplayName": "Petite potion de soin",
-    "IceCream_Spicy_Potion_DisplayName": "Glace pimentée",
-    "StormPotion_DisplayName": "Potion au fruit de la tempête",
-    "TropicalPotion_DisplayName": "Potion de robustesse"
-  },
   "Juno_GameplayItemToTagMapping": {
     "FF57B7FC4313F112B1386F8664A02965": "Un poste de fabrication pour créer des potions puissantes permettant de profiter d'effets bénéfiques sur une courte durée."
   },

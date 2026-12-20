@@ -24,24 +24,6 @@
     "C47866DF4D1617BCB9170DA533B73B3D": "[PH] Steal life on kill!",
     "71A315D041D4D11C9C91CCB789CC2249": "[PH] Survive Lethal Damage!"
   },
-  "Juno_GameplayItemCraftingFormulas_Hijinks": {
-    "BaitBucket_T2_DisplayName": "誘餌桶",
-    "BaitBucket_T3_DisplayName": "誘餌桶",
-    "BaitBucket_T4_DisplayName": "誘餌桶",
-    "CauldronWorkBench_DisplayName": "大釜",
-    "IceCream_Snowberry_Potion_DisplayName": "冰莓冰淇淋",
-    "DeftCheese_DisplayName": "靈巧起司",
-    "SlapPotion_DisplayName": "敏捷藥水",
-    "FoodProcessorT2_DisplayName": "果汁機",
-    "LargeHealthPotion_DisplayName": "特大生命藥水",
-    "KlomHomePotion_DisplayName": "回家藥水",
-    "SnowberryPotion_DisplayName": "巧技藥水",
-    "SlurpPotion_DisplayName": "吸樂補藥水",
-    "SmallHealthPotion_DisplayName": "小型生命藥水",
-    "IceCream_Spicy_Potion_DisplayName": "辣冰淇淋",
-    "StormPotion_DisplayName": "風暴果藥水",
-    "TropicalPotion_DisplayName": "堅韌藥水"
-  },
   "Juno_GameplayItemToTagMapping": {
     "FF57B7FC4313F112B1386F8664A02965": "製作站，用來調配強效藥水，喝下藥水就能帶來短期加成和增益。"
   },

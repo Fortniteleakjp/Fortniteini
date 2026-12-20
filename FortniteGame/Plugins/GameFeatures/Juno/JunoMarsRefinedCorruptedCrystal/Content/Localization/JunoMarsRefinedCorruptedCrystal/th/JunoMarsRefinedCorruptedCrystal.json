@@ -18,10 +18,6 @@
     "856B4B334902DB15EEAD08B0643739F6": "ต้องใช้<EmphA>คริสตัลชั่วร้าย</>และ<EmphA>เครื่องเจียระไน</>",
     "697CCDBD4BC50B13AE3E1989E2FD4D7B": "ทรัพยากรคราฟต์ของ"
   },
-  "Juno_GameplayItemCraftingFormulas_CutCorruptedCrystalMaterial": {
-    "CutCorruptedCrystal_DisplayName": "คริสตัลชั่วร้ายเจียระไน",
-    "EssenceOfSpireWrathIV_DisplayName": "โทสะหอสไปร์ IV"
-  },
   "Juno_GameplayItemToTagMapping": {
     "E785F1724CBBC79ED068FD8877E1DFE9": "คริสตัลชั่วร้ายเจียระไน"
   },

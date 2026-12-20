@@ -135,7 +135,7 @@
     "F89541B6438960B823E282AC3680BF67": "Vehículos - Rocket Racing"
   },
   "FortDelMarSetting": {
-    "DelMarAerialPitchActivation_Description": "Además de los botones de inclinación del vehículo hacia arriba/abajo, se debe presionar un botón para inclinar el vehículo en el aire cuando no se usa un control (ver Activar inclinación aérea en la pestaña Configuración de control). \nSi este ajuste está desactivado, el vehículo se inclinará en el aire inmediatamente después de presionar Inclinar vehículo hacia arriba o Inclinar vehículo hacia abajo.",
+    "DelMarAerialPitchActivation_Description": "Además de los botones de inclinación del vehículo hacia arriba/abajo, se debe presionar un botón para inclinar el vehículo en el aire cuando no se usa un control (ver Activar inclinación aérea en la pestaña Asignaciones del teclado). \nSi este ajuste está desactivado, el vehículo se inclinará en el aire inmediatamente después de presionar Inclinar vehículo hacia arriba o Inclinar vehículo hacia abajo.",
     "DelMarCameraDeadzone_Name": "Zona muerta de giro de cámara",
     "DelMarTouchControlsDpad": "Pad direccional",
     "CeilingReleaseInput": "Predeterminado",

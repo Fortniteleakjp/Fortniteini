@@ -72,15 +72,5 @@
     "D175A9924B233DE99ECF928D5093C55E": "Tourne selon l'ordre donné par le siège conducteur. Consomme une quantité moyenne d'énergie produite par un centre d'alimentation chaque seconde.",
     "9D108FBF47E0E6C320FD73A2BF3331B2": "Tourne selon l'ordre donné par le siège conducteur. Consomme un peu d'énergie produite par un centre d'alimentation chaque seconde.",
     "D5634AB14129E49555EB3092D966BC2F": "Tourne selon l'ordre donné par le siège conducteur. Consomme un peu d'énergie produite par un centre d'alimentation chaque seconde."
-  },
-  "PP_CraftingFormulas_WheelPlacer": {
-    "WheelPowerLarge_DisplayName": "Roue alimentée (L)",
-    "WheelLarge_DisplayName": "Roue simple (L)",
-    "WheelSteerLarge_DisplayName": "Roue motrice (L)",
-    "WheelPowerMedium_DisplayName": "Roue alimentée (M)",
-    "WheelSteerMedium_DisplayName": "Roue motrice (M)",
-    "WheelPowerSmall_DisplayName": "Roue alimentée (S) ",
-    "Wheel_DisplayName": "Roue simple (S)",
-    "WheelSteerSmall_DisplayName": "Roue motrice (S)"
   }
 }

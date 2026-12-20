@@ -115,6 +115,7 @@
     "EarlyStartupPatcher.InstallingFiles": "ĐANG CÀI ĐẶT",
     "EarlyStartupPatcher.Initializing": "Đang Khởi Tạo",
     "FortniteEarlyStartupPatcher.AppMustBeInForeground": "Giữ Fortnite luôn mở để hoàn thành cài đặt.",
+    "FortniteEarlyStartupPatcher.AppMustBeInForeground_Evo": "Giữ ứng dụng luôn mở để hoàn tất cài đặt.",
     "EarlyStartupPatcher.NotificationsPermissionModal_DeclineButton_iOS": "CÓ LẼ ĐỂ SAU",
     "EarlyStartupPatcher.BackgroundAppRefreshSettingsModal_DeclineButton": "Không, cảm ơn!",
     "EarlyStartupPatcher.NotificationsPermissionModal_DeclineButton": "Không phải bây giờ",

@@ -73,14 +73,6 @@
     "C52E52754418BD3D0262E89661C551B5": "制作资源",
     "D770753443DF9302D8AA72938928D022": "制作资源"
   },
-  "Juno_CraftingFormulas_TabascoLemon": {
-    "NinjaScroll_Lightning_T2_DisplayName": "高级闪电系幻影旋转术卷轴",
-    "Focus_LightningStorm_T7_DisplayName": "闪电能遗物",
-    "NinjaScroll_Lightning_T3_DisplayName": "大师闪电系幻影旋转术卷轴",
-    "NinjaScroll_Lightning_T1_DisplayName": "新手闪电系幻影旋转术卷轴",
-    "Focus_LightningTravel_T6_DisplayName": "电涌遗物",
-    "Focus_LightningTravel_T7_DisplayName": "电涌遗物"
-  },
   "Juno_GameplayItemToTagMapping": {
     "83EBF3DE4A3AE2D7175127ABA0D3BE72": "闪电能遗物",
     "B2965D684FE67EBB4ADABDA0FE1CC64D": "闪电能遗物",

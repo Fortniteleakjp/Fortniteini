@@ -135,7 +135,7 @@
     "F89541B6438960B823E282AC3680BF67": "マシン - Rocket Racing"
   },
   "FortDelMarSetting": {
-    "DelMarAerialPitchActivation_Description": "コントローラーを使用しない場合、マシンを空中でピッチするには、マシンのピッチを上下するボタンに加えて、別のボタンを押す必要があります(「キーボード操作設定」タブの「空中でのピッチを発動」を参照)。\nこの設定がオフの場合、「マシンを上にピッチ」または「マシンを下にピッチ」を押すと、マシンは空中でピッチします。",
+    "DelMarAerialPitchActivation_Description": "コントローラーを使用しない場合、マシンを空中でピッチするには、マシンのピッチを上下するボタンに加えて、別のボタンを押す必要があります(「キーボード割り当て」タブの「空中でのピッチを発動」を参照)。\nこの設定がオフの場合、「マシンを上にピッチ」または「マシンを下にピッチ」を押すと、マシンは空中でピッチします。",
     "DelMarCameraDeadzone_Name": "カメラ回転デッドゾーン",
     "DelMarTouchControlsDpad": "方向パッド",
     "CeilingReleaseInput": "デフォルト",

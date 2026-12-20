@@ -8,9 +8,9 @@
     "BED9E9A648F3E6BB9CD40D971340A3DF": "B",
     "46D39D124936DDB0F5683DB5C6E7BE99": "C",
     "480843184003BEA2D971B0B5C5A32F93": "C",
-    "2AD4456C4E3A2B09133360BAAC67ECD7": "Chest & Ammo Gallery",
-    "D09F72BF4232B5CAA6B701B5CFD0F53E": "Chests and containers which drop randomized loot.",
-    "D3B5C05249A624EB641F5C9EEA032179": "Chests and containers which drop randomized loot.",
+    "1425A0354A110EB6D3C293ABF0EFFD45": "Chest & Ammo Gallery",
+    "0194FEE349EC2A352CA0ADA0D72B144C": "Chests and containers which drop randomized loot.",
+    "A9C88A4E438870C48D14C295E9A16123": "Chests and containers which drop randomized loot.",
     "9A272CD445B373337CE240A0500B0B47": "False",
     "10BB7EEC40C3A697A97366AF05D4CCF9": "Hero Chest",
     "49779890455EF6462701EAB095DEAFA0": "Hero Chest",
@@ -24,7 +24,8 @@
     "53D4CFC849F8AFDB609D9DA4203C99F5": "True",
     "0552B5F24FBD8FE800616084E4B684A6": "Unable To Open",
     "3B5E4F784A085DE19B0B1C84B8DCCF3F": "Underworld Chest",
-    "7200B2DB4228FD86B7CF7B8669270673": "You cannot open this right now."
+    "7200B2DB4228FD86B7CF7B8669270673": "You cannot open this right now.",
+    "/Fortnite.com/Devices/hero_chest_device/StringToMessage": "{Value}"
   },
   "Fort.Actor.Building.Defaults": {
     "OptionDefinitionContainer.LabelOverride": "Label"

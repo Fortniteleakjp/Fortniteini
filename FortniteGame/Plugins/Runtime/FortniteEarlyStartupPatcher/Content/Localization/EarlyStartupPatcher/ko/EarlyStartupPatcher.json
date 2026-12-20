@@ -115,6 +115,7 @@
     "EarlyStartupPatcher.InstallingFiles": "설치 중",
     "EarlyStartupPatcher.Initializing": "초기화 중",
     "FortniteEarlyStartupPatcher.AppMustBeInForeground": "설치를 완료하기 위해 포트나이트를 계속 열어 두세요.",
+    "FortniteEarlyStartupPatcher.AppMustBeInForeground_Evo": "설치를 완료하기 위해 앱을 계속 열어 두세요.",
     "EarlyStartupPatcher.NotificationsPermissionModal_DeclineButton_iOS": "나중에",
     "EarlyStartupPatcher.BackgroundAppRefreshSettingsModal_DeclineButton": "사양할게",
     "EarlyStartupPatcher.NotificationsPermissionModal_DeclineButton": "나중에",

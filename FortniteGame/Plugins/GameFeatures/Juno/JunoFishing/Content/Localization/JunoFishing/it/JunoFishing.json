@@ -173,16 +173,7 @@
     "BuildingActor": "Premi E per modificare"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "BaitBucket_T1_DisplayName": "Secchio di esche",
-    "FishProcessor_DisplayName": "Processore di pesci",
-    "SpicyFishSandwich_DisplayName": "Panino di pesce volante",
-    "FishingRod_T4_DisplayName": "Canna da pesca di gemme",
-    "FishingRod_T3_DisplayName": "Canna da pesca di metallo",
-    "SmokedFryFish_DisplayName": "Pesce affumicato luccicante",
-    "ShieldfishSushi_DisplayName": "Sushi luccicante",
-    "FishingRod_T2_DisplayName": "Canna da pesca di pietra",
-    "SimpleSushi_DisplayName": "Sushi vampirico",
-    "FishingRod_T1_DisplayName": "Canna da pesca di legno"
+    "BaitBucket_T1_DisplayName": "Secchio di esche"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "Decostruzione Pescescudo nero e blu",

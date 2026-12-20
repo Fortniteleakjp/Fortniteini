@@ -11,20 +11,16 @@
     "D7BD5EBC441E0AE54FFD38AF5D4D6B7E": "Chốt Điện Nhỏ"
   },
   "Juno_GameplayItemToTagMapping": {
-    "58F39423429AAB328D30E89574E5B538": "Gắn các tia trọng lực vào kiến trúc hiện có và vật thể động.",
-    "8BBFC76544E7969C512999AB6557F61C": "Gắn các tia trọng lực vào kiến trúc hiện có và vật thể động.",
-    "E61108EC4B510E4D8607C39B077033B9": "Gắn các tia trọng lực vào kiến trúc hiện có và vật thể động.",
     "483444FD45C6EF99CF763EABA983A8FF": "Chốt Điện",
     "13A38F6B48D52F031299E0B33EB0D64B": "Chốt Điện Gắn Sẵn",
-    "C179506648E3B0687A2306940442F9B9": "Chốt Điện Nhỏ"
+    "C179506648E3B0687A2306940442F9B9": "Chốt Điện Nhỏ",
+    "58F39423429AAB328D30E89574E5B538": "Dùng để thu thập Đá Tuôn Trào hoặc căn chỉnh với các Chốt Điện khác.",
+    "8BBFC76544E7969C512999AB6557F61C": "Dùng để thu thập Đá Tuôn Trào hoặc căn chỉnh với các Chốt Điện khác.",
+    "E61108EC4B510E4D8607C39B077033B9": "Được dùng để thu thập Đá Tuôn Trào hoặc căn chỉnh chính xác với các Chốt Điện khác."
   },
   "PP_CraftingFormulas_GravityBeam": {
     "0F7BCA344E796A04E6D1B98539612BBC": "Chốt Điện",
     "D67D8851413F6E97B9C905B92C60AC3E": "Chốt Điện Gắn Sẵn",
     "CB6C79E642B69881EB1CF4B0BB79A72D": "Chốt Điện Nhỏ"
-  },
-  "PP_CraftingFormulas_MagnetHinge": {
-    "SocketJoint_M_01_A_DisplayName": "Khớp Nối M (A)",
-    "SocketJoint_M_01_B_DisplayName": "Khớp Nối M (B)"
   }
 }

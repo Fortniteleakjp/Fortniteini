@@ -72,15 +72,5 @@
     "D175A9924B233DE99ECF928D5093C55E": "Dreht sich, wenn es ein Signal vom Fahrersitz empfängt.Verbraucht pro Sekunde eine mittlere Menge an Energie von einem Energieknoten.",
     "9D108FBF47E0E6C320FD73A2BF3331B2": "Dreht sich, wenn es ein Signal vom Fahrersitz empfängt.Verbraucht pro Sekunde etwas Energie von einem Energieknoten.",
     "D5634AB14129E49555EB3092D966BC2F": "Dreht sich, wenn es ein Signal vom Fahrersitz empfängt.Verbraucht pro Sekunde etwas Energie von einem Energieknoten."
-  },
-  "PP_CraftingFormulas_WheelPlacer": {
-    "WheelPowerLarge_DisplayName": "Angetriebenes Rad – Groß",
-    "WheelLarge_DisplayName": "Einfaches Rad – Groß",
-    "WheelSteerLarge_DisplayName": "Drehbares Rad – Groß",
-    "WheelPowerMedium_DisplayName": "Angetriebenes Rad – Mittelgroß",
-    "WheelSteerMedium_DisplayName": "Drehbares Rad – Mittelgroß",
-    "WheelPowerSmall_DisplayName": "Angetriebenes Rad – Klein ",
-    "Wheel_DisplayName": "Einfaches Rad – Klein",
-    "WheelSteerSmall_DisplayName": "Drehbares Rad – Klein"
   }
 }

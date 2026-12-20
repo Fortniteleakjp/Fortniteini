@@ -33,11 +33,6 @@
     "66B1A84F47FB08122A0E16816273E703": "Handwerksressource",
     "A226A2B5411BFB644B75EAA92D70CCC8": "Handwerksressource"
   },
-  "Juno_GameplayItemCraftingFormulas_DragonIce": {
-    "DragonStorageChest_L_DisplayName": "Drachenschatztruhe – Groß",
-    "DragonStorageChest_M_DisplayName": "Drachenschatztruhe – Mittelgroß",
-    "SteamedDragonScale_DisplayName": "Dampfende Drachenschuppe"
-  },
   "Juno_UpdateItemData": {
     "4DC75EA343E0E3F5D71450A789231889": "Eine gefrorene Schuppe.",
     "88888A5F4BE754A43335AFA8175AF3F4": "Trifft FEUER auf EIS, hast du eine Schuppe kalt und heiß."

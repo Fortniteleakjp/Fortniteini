@@ -19,11 +19,5 @@
     "2EC89F09471DC7BD1A0E199C8F7ED74E": "動力センターの中に設置して、装置に動力を供給することができる。",
     "2DC55E444BCAF9CE3B3BFDA77991163B": "Power Bank",
     "960679A546697BC052B8F8816BB01087": "動力センター(小)"
-  },
-  "PP_CraftingFormulas_PowerSystem": {
-    "PowerCenterLarge_DisplayName": "動力センター(大)",
-    "PowerCenterMedium_DisplayName": "動力センター(中)",
-    "PowerCell_DisplayName": "動力セル",
-    "PowerCenterSmall_DisplayName": "動力センター(小)"
   }
 }

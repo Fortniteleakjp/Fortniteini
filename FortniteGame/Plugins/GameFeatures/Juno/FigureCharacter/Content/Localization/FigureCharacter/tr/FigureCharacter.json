@@ -15,5 +15,17 @@
     "AC0CB042488B2EC9F03B579A7890745D": "X",
     "4DA8CAD94CDE042DD8FE68B1DEC6D3A3": "Y",
     "33D15A6D437318D23BAA8498E8B2BA1E": "Z"
+  },
+  "UObjectToolTips": {
+    "Transform:Scale3D": "Vektör olarak 3 boyutlu ölçeği (her zaman yerel alanda uygulanır).",
+    "RigUnit_HierarchyAddControlTransform_Settings:bUsePreferredRotationOrder": "Tercih edilen dönüş sırasını geçersiz kılmayı etkinleştirir.",
+    "Rotator:Pitch": "Y ekseni etrafında dönüş (derece)",
+    "Rotator:Roll": "X ekseni etrafında dönüş (derece)",
+    "Transform:Rotation": "Bu dönüşümün kuaterniyon olarak rotasyonu.",
+    "EulerTransform:Rotation": "Bu dönüştürmenin dönüşü.",
+    "EulerTransform:Scale": "Bu dönüştürmenin ölçeği.",
+    "EulerTransform:Location": "Bu dönüştürmenin yer değiştirmesi.",
+    "Transform:Translation": "Bu dönüşümün bir vektör olarak yer değiştirmesi.",
+    "Rotator:Yaw": "Z ekseninde sapma (derece)"
   }
 }

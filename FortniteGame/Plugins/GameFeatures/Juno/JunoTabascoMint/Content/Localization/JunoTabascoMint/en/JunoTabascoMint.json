@@ -75,14 +75,6 @@
     "E36EEDF74A507451CCAE9A889C5CA9AD": "crafting resource",
     "F5843FF5404C01051166A7AB2D816090": "crafting resource"
   },
-  "Juno_CraftingFormulas_TabascoMint": {
-    "NinjaScroll_Ice_T2_DisplayName": "Advanced Ice Spinjitzu Scroll",
-    "Focus_IceBeam_T6_DisplayName": "Cryokinesis Relic",
-    "Focus_IceBeam_T7_DisplayName": "Cryokinesis Relic",
-    "Focus_Blizzard_T7_DisplayName": "Ice Storm Relic",
-    "NinjaScroll_Ice_T3_DisplayName": "Master Ice Spinjitzu Scroll",
-    "NinjaScroll_Ice_T1_DisplayName": "Novice Ice Spinjitzu Scroll"
-  },
   "Juno_GameplayItemToTagMapping": {
     "29A5560B4AF985F7907259A84F9B421A": "Cryokinesis Relic",
     "92DD5AA84DDB92CF011796B72079D9FC": "Cryokinesis Relic",

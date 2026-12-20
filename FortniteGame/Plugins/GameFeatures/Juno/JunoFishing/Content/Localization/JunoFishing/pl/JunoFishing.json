@@ -173,16 +173,7 @@
     "BuildingActor": "Naciśnij E, aby edytować"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "BaitBucket_T1_DisplayName": "Wiaderko przynęty",
-    "FishProcessor_DisplayName": "Oprawiacz ryb",
-    "SpicyFishSandwich_DisplayName": "Kanapka z rybą latającą",
-    "FishingRod_T4_DisplayName": "Klejnotowa wędka",
-    "FishingRod_T3_DisplayName": "Metalowa wędka",
-    "SmokedFryFish_DisplayName": "Wędzony narybek odbijania",
-    "ShieldfishSushi_DisplayName": "Sushi odbijania",
-    "FishingRod_T2_DisplayName": "Kamienna wędka",
-    "SimpleSushi_DisplayName": "Wampiryczne sushi",
-    "FishingRod_T1_DisplayName": "Drewniana wędka"
+    "BaitBucket_T1_DisplayName": "Wiaderko przynęty"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "Dekonstrukcja czarno-niebieskiej rybosłony",

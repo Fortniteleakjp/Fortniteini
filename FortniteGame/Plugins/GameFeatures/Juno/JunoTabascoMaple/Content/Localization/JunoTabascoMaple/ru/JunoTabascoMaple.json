@@ -74,14 +74,6 @@
     "FB3D1F6445D9068847D0168F4CF5372A": "ресурс",
     "FB8421C04B483234C9764AA109ADEFEE": "ресурс"
   },
-  "Juno_CraftingFormulas_TabascoMaple": {
-    "NinjaScroll_Earth_T2_DisplayName": "Продвинутый свиток кружитцу земли",
-    "Focus_EarthCreation_T6_DisplayName": "Реликвия геокинеза",
-    "Focus_EarthCreation_T7_DisplayName": "Реликвия геокинеза",
-    "NinjaScroll_Earth_T3_DisplayName": "Свиток мастера кружитцу земли",
-    "NinjaScroll_Earth_T1_DisplayName": "Простой свиток кружитцу земли",
-    "Focus_DrillSpinjitzu_T7_DisplayName": "Реликвия тектонического прорыва"
-  },
   "Juno_GameplayItemToTagMapping": {
     "07FDF6094226B993AEFBC58AAA2084E9": "Реликвия геокинеза",
     "990E3C234A684E3C44B478836E718456": "Реликвия геокинеза",

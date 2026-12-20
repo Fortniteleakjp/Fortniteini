@@ -18,9 +18,5 @@
     "09B0D2C541A99797883C7DA6CCC2BA5E": "Frei drehende Schwenkscheibe",
     "D4AD0F494A466ED794D02EA06080D8BE": "Zwischenstück, das die freie Drehung der damit verbundenen Elemente ermöglicht.",
     "FFAFD28F449C309BD21CBD888E7A5A4F": "TBD"
-  },
-  "PP_CraftingFormulas_SwivelPlate": {
-    "SwivelPlate_Controlled_DisplayName": "Schwenkscheibe – kontrolliert",
-    "SwivelPlate_Free_DisplayName": "Schwenkscheibe – frei"
   }
 }

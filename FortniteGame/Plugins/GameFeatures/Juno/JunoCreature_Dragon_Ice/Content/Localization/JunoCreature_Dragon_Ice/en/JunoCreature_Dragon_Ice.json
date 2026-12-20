@@ -33,11 +33,6 @@
     "66B1A84F47FB08122A0E16816273E703": "crafting resource",
     "A226A2B5411BFB644B75EAA92D70CCC8": "crafting resource"
   },
-  "Juno_GameplayItemCraftingFormulas_DragonIce": {
-    "DragonStorageChest_L_DisplayName": "Dragon's Hoard Chest Large",
-    "DragonStorageChest_M_DisplayName": "Dragon's Hoard Chest Medium",
-    "SteamedDragonScale_DisplayName": "Steamed Dragon Scale"
-  },
   "Juno_UpdateItemData": {
     "4DC75EA343E0E3F5D71450A789231889": "A frozen scale.",
     "88888A5F4BE754A43335AFA8175AF3F4": "When FIRE meets ICE? Ooh, that's NICE."

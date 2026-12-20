@@ -24,24 +24,6 @@
     "C47866DF4D1617BCB9170DA533B73B3D": "[PH] Steal life on kill!",
     "71A315D041D4D11C9C91CCB789CC2249": "[PH] Survive Lethal Damage!"
   },
-  "Juno_GameplayItemCraftingFormulas_Hijinks": {
-    "BaitBucket_T2_DisplayName": "Wiaderko przynęty",
-    "BaitBucket_T3_DisplayName": "Wiaderko przynęty",
-    "BaitBucket_T4_DisplayName": "Wiaderko przynęty",
-    "CauldronWorkBench_DisplayName": "Kocioł",
-    "IceCream_Snowberry_Potion_DisplayName": "Lody śniegojagodowe",
-    "DeftCheese_DisplayName": "Zwinny ser",
-    "SlapPotion_DisplayName": "Mikstura pośpiechu",
-    "FoodProcessorT2_DisplayName": "Sokowirówka",
-    "LargeHealthPotion_DisplayName": "Wielka mikstura zdrowia",
-    "KlomHomePotion_DisplayName": "Mikstura domopowrotu",
-    "SnowberryPotion_DisplayName": "Mikstura zdolności",
-    "SlurpPotion_DisplayName": "Mikstura Siorbu",
-    "SmallHealthPotion_DisplayName": "Mała mikstura zdrowia",
-    "IceCream_Spicy_Potion_DisplayName": "Ostre lody",
-    "StormPotion_DisplayName": "Mikstura burzoowocu",
-    "TropicalPotion_DisplayName": "Mikstura solidności"
-  },
   "Juno_GameplayItemToTagMapping": {
     "FF57B7FC4313F112B1386F8664A02965": "Stanowisko do warzenia silnych mikstur zapewniających krótkotrwałe wzmocnienia i korzyści."
   },

@@ -18,10 +18,6 @@
     "856B4B334902DB15EEAD08B0643739F6": "Понадобится <EmphA>осквернённый кристалл</> и <EmphA>ограночный станок</>.",
     "697CCDBD4BC50B13AE3E1989E2FD4D7B": "ресурс"
   },
-  "Juno_GameplayItemCraftingFormulas_CutCorruptedCrystalMaterial": {
-    "CutCorruptedCrystal_DisplayName": "Огранённый осквернённый кристалл",
-    "EssenceOfSpireWrathIV_DisplayName": "Гнев монолита IV"
-  },
   "Juno_GameplayItemToTagMapping": {
     "E785F1724CBBC79ED068FD8877E1DFE9": "Огранённый осквернённый кристалл"
   },

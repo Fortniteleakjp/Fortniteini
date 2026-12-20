@@ -2,6 +2,7 @@
   "": {
     "845A78A643587F7A9AC0B59F5AEC2624": "Soins de zone Soins Objet utilitaire ",
     "26FD88AF4CC3BF437A65D796448C3883": "Aspergeur du brave",
+    "C535ED05413A5ED59E461EBAA9F51173": "Crée une grande bulle qui bloque les projectiles et les explosifs. Utilisation suivie d'un temps de recharge.",
     "8D2304CF4AD1D93248DD86869B4FBE18": "FANTÔME",
     "DB4440924C3BD8E9504853A2089520D4": "Combattez en solitaire et soyez le dernier survivant.",
     "8FA40D624FC66AC9DDD4AE93871ED07C": "Lance une grenade qui repousse tous les ennemis proches lorsqu'elle explose.",
@@ -18,6 +19,7 @@
     "DCBA424E4099FEF4CFBEC88DC325BB7F": "Placez la Lame d'infinité, dont les joueurs peuvent s'emparer.",
     "C094088F46C6E29A2686569186413825": "Grenade répulsive réutilisable ",
     "E48E0BE345720D5683733DB46E05A6B8": "Faille réutilisable",
+    "2932B11B4F5A4A197142549563CC5C1D": "Bulle protectrice réutilisable",
     "DAE7BE734EAA6965A4EE5FA211D748FE": "Scanner de reconnaissance",
     "BD5E1BD6429608F0AC0108A45DB28421": "Une faille en bocal ! Ouvrir avec précaution. Le contenu peut se révéler instable.",
     "258A9A924491E8CCFF464BAC8E1B8931": "OMBRE",
@@ -26,6 +28,7 @@
     "08D44386484D44A093B43692F5BB5984": "Fait apparaître une tourelle déployable que les joueurs peuvent utiliser.",
     "F89C9FAA42BB6262D5951384129B5018": "Épée dans la pierre",
     "D2244996472AA0E3197D9DA408C22495": "Lancez-le pour asperger tous les joueurs proches. Rend des PV et du bouclier aux joueurs dans la zone aspergée.",
+    "F751EC86428B9FFD72F79DBAB4B756A2": "Objet utilitaire Effet de zone Blazer argenté Bulle protectrice",
     "AE6385654E4A44F518460CB5608A772C": "Objet utilitaire de faille"
   }
 }

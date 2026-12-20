@@ -135,7 +135,7 @@
     "F89541B6438960B823E282AC3680BF67": "Vehicles - Rocket Racing"
   },
   "FortDelMarSetting": {
-    "DelMarAerialPitchActivation_Description": "A button must be pressed in addition to the vehicle pitch up/down buttons in order to pitch the vehicle in the air when not using a controller (see Aerial Pitch Activation in the Keyboard Controls tab). \nWhen this setting is turned off, the vehicle will pitch in the air immediately upon pressing Pitch Vehicle Up or Pitch Vehicle Down.",
+    "DelMarAerialPitchActivation_Description": "A button must be pressed in addition to the vehicle pitch up/down buttons in order to pitch the vehicle in the air when not using a controller (see Aerial Pitch Activation in the Keyboard Bindings tab). \nWhen this setting is turned off, the vehicle will pitch in the air immediately upon pressing Pitch Vehicle Up or Pitch Vehicle Down.",
     "DelMarCameraDeadzone_Name": "Camera Swivel Deadzone",
     "DelMarTouchControlsDpad": "D-Pad",
     "CeilingReleaseInput": "Default",

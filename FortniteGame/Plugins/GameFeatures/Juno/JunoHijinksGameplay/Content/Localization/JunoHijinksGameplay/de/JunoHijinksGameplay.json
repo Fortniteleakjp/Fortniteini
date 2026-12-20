@@ -24,24 +24,6 @@
     "C47866DF4D1617BCB9170DA533B73B3D": "[PH] Steal life on kill!",
     "71A315D041D4D11C9C91CCB789CC2249": "[PH] Survive Lethal Damage!"
   },
-  "Juno_GameplayItemCraftingFormulas_Hijinks": {
-    "BaitBucket_T2_DisplayName": "Ködereimer",
-    "BaitBucket_T3_DisplayName": "Ködereimer",
-    "BaitBucket_T4_DisplayName": "Ködereimer",
-    "CauldronWorkBench_DisplayName": "Kessel",
-    "IceCream_Snowberry_Potion_DisplayName": "Fröstelbeeren-Eiscreme",
-    "DeftCheese_DisplayName": "Kompetenter Käse",
-    "SlapPotion_DisplayName": "Eiliger Trank",
-    "FoodProcessorT2_DisplayName": "Saftpresse",
-    "LargeHealthPotion_DisplayName": "Riesiger Konditionstrank",
-    "KlomHomePotion_DisplayName": "„Klom nach Hause“-Trank",
-    "SnowberryPotion_DisplayName": "Geschickter Trank",
-    "SlurpPotion_DisplayName": "Schlürftrank",
-    "SmallHealthPotion_DisplayName": "Kleiner Konditionstrank",
-    "IceCream_Spicy_Potion_DisplayName": "Scharfe Eiscreme",
-    "StormPotion_DisplayName": "Sturmfruchttrank",
-    "TropicalPotion_DisplayName": "Widerstandsfähiger Trank"
-  },
   "Juno_GameplayItemToTagMapping": {
     "FF57B7FC4313F112B1386F8664A02965": "Eine Handwerksstation, an der wirksame Tränke gebraut werden können, die kurzzeitige Stärkungen und Vorteile verleihen."
   },

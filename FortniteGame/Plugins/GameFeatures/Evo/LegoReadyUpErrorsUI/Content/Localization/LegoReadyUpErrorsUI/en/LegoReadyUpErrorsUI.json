@@ -1,0 +1,7 @@
+{
+  "LegoReadyUpErrorsUI": {
+    "ReadyUpError_YouMustWaitForWorldToBeSelected": "Party Leader must select world first",
+    "ReadyUpError_WorldUnavailable": "You don't have access to this world",
+    "ReadyUpError_YouMustSelectWorldFirst": "You must select a world first"
+  }
+}

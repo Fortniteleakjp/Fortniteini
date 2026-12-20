@@ -173,16 +173,7 @@
     "BuildingActor": "Pressionar E para Editar"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "BaitBucket_T1_DisplayName": "Balde de Isca",
-    "FishProcessor_DisplayName": "Processador de Peixe",
-    "SpicyFishSandwich_DisplayName": "Sanduíche Peixe Voador",
-    "FishingRod_T4_DisplayName": "Vara de Pesca de Gema",
-    "FishingRod_T3_DisplayName": "Vara de Pesca de Metal",
-    "SmokedFryFish_DisplayName": "Peixe Defumado Refletivo",
-    "ShieldfishSushi_DisplayName": "Sushi Refletivo",
-    "FishingRod_T2_DisplayName": "Vara de Pesca de Pedra",
-    "SimpleSushi_DisplayName": "Sushi Vampírico",
-    "FishingRod_T1_DisplayName": "Vara de Pesca de Madeira"
+    "BaitBucket_T1_DisplayName": "Balde de Isca"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "Peixescudo Preto e Azul Desconstrutor",

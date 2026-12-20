@@ -173,16 +173,7 @@
     "BuildingActor": "Pulsa E para editar"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "BaitBucket_T1_DisplayName": "Cubo de cebo",
-    "FishProcessor_DisplayName": "Procesador de pescado",
-    "SpicyFishSandwich_DisplayName": "Sándwich de pez volador",
-    "FishingRod_T4_DisplayName": "Caña de pescar de gemas",
-    "FishingRod_T3_DisplayName": "Caña de pescar de metal",
-    "SmokedFryFish_DisplayName": "Pescado ahumado reflectante",
-    "ShieldfishSushi_DisplayName": "Sushi reflectante",
-    "FishingRod_T2_DisplayName": "Caña de pescar de piedra",
-    "SimpleSushi_DisplayName": "Sushi vampírico",
-    "FishingRod_T1_DisplayName": "Caña de pescar de madera"
+    "BaitBucket_T1_DisplayName": "Cubo de cebo"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "Pez escudo negro y azul deconstruido",

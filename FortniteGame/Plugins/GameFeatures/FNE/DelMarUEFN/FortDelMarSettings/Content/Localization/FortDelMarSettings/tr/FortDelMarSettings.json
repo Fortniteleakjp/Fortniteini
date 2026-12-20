@@ -135,7 +135,7 @@
     "F89541B6438960B823E282AC3680BF67": "Araçlar - Rocket Racing"
   },
   "FortDelMarSetting": {
-    "DelMarAerialPitchActivation_Description": "Kontrol cihazı kullanılmadığında aracın havada dönmesini ayarlamak için aracı yukarı/aşağı çevirme düğmelerine ek olarak bir düğmeye de basılması gerekir (bkz. Klavye Kontrolleri sekmesindeki Dikey Kamera Ayarını Etkinleştirme). \nBu ayar kapatıldığında, Aracı Yukarı Çevir veya Aracı Aşağı Çevir'e basıldığında araç hemen havada dönmeye başlayacaktır.",
+    "DelMarAerialPitchActivation_Description": "Kontrol cihazı kullanılmadığında aracın havada dönmesini ayarlamak için aracı yukarı/aşağı çevirme düğmelerine ek olarak bir düğmeye de basılması gerekir (bkz. Klavye Atamaları sekmesindeki Dikey Kamera Ayarını Etkinleştirme). \nBu ayar kapatıldığında, Aracı Yukarı Çevir veya Aracı Aşağı Çevir'e basıldığında araç hemen havada dönmeye başlayacaktır.",
     "DelMarCameraDeadzone_Name": "Kamera Dönüş Ölü Bölgesi",
     "DelMarTouchControlsDpad": "D-Pad",
     "CeilingReleaseInput": "Varsayılan",

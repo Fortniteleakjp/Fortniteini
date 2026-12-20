@@ -18,10 +18,6 @@
     "856B4B334902DB15EEAD08B0643739F6": "Vous aurez besoin d'un <EmphA>cristal corrompu</> et d'un <EmphA>tailleur de gemmes</>.",
     "697CCDBD4BC50B13AE3E1989E2FD4D7B": "ressource de fabrication"
   },
-  "Juno_GameplayItemCraftingFormulas_CutCorruptedCrystalMaterial": {
-    "CutCorruptedCrystal_DisplayName": "Cristal corrompu taillé",
-    "EssenceOfSpireWrathIV_DisplayName": "Courroux du mégalithe IV"
-  },
   "Juno_GameplayItemToTagMapping": {
     "E785F1724CBBC79ED068FD8877E1DFE9": "Cristal corrompu taillé"
   },

@@ -1,0 +1,7 @@
+{
+  "LegoReadyUpErrorsUI": {
+    "ReadyUpError_YouMustWaitForWorldToBeSelected": "Prima il leader del gruppo deve selezionare il mondo",
+    "ReadyUpError_WorldUnavailable": "Non hai accesso a questo mondo",
+    "ReadyUpError_YouMustSelectWorldFirst": "Devi prima scegliere un mondo"
+  }
+}

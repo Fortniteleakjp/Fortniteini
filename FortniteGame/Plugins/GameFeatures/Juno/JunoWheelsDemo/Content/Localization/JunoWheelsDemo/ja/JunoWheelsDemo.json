@@ -72,15 +72,5 @@
     "D175A9924B233DE99ECF928D5093C55E": "運転席から信号を受け取ると回るホイール。動力センターからの動力を1秒ごとに中程度消費する。",
     "9D108FBF47E0E6C320FD73A2BF3331B2": "運転席から信号を受け取ると回るホイール。動力センターからの動力を1秒ごとに一定の量消費する。",
     "D5634AB14129E49555EB3092D966BC2F": "運転席から信号を受け取ると回るホイール。動力センターからの動力を1秒ごとに一定の量消費する。"
-  },
-  "PP_CraftingFormulas_WheelPlacer": {
-    "WheelPowerLarge_DisplayName": "動力ホイール(大)",
-    "WheelLarge_DisplayName": "シンプルなホイール(大)",
-    "WheelSteerLarge_DisplayName": "操作対応ホイール(大)",
-    "WheelPowerMedium_DisplayName": "動力ホイール(中)",
-    "WheelSteerMedium_DisplayName": "操作対応ホイール(中)",
-    "WheelPowerSmall_DisplayName": "動力ホイール(小) ",
-    "Wheel_DisplayName": "シンプルなホイール(小)",
-    "WheelSteerSmall_DisplayName": "操作対応ホイール(小)"
   }
 }

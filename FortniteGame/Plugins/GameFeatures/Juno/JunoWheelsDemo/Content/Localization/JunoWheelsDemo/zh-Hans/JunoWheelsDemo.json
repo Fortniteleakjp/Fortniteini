@@ -72,15 +72,5 @@
     "D175A9924B233DE99ECF928D5093C55E": "接收到驾驶座的信号时旋转。每秒从动力中心消耗适度能量。",
     "9D108FBF47E0E6C320FD73A2BF3331B2": "接收到驾驶座的信号时旋转。每秒从动力中心消耗部分能量。",
     "D5634AB14129E49555EB3092D966BC2F": "接收到驾驶座的信号时旋转。每秒从动力中心消耗部分能量。"
-  },
-  "PP_CraftingFormulas_WheelPlacer": {
-    "WheelPowerLarge_DisplayName": "大型电动轮",
-    "WheelLarge_DisplayName": "大型简易轮",
-    "WheelSteerLarge_DisplayName": "大型旋转轮",
-    "WheelPowerMedium_DisplayName": "中型电动轮",
-    "WheelSteerMedium_DisplayName": "中型旋转轮",
-    "WheelPowerSmall_DisplayName": "小型电动轮 ",
-    "Wheel_DisplayName": "小型简易轮",
-    "WheelSteerSmall_DisplayName": "小型旋转轮"
   }
 }

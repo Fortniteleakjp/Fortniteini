@@ -73,14 +73,6 @@
     "C52E52754418BD3D0262E89661C551B5": "ressource de fabrication",
     "D770753443DF9302D8AA72938928D022": "ressource de fabrication"
   },
-  "Juno_CraftingFormulas_TabascoLemon": {
-    "NinjaScroll_Lightning_T2_DisplayName": "Parchemin du Spinjitzu de la foudre avancé",
-    "Focus_LightningStorm_T7_DisplayName": "Relique d'électrokinésie",
-    "NinjaScroll_Lightning_T3_DisplayName": "Parchemin du Spinjitzu de la foudre suprême",
-    "NinjaScroll_Lightning_T1_DisplayName": "Parchemin du Spinjitzu de la foudre novice",
-    "Focus_LightningTravel_T6_DisplayName": "Relique de surtension",
-    "Focus_LightningTravel_T7_DisplayName": "Relique de surtension"
-  },
   "Juno_GameplayItemToTagMapping": {
     "83EBF3DE4A3AE2D7175127ABA0D3BE72": "Relique d'électrokinésie",
     "B2965D684FE67EBB4ADABDA0FE1CC64D": "Relique d'électrokinésie",

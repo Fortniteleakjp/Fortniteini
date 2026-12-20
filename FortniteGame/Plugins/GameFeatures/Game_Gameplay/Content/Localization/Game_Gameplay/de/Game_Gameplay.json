@@ -2,6 +2,7 @@
   "": {
     "845A78A643587F7A9AC0B59F5AEC2624": "Flächenheilung Heilung GeräteGegenstand ",
     "26FD88AF4CC3BF437A65D796448C3883": "Saufpack",
+    "C535ED05413A5ED59E461EBAA9F51173": "Erschafft eine große Blase, die Projektile und Explosionen abfängt. Hat eine Abklingzeit.",
     "8D2304CF4AD1D93248DD86869B4FBE18": "GHOST",
     "DB4440924C3BD8E9504853A2089520D4": "Überlebe allein in einer Schlacht bis auf den letzten Spieler.",
     "8FA40D624FC66AC9DDD4AE93871ED07C": "Schleudert eine Granate, die alle nahen Spieler wegstößt, wenn sie explodiert.",
@@ -18,6 +19,7 @@
     "DCBA424E4099FEF4CFBEC88DC325BB7F": "Platziere das Infinity Blade, damit es von den Spielern aufgesammelt werden kann.",
     "C094088F46C6E29A2686569186413825": "Impuls für die Tasche ",
     "E48E0BE345720D5683733DB46E05A6B8": "Riss für die Tasche",
+    "2932B11B4F5A4A197142549563CC5C1D": "Schildblase für die Tasche",
     "DAE7BE734EAA6965A4EE5FA211D748FE": "Späh-Scanner",
     "BD5E1BD6429608F0AC0108A45DB28421": "Ein Riss, der in einer Flasche verstaut wurde! Beim Öffnen ist Vorsicht geboten. Der Inhalt könnte etwas instabil sein.",
     "258A9A924491E8CCFF464BAC8E1B8931": "SCHATTEN",
@@ -26,6 +28,7 @@
     "08D44386484D44A093B43692F5BB5984": "Spawnt einen Geschützturm, den Spieler benutzen können.",
     "F89C9FAA42BB6262D5951384129B5018": "Schwert im Stein",
     "D2244996472AA0E3197D9DA408C22495": "Werfen, um Spieler in einem Bereich zu erfrischen. Getroffene Spieler erhalten sofort Kondition und Schilde.",
+    "F751EC86428B9FFD72F79DBAB4B756A2": "GeräteGegenstand Flächenwirkung Silberfackler Schildblase",
     "AE6385654E4A44F518460CB5608A772C": "GerätGegenstand Riss"
   }
 }

@@ -173,16 +173,7 @@
     "BuildingActor": "Nhấn E Để Chỉnh Sửa"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "BaitBucket_T1_DisplayName": "Xô Mồi",
-    "FishProcessor_DisplayName": "Máy Sơ Chế Cá",
-    "SpicyFishSandwich_DisplayName": "Bánh Kẹp Cá Bay",
-    "FishingRod_T4_DisplayName": "Cần Câu Ngọc",
-    "FishingRod_T3_DisplayName": "Cần Câu Kim Loại",
-    "SmokedFryFish_DisplayName": "Cá Hun Khói Phản Sát Thương",
-    "ShieldfishSushi_DisplayName": "Sushi Phản Đòn",
-    "FishingRod_T2_DisplayName": "Cần Câu Đá",
-    "SimpleSushi_DisplayName": "Sushi Ma Cà Rồng",
-    "FishingRod_T1_DisplayName": "Cần Câu Gỗ"
+    "BaitBucket_T1_DisplayName": "Xô Mồi"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "Phân Hủy Cá Khiên Lam Đen",

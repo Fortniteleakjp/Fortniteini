@@ -173,16 +173,7 @@
     "BuildingActor": "Eを押して編集"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "BaitBucket_T1_DisplayName": "エサ入りバケツ",
-    "FishProcessor_DisplayName": "魚加工機",
-    "SpicyFishSandwich_DisplayName": "トビウオサンド",
-    "FishingRod_T4_DisplayName": "宝石の釣り竿",
-    "FishingRod_T3_DisplayName": "金属の釣り竿",
-    "SmokedFryFish_DisplayName": "反射の魚の燻製",
-    "ShieldfishSushi_DisplayName": "反射のスシ",
-    "FishingRod_T2_DisplayName": "石の釣り竿",
-    "SimpleSushi_DisplayName": "吸血のスシ",
-    "FishingRod_T1_DisplayName": "木の釣り竿"
+    "BaitBucket_T1_DisplayName": "エサ入りバケツ"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "ブラック&ブルーシールドフィッシュの解体",

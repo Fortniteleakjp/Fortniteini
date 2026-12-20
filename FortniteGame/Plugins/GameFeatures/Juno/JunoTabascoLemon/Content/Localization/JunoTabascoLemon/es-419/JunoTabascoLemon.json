@@ -73,14 +73,6 @@
     "C52E52754418BD3D0262E89661C551B5": "recurso de fabricación",
     "D770753443DF9302D8AA72938928D022": "recurso de fabricación"
   },
-  "Juno_CraftingFormulas_TabascoLemon": {
-    "NinjaScroll_Lightning_T2_DisplayName": "Pergamino de Spinjitzu relámpago avanzado",
-    "Focus_LightningStorm_T7_DisplayName": "Reliquia de electroquinesis",
-    "NinjaScroll_Lightning_T3_DisplayName": "Pergamino de Spinjitzu relámpago maestro",
-    "NinjaScroll_Lightning_T1_DisplayName": "Pergamino de Spinjitzu relámpago para novatos",
-    "Focus_LightningTravel_T6_DisplayName": "Reliquia de aumento de poder",
-    "Focus_LightningTravel_T7_DisplayName": "Reliquia de aumento de poder"
-  },
   "Juno_GameplayItemToTagMapping": {
     "83EBF3DE4A3AE2D7175127ABA0D3BE72": "Reliquia de electroquinesis",
     "B2965D684FE67EBB4ADABDA0FE1CC64D": "Reliquia de electroquinesis",

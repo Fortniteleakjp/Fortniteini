@@ -15,5 +15,17 @@
     "AC0CB042488B2EC9F03B579A7890745D": "X",
     "4DA8CAD94CDE042DD8FE68B1DEC6D3A3": "Y",
     "33D15A6D437318D23BAA8498E8B2BA1E": "Z"
+  },
+  "UObjectToolTips": {
+    "Transform:Scale3D": "Escala 3D (sempre aplicada no espaço local) como um vetor.",
+    "RigUnit_HierarchyAddControlTransform_Settings:bUsePreferredRotationOrder": "Permite substituir a ordem preferida de rotação",
+    "Rotator:Pitch": "Arfagem (graus) ao redor do eixo Y",
+    "Rotator:Roll": "Rolagem (graus) ao redor do eixo X",
+    "Transform:Rotation": "Rotação desta transformação, como um quaternion.",
+    "EulerTransform:Rotation": "A rotação desta transformação",
+    "EulerTransform:Scale": "A escala desta transformação",
+    "EulerTransform:Location": "A translação desta transformação",
+    "Transform:Translation": "Translação desta transformação, como um vetor.",
+    "Rotator:Yaw": "Guinada (graus) ao redor do eixo Z"
   }
 }

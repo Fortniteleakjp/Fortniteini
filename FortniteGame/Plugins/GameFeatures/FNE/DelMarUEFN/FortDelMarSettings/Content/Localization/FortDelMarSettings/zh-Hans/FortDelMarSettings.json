@@ -135,7 +135,7 @@
     "F89541B6438960B823E282AC3680BF67": "赛车 - 火箭竞速"
   },
   "FortDelMarSetting": {
-    "DelMarAerialPitchActivation_Description": "在不使用游戏控制器（详见键盘控制选项卡中的“激活空中俯仰”）的情况下，若要在空中俯仰赛车，除了使用赛车向上/向下俯仰按钮外，还必须按下另一个按钮。\n当该设置关闭时，一按下“车头上扬”或“车头下压”按钮，赛车就会立刻在空中俯仰。",
+    "DelMarAerialPitchActivation_Description": "在不使用游戏控制器（详见键盘绑定选项卡中的“激活空中俯仰”）的情况下，若要在空中俯仰赛车，除了使用赛车向上/向下俯仰按钮外，还必须按下另一个按钮。\n当该设置关闭时，一按下“车头上扬”或“车头下压”按钮，赛车就会立刻在空中俯仰。",
     "DelMarCameraDeadzone_Name": "镜头旋转盲区",
     "DelMarTouchControlsDpad": "方向键",
     "CeilingReleaseInput": "默认",

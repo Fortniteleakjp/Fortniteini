@@ -24,24 +24,6 @@
     "C47866DF4D1617BCB9170DA533B73B3D": "[PH] Steal life on kill!",
     "71A315D041D4D11C9C91CCB789CC2249": "[PH] Survive Lethal Damage!"
   },
-  "Juno_GameplayItemCraftingFormulas_Hijinks": {
-    "BaitBucket_T2_DisplayName": "Balde de carnada",
-    "BaitBucket_T3_DisplayName": "Balde de carnada",
-    "BaitBucket_T4_DisplayName": "Balde de carnada",
-    "CauldronWorkBench_DisplayName": "Caldero",
-    "IceCream_Snowberry_Potion_DisplayName": "Helado de baya helada",
-    "DeftCheese_DisplayName": "Queso diestro",
-    "SlapPotion_DisplayName": "Poción de velocidad",
-    "FoodProcessorT2_DisplayName": "Exprimidor",
-    "LargeHealthPotion_DisplayName": "Poción de vida colosal",
-    "KlomHomePotion_DisplayName": "Poción de regreso",
-    "SnowberryPotion_DisplayName": "Poción de manos hábiles",
-    "SlurpPotion_DisplayName": "Poción de sorbo",
-    "SmallHealthPotion_DisplayName": "Poción de vida pequeña",
-    "IceCream_Spicy_Potion_DisplayName": "Helado picante",
-    "StormPotion_DisplayName": "Poción de fruta de la tormenta",
-    "TropicalPotion_DisplayName": "Poción de armadura"
-  },
   "Juno_GameplayItemToTagMapping": {
     "FF57B7FC4313F112B1386F8664A02965": "Un puesto de fabricación para preparar poderosas pociones que otorgan mejoras y beneficios a corto plazo."
   },

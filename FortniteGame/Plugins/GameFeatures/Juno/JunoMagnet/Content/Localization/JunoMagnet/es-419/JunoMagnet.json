@@ -11,20 +11,16 @@
     "D7BD5EBC441E0AE54FFD38AF5D4D6B7E": "Pestillo eléctrico pequeño"
   },
   "Juno_GameplayItemToTagMapping": {
-    "58F39423429AAB328D30E89574E5B538": "Adhiere rayos de gravedad a estructuras y objetos dinámicos existentes.",
-    "8BBFC76544E7969C512999AB6557F61C": "Adhiere rayos de gravedad a estructuras y objetos dinámicos existentes.",
-    "E61108EC4B510E4D8607C39B077033B9": "Adhiere rayos de gravedad a estructuras y objetos dinámicos existentes.",
     "483444FD45C6EF99CF763EABA983A8FF": "Pestillo eléctrico",
     "13A38F6B48D52F031299E0B33EB0D64B": "Pestillo eléctrico montado",
-    "C179506648E3B0687A2306940442F9B9": "Pestillo eléctrico pequeño"
+    "C179506648E3B0687A2306940442F9B9": "Pestillo eléctrico pequeño",
+    "58F39423429AAB328D30E89574E5B538": "Se usa para recoger piedra de flujo o para alinearse con otros pestillos eléctricos.",
+    "8BBFC76544E7969C512999AB6557F61C": "Se usa para recoger piedra de flujo o para alinearse con otros pestillos eléctricos.",
+    "E61108EC4B510E4D8607C39B077033B9": "Se usa para recoger piedra de flujo o para alinearse con precisión con otros pestillos eléctricos."
   },
   "PP_CraftingFormulas_GravityBeam": {
     "0F7BCA344E796A04E6D1B98539612BBC": "Pestillo eléctrico",
     "D67D8851413F6E97B9C905B92C60AC3E": "Pestillo eléctrico montado",
     "CB6C79E642B69881EB1CF4B0BB79A72D": "Pestillo eléctrico pequeño"
-  },
-  "PP_CraftingFormulas_MagnetHinge": {
-    "SocketJoint_M_01_A_DisplayName": "Articulación esférica M (A)",
-    "SocketJoint_M_01_B_DisplayName": "Conector articulado M (B)"
   }
 }

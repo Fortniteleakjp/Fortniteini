@@ -35,8 +35,5 @@
   },
   "JunoBusTeleportControllerComponent": {
     "OnPlayerThankedBusDriverEvent": "{0}<Yellow>がバスドライバーにお礼をした</>"
-  },
-  "Juno_CraftingFormulas_BattleBus": {
-    "BusStop_DisplayName": "バス停"
   }
 }

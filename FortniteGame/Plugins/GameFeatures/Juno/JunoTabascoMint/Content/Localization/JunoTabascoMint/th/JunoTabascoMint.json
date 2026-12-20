@@ -75,14 +75,6 @@
     "E36EEDF74A507451CCAE9A889C5CA9AD": "ทรัพยากรคราฟต์ของ",
     "F5843FF5404C01051166A7AB2D816090": "ทรัพยากรคราฟต์ของ"
   },
-  "Juno_CraftingFormulas_TabascoMint": {
-    "NinjaScroll_Ice_T2_DisplayName": "คัมภีร์สปินจิตสึธาตุน้ำแข็งขั้นสูง",
-    "Focus_IceBeam_T6_DisplayName": "เรลิกไครโอคิเนซิส",
-    "Focus_IceBeam_T7_DisplayName": "เรลิกไครโอคิเนซิส",
-    "Focus_Blizzard_T7_DisplayName": "เรลิกพายุน้ำแข็ง",
-    "NinjaScroll_Ice_T3_DisplayName": "คัมภีร์สปินจิตสึธาตุน้ำแข็งขั้นปรมาจารย์",
-    "NinjaScroll_Ice_T1_DisplayName": "คัมภีร์สปินจิตสึธาตุน้ำแข็งขั้นฝึกหัด"
-  },
   "Juno_GameplayItemToTagMapping": {
     "29A5560B4AF985F7907259A84F9B421A": "เรลิกไครโอคิเนซิส",
     "92DD5AA84DDB92CF011796B72079D9FC": "เรลิกไครโอคิเนซิส",

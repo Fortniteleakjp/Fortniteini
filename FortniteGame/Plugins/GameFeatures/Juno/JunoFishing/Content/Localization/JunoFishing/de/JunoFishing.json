@@ -173,16 +173,7 @@
     "BuildingActor": "Drücke E zum Bearbeiten"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "BaitBucket_T1_DisplayName": "Ködereimer",
-    "FishProcessor_DisplayName": "Fischverarbeiter",
-    "SpicyFishSandwich_DisplayName": "Fliegender-Fisch-Brötchen",
-    "FishingRod_T4_DisplayName": "Edelsteinangel",
-    "FishingRod_T3_DisplayName": "Metallangel",
-    "SmokedFryFish_DisplayName": "Reflektierender Räucherfisch",
-    "ShieldfishSushi_DisplayName": "Reflektierendes Sushi",
-    "FishingRod_T2_DisplayName": "Steinangel",
-    "SimpleSushi_DisplayName": "Vampirisches Sushi",
-    "FishingRod_T1_DisplayName": "Holzangel"
+    "BaitBucket_T1_DisplayName": "Ködereimer"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "Zerlegung: Schwarz-blauer Schildfisch",

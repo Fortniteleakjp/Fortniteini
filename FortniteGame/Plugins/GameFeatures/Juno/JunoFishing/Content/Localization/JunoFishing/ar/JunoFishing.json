@@ -173,16 +173,7 @@
     "BuildingActor": "اضغط على E للتعديل"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "BaitBucket_T1_DisplayName": "دلو الطُعم",
-    "FishProcessor_DisplayName": "معالج السمك",
-    "SpicyFishSandwich_DisplayName": "شطيرة السمك الطائرة",
-    "FishingRod_T4_DisplayName": "صنارة صيد الجواهر",
-    "FishingRod_T3_DisplayName": "صنارة صيد معدنية",
-    "SmokedFryFish_DisplayName": "سمك مدخن عاكس",
-    "ShieldfishSushi_DisplayName": "سوشي عاكس",
-    "FishingRod_T2_DisplayName": "صنارة صيد حجرية",
-    "SimpleSushi_DisplayName": "سوشي مصاص دماء",
-    "FishingRod_T1_DisplayName": "صنارة صيد خشبية"
+    "BaitBucket_T1_DisplayName": "دلو الطُعم"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "تفكيك سمكة الدرع الزرقاء والسوداء",

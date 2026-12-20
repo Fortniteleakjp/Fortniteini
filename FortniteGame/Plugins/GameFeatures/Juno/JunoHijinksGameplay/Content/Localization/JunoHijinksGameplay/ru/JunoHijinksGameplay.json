@@ -24,24 +24,6 @@
     "C47866DF4D1617BCB9170DA533B73B3D": "[PH] Steal life on kill!",
     "71A315D041D4D11C9C91CCB789CC2249": "[PH] Survive Lethal Damage!"
   },
-  "Juno_GameplayItemCraftingFormulas_Hijinks": {
-    "BaitBucket_T2_DisplayName": "Ведро с наживкой",
-    "BaitBucket_T3_DisplayName": "Ведро с наживкой",
-    "BaitBucket_T4_DisplayName": "Ведро с наживкой",
-    "CauldronWorkBench_DisplayName": "Котёл",
-    "IceCream_Snowberry_Potion_DisplayName": "Мороженое из морозной ягоды",
-    "DeftCheese_DisplayName": "Придающий уверенности сыр",
-    "SlapPotion_DisplayName": "Зелье расторопности",
-    "FoodProcessorT2_DisplayName": "Соковыжималка",
-    "LargeHealthPotion_DisplayName": "Мощное зелье здоровья",
-    "KlomHomePotion_DisplayName": "Зелье «Клом-дом»",
-    "SnowberryPotion_DisplayName": "Зелье сноровки",
-    "SlurpPotion_DisplayName": "Прыскучее зелье",
-    "SmallHealthPotion_DisplayName": "Малое зелье здоровья",
-    "IceCream_Spicy_Potion_DisplayName": "Острое мороженое",
-    "StormPotion_DisplayName": "Отвар из буреягоды",
-    "TropicalPotion_DisplayName": "Зелье закалки"
-  },
   "Juno_GameplayItemToTagMapping": {
     "FF57B7FC4313F112B1386F8664A02965": "Позволяет варить мощные зелья, которые дают кратковременные бонусы и преимущества."
   },

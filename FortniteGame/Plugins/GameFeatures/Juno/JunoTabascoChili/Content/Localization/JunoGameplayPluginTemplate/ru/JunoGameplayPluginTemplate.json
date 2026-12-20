@@ -73,14 +73,6 @@
     "EFA3057349AF60797B929FB39C0572D0": "ресурс",
     "FBFABF3B4E486A6ED86399AC4D0B4354": "ресурс"
   },
-  "Juno_CraftingFormulas_TabascoChili": {
-    "NinjaScroll_Fire_T2_DisplayName": "Продвинутый свиток кружитцу огня",
-    "NinjaScroll_Fire_T3_DisplayName": "Свиток мастера кружитцу огня",
-    "NinjaScroll_Fire_T1_DisplayName": "Простой свиток кружитцу огня",
-    "Focus_Fireball_T6_DisplayName": "Реликвия пирокинеза",
-    "Focus_Fireball_T7_DisplayName": "Реликвия пирокинеза",
-    "Focus_BabyDragon_T7_DisplayName": "Реликвия призыва дракончика"
-  },
   "Juno_GameplayItemToTagMapping": {
     "13532EBE4B28186BD0D71F8FDFA8CF4B": "Реликвия пирокинеза",
     "E8CC5CF34320FCEF63D19DA653A1D876": "Реликвия пирокинеза",

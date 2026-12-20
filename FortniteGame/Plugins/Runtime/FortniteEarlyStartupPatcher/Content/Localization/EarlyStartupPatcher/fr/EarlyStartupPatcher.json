@@ -115,6 +115,7 @@
     "EarlyStartupPatcher.InstallingFiles": "INSTALLATION",
     "EarlyStartupPatcher.Initializing": "Initialisation",
     "FortniteEarlyStartupPatcher.AppMustBeInForeground": "Gardez Fortnite ouvert pour terminer l'installation.",
+    "FortniteEarlyStartupPatcher.AppMustBeInForeground_Evo": "Gardez l'application ouverte pour terminer l'installation.",
     "EarlyStartupPatcher.NotificationsPermissionModal_DeclineButton_iOS": "PEUT-ÊTRE UNE AUTRE FOIS",
     "EarlyStartupPatcher.BackgroundAppRefreshSettingsModal_DeclineButton": "Non, merci",
     "EarlyStartupPatcher.NotificationsPermissionModal_DeclineButton": "Pas maintenant",

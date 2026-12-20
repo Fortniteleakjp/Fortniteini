@@ -18,10 +18,6 @@
     "856B4B334902DB15EEAD08B0643739F6": "Potrzebujesz <EmphA>skażonego kryształu</> oraz <EmphA>szlifierki klejnotów.</>",
     "697CCDBD4BC50B13AE3E1989E2FD4D7B": "zasób do tworzenia"
   },
-  "Juno_GameplayItemCraftingFormulas_CutCorruptedCrystalMaterial": {
-    "CutCorruptedCrystal_DisplayName": "Obrobiony skażony kryształ",
-    "EssenceOfSpireWrathIV_DisplayName": "Gniew iglicy IV"
-  },
   "Juno_GameplayItemToTagMapping": {
     "E785F1724CBBC79ED068FD8877E1DFE9": "Obrobiony skażony kryształ"
   },

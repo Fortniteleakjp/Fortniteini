@@ -30,10 +30,6 @@
     "384CA5574179244A35A7059C4B8B4254": "要用它移動還是製造麻煩——你自己選。",
     "461E46C64AEAF7C3E461EBACF4D182EA": "你需要<EmphA>製作檯</>和<EmphA>可爆炸的</>資源。"
   },
-  "Juno_GameplayItemCraftingFormulas_StationaryCannon": {
-    "09345FDE482FF95B254C1297A5E6EA7B": "加農砲",
-    "B23F822C4AAE124B037AD99321446B4A": "砲彈"
-  },
   "Juno_UpdateItemData": {
     "2CDE3B5C406C40FF0DD5918A004C694C": "可以發射砲彈和玩家的強力加農砲。",
     "5F376C3248A0EA01F4EB7DBDA8B62B53": "供加農砲使用的彈藥。",

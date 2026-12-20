@@ -72,15 +72,5 @@
     "D175A9924B233DE99ECF928D5093C55E": "Spins when given a signal from a Driver's Seat. Consumes a moderate amount of Power per second from a Power Center",
     "9D108FBF47E0E6C320FD73A2BF3331B2": "Spins when given a signal from a Driver's Seat. Consumes some power per second from a Power Center",
     "D5634AB14129E49555EB3092D966BC2F": "Spins when given a signal from a Driver's Seat. Consumes some power per second from a Power Center"
-  },
-  "PP_CraftingFormulas_WheelPlacer": {
-    "WheelPowerLarge_DisplayName": "Large Powered Wheel",
-    "WheelLarge_DisplayName": "Large Simple Wheel",
-    "WheelSteerLarge_DisplayName": "Large Turnable Wheel",
-    "WheelPowerMedium_DisplayName": "Medium Powered Wheel",
-    "WheelSteerMedium_DisplayName": "Medium Turnable Wheel",
-    "WheelPowerSmall_DisplayName": "Small Powered Wheel ",
-    "Wheel_DisplayName": "Small Simple Wheel",
-    "WheelSteerSmall_DisplayName": "Small Turnable Wheel"
   }
 }

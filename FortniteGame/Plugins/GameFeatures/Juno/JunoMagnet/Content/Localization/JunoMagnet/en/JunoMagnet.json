@@ -11,20 +11,16 @@
     "D7BD5EBC441E0AE54FFD38AF5D4D6B7E": "Small Electro Latch"
   },
   "Juno_GameplayItemToTagMapping": {
-    "58F39423429AAB328D30E89574E5B538": "Attach gravity beams onto existing structures and dynamic objects.",
-    "8BBFC76544E7969C512999AB6557F61C": "Attach gravity beams onto existing structures and dynamic objects.",
-    "E61108EC4B510E4D8607C39B077033B9": "Attach gravity beams onto existing structures and dynamic objects.",
     "483444FD45C6EF99CF763EABA983A8FF": "Electro Latch",
     "13A38F6B48D52F031299E0B33EB0D64B": "Mounted Electro Latch",
-    "C179506648E3B0687A2306940442F9B9": "Small Electro Latch"
+    "C179506648E3B0687A2306940442F9B9": "Small Electro Latch",
+    "58F39423429AAB328D30E89574E5B538": "Used to collect Fluxstone or align with other Electro Latches.",
+    "8BBFC76544E7969C512999AB6557F61C": "Used to collect Fluxstone or align with other Electro Latches.",
+    "E61108EC4B510E4D8607C39B077033B9": "Used to collect Fluxstone or precisely align with other Electro Latches."
   },
   "PP_CraftingFormulas_GravityBeam": {
     "0F7BCA344E796A04E6D1B98539612BBC": "Electro Latch",
     "D67D8851413F6E97B9C905B92C60AC3E": "Mounted Electro Latch",
     "CB6C79E642B69881EB1CF4B0BB79A72D": "Small Electro Latch"
-  },
-  "PP_CraftingFormulas_MagnetHinge": {
-    "SocketJoint_M_01_A_DisplayName": "Socket Joint M (A)",
-    "SocketJoint_M_01_B_DisplayName": "Socket Joint M (B)"
   }
 }

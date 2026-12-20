@@ -15,5 +15,17 @@
     "AC0CB042488B2EC9F03B579A7890745D": "X",
     "4DA8CAD94CDE042DD8FE68B1DEC6D3A3": "Y",
     "33D15A6D437318D23BAA8498E8B2BA1E": "Z"
+  },
+  "UObjectToolTips": {
+    "Transform:Scale3D": "Skala 3D (selalu diterapkan di ruang lokal) sebagai vektor.",
+    "RigUnit_HierarchyAddControlTransform_Settings:bUsePreferredRotationOrder": "Mengaktifkan penggantian urutan pilihan rotasi",
+    "Rotator:Pitch": "Pitch (derajat) di sekitar sumbu Y",
+    "Rotator:Roll": "Roll (derajat) di sekitar sumbu X",
+    "Transform:Rotation": "Rotasi transformasi ini, sebagai quarternion.",
+    "EulerTransform:Rotation": "Rotasi dari transformasi ini",
+    "EulerTransform:Scale": "Skala transformasi ini",
+    "EulerTransform:Location": "Perpindahan transformasi ini",
+    "Transform:Translation": "Perpindahan transformasi ini, sebagai sebuah vektor.",
+    "Rotator:Yaw": "Yaw (derajat) di sekitar sumbu Z"
   }
 }

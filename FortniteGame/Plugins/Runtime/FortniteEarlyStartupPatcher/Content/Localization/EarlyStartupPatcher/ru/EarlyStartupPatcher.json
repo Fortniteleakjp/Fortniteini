@@ -115,6 +115,7 @@
     "EarlyStartupPatcher.InstallingFiles": "УСТАНОВКА",
     "EarlyStartupPatcher.Initializing": "Инициализация",
     "FortniteEarlyStartupPatcher.AppMustBeInForeground": "Не закрывайте Fortnite, чтобы завершить установку.",
+    "FortniteEarlyStartupPatcher.AppMustBeInForeground_Evo": "Не закрывайте приложение, чтобы завершить установку.",
     "EarlyStartupPatcher.NotificationsPermissionModal_DeclineButton_iOS": "МОЖЕТ, ПОЗЖЕ",
     "EarlyStartupPatcher.BackgroundAppRefreshSettingsModal_DeclineButton": "Нет, спасибо",
     "EarlyStartupPatcher.NotificationsPermissionModal_DeclineButton": "Не сейчас",

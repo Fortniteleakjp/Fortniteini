@@ -24,24 +24,6 @@
     "C47866DF4D1617BCB9170DA533B73B3D": "[PH] Steal life on kill!",
     "71A315D041D4D11C9C91CCB789CC2249": "[PH] Survive Lethal Damage!"
   },
-  "Juno_GameplayItemCraftingFormulas_Hijinks": {
-    "BaitBucket_T2_DisplayName": "Xô Mồi",
-    "BaitBucket_T3_DisplayName": "Xô Mồi",
-    "BaitBucket_T4_DisplayName": "Xô Mồi",
-    "CauldronWorkBench_DisplayName": "Vạc",
-    "IceCream_Snowberry_Potion_DisplayName": "Kem Quả Mọng Tuyết",
-    "DeftCheese_DisplayName": "Phô Mai Phòng Thủ",
-    "SlapPotion_DisplayName": "Nước Thần Vội Vàng",
-    "FoodProcessorT2_DisplayName": "Máy Ép Trái Cây",
-    "LargeHealthPotion_DisplayName": "Nước Thần HP Siêu Khủng",
-    "KlomHomePotion_DisplayName": "Nước Thần Về Nhà",
-    "SnowberryPotion_DisplayName": "Nước Thần Khéo Léo",
-    "SlurpPotion_DisplayName": "Nước Thần Lam Thể",
-    "SmallHealthPotion_DisplayName": "Nước Thần HP Nhỏ",
-    "IceCream_Spicy_Potion_DisplayName": "Kem Ốc Quế Cay",
-    "StormPotion_DisplayName": "Nước Thần Trái Bão",
-    "TropicalPotion_DisplayName": "Nước Thần Cứng Rắn"
-  },
   "Juno_GameplayItemToTagMapping": {
     "FF57B7FC4313F112B1386F8664A02965": "Một trạm chế tạo dùng để ủ những lọ nước thần mạnh mẽ, giúp mang lại hiệu ứng tăng cường và hỗ trợ ngắn hạn."
   },

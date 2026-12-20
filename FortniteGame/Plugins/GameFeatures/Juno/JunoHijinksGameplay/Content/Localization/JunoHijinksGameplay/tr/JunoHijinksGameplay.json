@@ -24,24 +24,6 @@
     "C47866DF4D1617BCB9170DA533B73B3D": "[PH] Steal life on kill!",
     "71A315D041D4D11C9C91CCB789CC2249": "[PH] Survive Lethal Damage!"
   },
-  "Juno_GameplayItemCraftingFormulas_Hijinks": {
-    "BaitBucket_T2_DisplayName": "Yem Kovası",
-    "BaitBucket_T3_DisplayName": "Yem Kovası",
-    "BaitBucket_T4_DisplayName": "Yem Kovası",
-    "CauldronWorkBench_DisplayName": "Kazan",
-    "IceCream_Snowberry_Potion_DisplayName": "Buz Dutu Dondurması",
-    "DeftCheese_DisplayName": "Marifetli Peynir",
-    "SlapPotion_DisplayName": "Sabırsız İksir",
-    "FoodProcessorT2_DisplayName": "Sıkacak",
-    "LargeHealthPotion_DisplayName": "Dev Can İksiri",
-    "KlomHomePotion_DisplayName": "Tontiş Ev İksiri",
-    "SnowberryPotion_DisplayName": "Usta İksir",
-    "SlurpPotion_DisplayName": "Mavi Gazoz İksiri",
-    "SmallHealthPotion_DisplayName": "Küçük Can İksiri",
-    "IceCream_Spicy_Potion_DisplayName": "Acılı Dondurma",
-    "StormPotion_DisplayName": "Fırtına Meyvesi İksiri",
-    "TropicalPotion_DisplayName": "Sağlam İksir"
-  },
   "Juno_GameplayItemToTagMapping": {
     "FF57B7FC4313F112B1386F8664A02965": "Kısa süreli takviyeler ve avantajlar sağlayan etkili iksirler hazırlamak için kullanılan bir üretim istasyonu."
   },

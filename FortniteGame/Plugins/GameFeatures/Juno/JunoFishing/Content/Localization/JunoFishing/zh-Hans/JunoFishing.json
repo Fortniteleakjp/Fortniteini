@@ -173,16 +173,7 @@
     "BuildingActor": "按 E 开始编辑"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "BaitBucket_T1_DisplayName": "鱼饵桶",
-    "FishProcessor_DisplayName": "鱼肉加工机",
-    "SpicyFishSandwich_DisplayName": "飞行鱼肉三明治",
-    "FishingRod_T4_DisplayName": "宝石鱼竿",
-    "FishingRod_T3_DisplayName": "金属鱼竿",
-    "SmokedFryFish_DisplayName": "反射熏鱼",
-    "ShieldfishSushi_DisplayName": "反射寿司",
-    "FishingRod_T2_DisplayName": "石鱼竿",
-    "SimpleSushi_DisplayName": "吸血寿司",
-    "FishingRod_T1_DisplayName": "木鱼竿"
+    "BaitBucket_T1_DisplayName": "鱼饵桶"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "蓝黑护盾鱼分解物",

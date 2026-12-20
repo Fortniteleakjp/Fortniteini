@@ -24,24 +24,6 @@
     "C47866DF4D1617BCB9170DA533B73B3D": "[PH] Steal life on kill!",
     "71A315D041D4D11C9C91CCB789CC2249": "[PH] Survive Lethal Damage!"
   },
-  "Juno_GameplayItemCraftingFormulas_Hijinks": {
-    "BaitBucket_T2_DisplayName": "Balde de Isca",
-    "BaitBucket_T3_DisplayName": "Balde de Isca",
-    "BaitBucket_T4_DisplayName": "Balde de Isca",
-    "CauldronWorkBench_DisplayName": "Caldeirão",
-    "IceCream_Snowberry_Potion_DisplayName": "Sorvete de Frutaneve",
-    "DeftCheese_DisplayName": "Queijo Habilidoso",
-    "SlapPotion_DisplayName": "Poção Acelerada",
-    "FoodProcessorT2_DisplayName": "Liquidificador",
-    "LargeHealthPotion_DisplayName": "Poção de Vida Enorme",
-    "KlomHomePotion_DisplayName": "Poção Klima Caseiro",
-    "SnowberryPotion_DisplayName": "Poção Hábil",
-    "SlurpPotion_DisplayName": "Poção Glup",
-    "SmallHealthPotion_DisplayName": "Poção de Vida Pequena",
-    "IceCream_Spicy_Potion_DisplayName": "Sorvete Apimentado",
-    "StormPotion_DisplayName": "Poção Fruta da Tempestade",
-    "TropicalPotion_DisplayName": "Poção Resistente"
-  },
   "Juno_GameplayItemToTagMapping": {
     "FF57B7FC4313F112B1386F8664A02965": "Uma estação de criação para preparar poções potentes para reforços e benefícios por um breve período."
   },

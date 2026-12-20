@@ -15,5 +15,17 @@
     "AC0CB042488B2EC9F03B579A7890745D": "X",
     "4DA8CAD94CDE042DD8FE68B1DEC6D3A3": "Y",
     "33D15A6D437318D23BAA8498E8B2BA1E": "Z"
+  },
+  "UObjectToolTips": {
+    "Transform:Scale3D": "Tỷ lệ 3D (luôn áp dụng trong không gian cục bộ) dưới dạng một vectơ.",
+    "RigUnit_HierarchyAddControlTransform_Settings:bUsePreferredRotationOrder": "Cho phép ghi đè thứ tự xoay ưu tiên",
+    "Rotator:Pitch": "Góc Nghiêng (độ) quanh Trục Y",
+    "Rotator:Roll": "Lăn (độ) quanh trục X",
+    "Transform:Rotation": "Góc xoay của biến đổi này, theo dạng quaternion.",
+    "EulerTransform:Rotation": "Sự xoay của phép biến hình này",
+    "EulerTransform:Scale": "Tỷ lệ của biến đổi này",
+    "EulerTransform:Location": "Bản dịch của biến đổi này",
+    "Transform:Translation": "Khoảng cách của sự biến đổi này, theo dạng véc-tơ.",
+    "Rotator:Yaw": "Quay quanh trục Z (độ)"
   }
 }

@@ -2,6 +2,7 @@
   "": {
     "845A78A643587F7A9AC0B59F5AEC2624": "Leczenie obszarowe leczenie narzędzie ",
     "26FD88AF4CC3BF437A65D796448C3883": "Fontanna Obfitości",
+    "C535ED05413A5ED59E461EBAA9F51173": "Tworzy dużą bańkę, która blokuje pociski i wybuchy. Wymaga odnowienia.",
     "8D2304CF4AD1D93248DD86869B4FBE18": "DUCH",
     "DB4440924C3BD8E9504853A2089520D4": "Walcz samotnie w bitwie do ostatniego.",
     "8FA40D624FC66AC9DDD4AE93871ED07C": "Rzuca granat, który w momencie eksplozji odrzuca wszystkich pobliskich graczy.",
@@ -18,6 +19,7 @@
     "DCBA424E4099FEF4CFBEC88DC325BB7F": "Umieść miecz Infinity Blade, aby gracze mogli go przejąć.",
     "C094088F46C6E29A2686569186413825": "Kieszonkowy impuls ",
     "E48E0BE345720D5683733DB46E05A6B8": "Kieszonkowa szczelina",
+    "2932B11B4F5A4A197142549563CC5C1D": "Kieszonkowa Bańkosłona",
     "DAE7BE734EAA6965A4EE5FA211D748FE": "Skaner zwiadowczy",
     "BD5E1BD6429608F0AC0108A45DB28421": "Szczelina w butelce! Nie wstrząsać przed użyciem. Zawartość może być nieco niestabilna.",
     "258A9A924491E8CCFF464BAC8E1B8931": "CIEŃ",
@@ -26,6 +28,7 @@
     "08D44386484D44A093B43692F5BB5984": "Tworzy wieżyczkę strzelniczą, z której mogą korzystać gracze.",
     "F89C9FAA42BB6262D5951384129B5018": "Miecz w Kamieniu",
     "D2244996472AA0E3197D9DA408C22495": "Rzuć, aby ochlapać wszystkich pobliskich graczy. Ochlapani natychmiast odzyskują trochę zdrowia i osłony.",
+    "F751EC86428B9FFD72F79DBAB4B756A2": "Narzędzie efekt obszarowy Srebrny Spalacz bańkosłona",
     "AE6385654E4A44F518460CB5608A772C": "Narzędzie szczelina"
   }
 }

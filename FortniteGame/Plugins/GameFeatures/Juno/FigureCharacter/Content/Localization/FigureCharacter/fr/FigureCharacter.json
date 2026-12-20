@@ -15,5 +15,17 @@
     "AC0CB042488B2EC9F03B579A7890745D": "X",
     "4DA8CAD94CDE042DD8FE68B1DEC6D3A3": "Y",
     "33D15A6D437318D23BAA8498E8B2BA1E": "Z"
+  },
+  "UObjectToolTips": {
+    "Transform:Scale3D": "Échelle 3D (toujours appliquée dans l'espace local) sous forme de vecteur.",
+    "RigUnit_HierarchyAddControlTransform_Settings:bUsePreferredRotationOrder": "Permet de remplacer l'ordre de rotation préféré",
+    "Rotator:Pitch": "Tangage (en degrés) autour de l'axe Y",
+    "Rotator:Roll": "Roulis (degrés) autour de l'axe X",
+    "Transform:Rotation": "Rotation de cette transformation, sous la forme d'un quaternion.",
+    "EulerTransform:Rotation": "La rotation de cette transformation",
+    "EulerTransform:Scale": "L'échelle de cette transformation",
+    "EulerTransform:Location": "The translation of this transform",
+    "Transform:Translation": "Translation of this transformation, as a vector.",
+    "Rotator:Yaw": "Lacet (en degrés) autour de l'axe Z"
   }
 }

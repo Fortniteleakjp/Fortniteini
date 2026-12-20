@@ -74,14 +74,6 @@
     "FB3D1F6445D9068847D0168F4CF5372A": "ressource de fabrication",
     "FB8421C04B483234C9764AA109ADEFEE": "ressource de fabrication"
   },
-  "Juno_CraftingFormulas_TabascoMaple": {
-    "NinjaScroll_Earth_T2_DisplayName": "Parchemin du Spinjitzu de la terre avancé",
-    "Focus_EarthCreation_T6_DisplayName": "Relique de géokinésie",
-    "Focus_EarthCreation_T7_DisplayName": "Relique de géokinésie",
-    "NinjaScroll_Earth_T3_DisplayName": "Parchemin du Spinjitzu de la terre suprême",
-    "NinjaScroll_Earth_T1_DisplayName": "Parchemin du Spinjitzu de la terre novice",
-    "Focus_DrillSpinjitzu_T7_DisplayName": "Relique de tunnel tectonique"
-  },
   "Juno_GameplayItemToTagMapping": {
     "07FDF6094226B993AEFBC58AAA2084E9": "Relique de géokinésie",
     "990E3C234A684E3C44B478836E718456": "Relique de géokinésie",

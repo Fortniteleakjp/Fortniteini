@@ -72,15 +72,5 @@
     "D175A9924B233DE99ECF928D5093C55E": "หมุนเมื่อได้รับสัญญาณจากที่นั่งคนขับใช้พลังงานจากแหล่งจ่ายไฟปานกลางต่อวินาที",
     "9D108FBF47E0E6C320FD73A2BF3331B2": "หมุนเมื่อได้รับสัญญาณจากที่นั่งคนขับใช้พลังงานจากแหล่งจ่ายไฟพอสมควรต่อวินาที",
     "D5634AB14129E49555EB3092D966BC2F": "หมุนเมื่อได้รับสัญญาณจากที่นั่งคนขับใช้พลังงานจากแหล่งจ่ายไฟพอสมควรต่อวินาที"
-  },
-  "PP_CraftingFormulas_WheelPlacer": {
-    "WheelPowerLarge_DisplayName": "ล้อขับเคลื่อนขนาดใหญ่",
-    "WheelLarge_DisplayName": "ล้อธรรมดาขนาดใหญ่",
-    "WheelSteerLarge_DisplayName": "ล้อหมุนได้ขนาดใหญ่",
-    "WheelPowerMedium_DisplayName": "ล้อขับเคลื่อนขนาดกลาง",
-    "WheelSteerMedium_DisplayName": "ล้อหมุนได้ขนาดกลาง",
-    "WheelPowerSmall_DisplayName": "ล้อขับเคลื่อนขนาดเล็ก ",
-    "Wheel_DisplayName": "ล้อธรรมดาขนาดเล็ก",
-    "WheelSteerSmall_DisplayName": "ล้อหมุนได้ขนาดเล็ก"
   }
 }

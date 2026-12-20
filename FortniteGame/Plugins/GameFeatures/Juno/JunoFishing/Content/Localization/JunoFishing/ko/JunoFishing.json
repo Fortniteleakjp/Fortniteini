@@ -173,16 +173,7 @@
     "BuildingActor": "E를 눌러 편집"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "BaitBucket_T1_DisplayName": "미끼 양동이",
-    "FishProcessor_DisplayName": "물고기 처리 장치",
-    "SpicyFishSandwich_DisplayName": "비행 생선 샌드위치",
-    "FishingRod_T4_DisplayName": "보석 낚싯대",
-    "FishingRod_T3_DisplayName": "금속 낚싯대",
-    "SmokedFryFish_DisplayName": "반사 훈제 생선",
-    "ShieldfishSushi_DisplayName": "반사 초밥",
-    "FishingRod_T2_DisplayName": "돌 낚싯대",
-    "SimpleSushi_DisplayName": "흡혈 초밥",
-    "FishingRod_T1_DisplayName": "나무 낚싯대"
+    "BaitBucket_T1_DisplayName": "미끼 양동이"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "검은색 및 파란색 보호막 물고기 해체",

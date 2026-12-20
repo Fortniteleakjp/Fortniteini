@@ -72,15 +72,5 @@
     "D175A9924B233DE99ECF928D5093C55E": "Sürücü koltuğundan sinyal geldiğinde döner. Saniyede güç merkezinden gelen orta miktarda bir güç tüketir.",
     "9D108FBF47E0E6C320FD73A2BF3331B2": "Sürücü koltuğundan sinyal geldiğinde döner. Saniyede güç merkezinden gelen bir miktar güç tüketir.",
     "D5634AB14129E49555EB3092D966BC2F": "Sürücü koltuğundan sinyal geldiğinde döner. Saniyede güç merkezinden gelen bir miktar güç tüketir."
-  },
-  "PP_CraftingFormulas_WheelPlacer": {
-    "WheelPowerLarge_DisplayName": "Büyük Güçlü Tekerlek",
-    "WheelLarge_DisplayName": "Büyük Basit Tekerlek",
-    "WheelSteerLarge_DisplayName": "Büyük Dönen Tekerlek",
-    "WheelPowerMedium_DisplayName": "Orta Güçlü Tekerlek",
-    "WheelSteerMedium_DisplayName": "Orta Dönen Tekerlek",
-    "WheelPowerSmall_DisplayName": "Küçük Güçlü Tekerlek ",
-    "Wheel_DisplayName": "Küçük Basit Tekerlek",
-    "WheelSteerSmall_DisplayName": "Küçük Dönen Tekerlek"
   }
 }

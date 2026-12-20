@@ -173,16 +173,7 @@
     "BuildingActor": "Tekan E untuk Edit"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "BaitBucket_T1_DisplayName": "Ember Umpan",
-    "FishProcessor_DisplayName": "Pengolah Ikan",
-    "SpicyFishSandwich_DisplayName": "Roti Lapis Ikan Terbang",
-    "FishingRod_T4_DisplayName": "Joran Pancing Permata",
-    "FishingRod_T3_DisplayName": "Joran Pancing Logam",
-    "SmokedFryFish_DisplayName": "Ikan Asap Reflektif",
-    "ShieldfishSushi_DisplayName": "Sushi Reflektif",
-    "FishingRod_T2_DisplayName": "Joran Pancing Batu",
-    "SimpleSushi_DisplayName": "Sushi Vampir",
-    "FishingRod_T1_DisplayName": "Joran Pancing Kayu"
+    "BaitBucket_T1_DisplayName": "Ember Umpan"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "Dekonstruksi Ikan Perisai Hitam dan Biru",

@@ -1,7 +1,42 @@
 {
   "": {
-    "ECBDD3584D91F424C8433C9A5EA569FC": "Emot",
-    "9E30D21F4514802CF98D1CB1B8106EA3": "Tetap bergaya kelas atas.",
-    "D827011E4B79BF938884FE99746AA653": "Luxe 'Fit"
+    "1A65C2CF4A4AFDA3962775BE5A9EA500": "Seafue klasik.",
+    "B54CB962425A8325F65A368055E7E53A": "Tanda kehebatan.",
+    "735A9DB44D5A80DB9477A1BDCB94FE04": "Mengagumkan sejak lahir.",
+    "5D50C90D40D55940FA202F8A51D77CD2": "Hiasan Punggung",
+    "AD9E5FC949358CCAD1AEE484A90EEC09": "Hiasan Punggung",
+    "1A3381499BDDDB105D6F802F9BB1FDFE": "Tertangkap oleh Tfue",
+    "765DEF87439311B6E8D667AB5841FDFD": "Santaiiiiii di pantai.",
+    "B964F8C5432A96A98B496F86CF339229": "Membelah laut ... fue.",
+    "4A44E6BA465083356FF9E98820AF5058": "Mode Gelap",
+    "4C0946D94E23666AB52F679BDB033AF9": "Emot",
+    "74FA3FA1480F5853171E77BC4D06C71C": "Neon Tfue",
+    "4BB3B4934B91F56A02B2828562E87ECC": "Beliung",
+    "6D37BCD44BB42D3EAC4ED1B070FCE48E": "Beliung",
+    "8C41574F40B761453BAACBA7D270DD74": "Beliung",
+    "A447AB204AF16589878BCE8F78D141D0": "Beliung",
+    "665648DC4EE6A25CC52C589CFB76CE34": "Seafue",
+    "517366384BBFA4E767FA3B9883B71271": "Skimboard Seafue",
+    "A2387CD746C648DAAB06088519A0FA01": "Penebas Seafue",
+    "8072E4B3458E4AC97D51D79BCF0B2566": "Tfue",
+    "BE454964482078DE3CFC628BFD2D52E2": "Tfue",
+    "A883600E43EF07E995D711857C6DA2DA": "Bundel Tfue",
+    "6AD606564DCAAA636C83B3AC9D418FF0": "Beliung Bidik",
+    "8B81B8B04F9B994985AEEA803C3978E1": "Jendela Kemenangan",
+    "F49BC3DFDC7602A96474F72C9BB1FDFE": "Winkfue",
+    "826499C440CA7690FAB20CBCC3E6CDA6": "Kau berada dalam tanda bidik sekarang.",
+    "BEB0DFA842B5407DB8B0C2A37481654C": "Pekerjaanmu di sini sudah selesai.",
+    "2E9BC36344C0E45EF3FB7EB3D784B9C9": "nonaktif",
+    "9C3C1A5F404A34EFD7FCE8B541176DE8": "aktif",
+    "1F569742491BC86553FBF096E6D05ECD": "reaktivitas",
+    "874F6E62462D747F1CD67E80C9321178": "gaya"
+  },
+  "/BRCosmetics/Athena/Items/Cosmetics/Dances/Emoji/Emoticon_BreachCastle": {
+    "item_short_description": "Emotikon",
+    "item_description": "Ekspresikan dirimu di medan pertarungan."
+  },
+  "/BRCosmetics/Athena/Items/Cosmetics/Sprays/Spray_BreachCastle": {
+    "item_description": "Tinggalkan jejakmu.",
+    "item_short_description": "Cat Semprot"
   }
 }

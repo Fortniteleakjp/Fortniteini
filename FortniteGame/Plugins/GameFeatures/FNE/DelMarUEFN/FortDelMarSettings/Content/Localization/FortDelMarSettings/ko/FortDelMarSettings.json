@@ -135,7 +135,7 @@
     "F89541B6438960B823E282AC3680BF67": "차량 - 로켓 레이싱"
   },
   "FortDelMarSetting": {
-    "DelMarAerialPitchActivation_Description": "컨트롤러를 사용하지 않을 때 공중에서 차량을 기울이려면 차량 기울이기 위/아래 버튼과 함께 다른 버튼도 눌러야 합니다(컨트롤러 매핑 탭에서 공중 회전 활성화 참조). \n해당 설정이 꺼져 있으면 '차량을 위로 기울이기' 또는 '차량을 아래로 기울이기'를 누르는 즉시 공중에서 차량이 기울어지게 됩니다.",
+    "DelMarAerialPitchActivation_Description": "컨트롤러를 사용하지 않을 때 공중에서 차량을 기울이려면 차량 기울이기 위/아래 버튼과 함께 다른 버튼도 눌러야 합니다(키보드 바인딩 탭에서 공중 회전 활성화 참조). \n해당 설정이 꺼져 있으면 '차량을 위로 기울이기' 또는 '차량을 아래로 기울이기'를 누르는 즉시 공중에서 차량이 기울어지게 됩니다.",
     "DelMarCameraDeadzone_Name": "카메라 회전 데드존",
     "DelMarTouchControlsDpad": "D-패드",
     "CeilingReleaseInput": "기본",

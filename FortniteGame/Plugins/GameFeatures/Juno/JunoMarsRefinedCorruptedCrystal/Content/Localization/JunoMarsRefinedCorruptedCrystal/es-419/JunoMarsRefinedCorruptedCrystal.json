@@ -18,10 +18,6 @@
     "856B4B334902DB15EEAD08B0643739F6": "Vas a necesitar un <EmphA>cristal corrupto</> y un <EmphA>cortador de gemas</>.",
     "697CCDBD4BC50B13AE3E1989E2FD4D7B": "recurso de fabricación"
   },
-  "Juno_GameplayItemCraftingFormulas_CutCorruptedCrystalMaterial": {
-    "CutCorruptedCrystal_DisplayName": "Cristal corrupto tallado",
-    "EssenceOfSpireWrathIV_DisplayName": "Cólera de ente pétreo IV"
-  },
   "Juno_GameplayItemToTagMapping": {
     "E785F1724CBBC79ED068FD8877E1DFE9": "Cristal corrupto tallado"
   },

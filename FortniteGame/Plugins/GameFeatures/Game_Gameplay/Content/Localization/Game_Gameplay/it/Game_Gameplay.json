@@ -2,6 +2,7 @@
   "": {
     "845A78A643587F7A9AC0B59F5AEC2624": "Oggetto utilità guarigione GuarigioneAdE ",
     "26FD88AF4CC3BF437A65D796448C3883": "Curabbomba",
+    "C535ED05413A5ED59E461EBAA9F51173": "Crea una grande bolla che blocca proiettili ed esplosivi. Entra in fase di recupero.",
     "8D2304CF4AD1D93248DD86869B4FBE18": "TECNOLOGIA",
     "DB4440924C3BD8E9504853A2089520D4": "Combatti in solitaria fino a diventare l'ultimo superstite.",
     "8FA40D624FC66AC9DDD4AE93871ED07C": "Scaglia una granata che respinge tutti i giocatori nei paraggi quando esplode.",
@@ -18,6 +19,7 @@
     "DCBA424E4099FEF4CFBEC88DC325BB7F": "Posiziona l'Infinity Blade che i giocatori devono prendere.",
     "C094088F46C6E29A2686569186413825": "Impulso tascabile ",
     "E48E0BE345720D5683733DB46E05A6B8": "Fenditura tascabile",
+    "2932B11B4F5A4A197142549563CC5C1D": "Bolla scudo tascabile",
     "DAE7BE734EAA6965A4EE5FA211D748FE": "Scanner ricognitore",
     "BD5E1BD6429608F0AC0108A45DB28421": "Una fenditura portatile! Fai attenzione quando la apri. Il contenuto potrebbe essere un po' instabile.",
     "258A9A924491E8CCFF464BAC8E1B8931": "OMBRE",
@@ -26,6 +28,7 @@
     "08D44386484D44A093B43692F5BB5984": "Genera una torretta montata che i giocatori possono usare.",
     "F89C9FAA42BB6262D5951384129B5018": "Spada nella roccia",
     "D2244996472AA0E3197D9DA408C22495": "Tira per schizzare tutti i giocatori vicini. Applica immediatamente salute e scudi nell'area colpita.",
+    "F751EC86428B9FFD72F79DBAB4B756A2": "Oggetto utilità AdE bolla scudo argento",
     "AE6385654E4A44F518460CB5608A772C": "UtilityItem Rift"
   }
 }

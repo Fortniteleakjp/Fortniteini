@@ -135,7 +135,7 @@
     "F89541B6438960B823E282AC3680BF67": "Kendaraan - Rocket Racing"
   },
   "FortDelMarSetting": {
-    "DelMarAerialPitchActivation_Description": "Tombol harus ditekan bersamaan dengan tombol pitch kendaraan ke atas/bawah untuk memutar kendaraan di udara ketika tidak menggunakan controller (lihat Aktivasi Pitch Udara di tab Kontrol Keyboard). \nSaat pengaturan ini dinonaktifkan, kendaraan akan langsung berputar di udara setelah menekan Pitch Kendaraan ke Atas atau Pitch Kendaraan ke Bawah.",
+    "DelMarAerialPitchActivation_Description": "Tombol harus ditekan bersamaan dengan tombol pitch kendaraan ke atas/bawah untuk memutar kendaraan di udara ketika tidak menggunakan controller (lihat Aktivasi Pitch Udara di tab Penautan Keyboard). \nSaat pengaturan ini dinonaktifkan, kendaraan akan langsung berputar di udara setelah menekan Pitch Kendaraan ke Atas atau Pitch Kendaraan ke Bawah.",
     "DelMarCameraDeadzone_Name": "Zonamati Putaran Kamera",
     "DelMarTouchControlsDpad": "D-Pad",
     "CeilingReleaseInput": "Default",

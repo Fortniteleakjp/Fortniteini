@@ -24,24 +24,6 @@
     "C47866DF4D1617BCB9170DA533B73B3D": "[PH] Steal life on kill!",
     "71A315D041D4D11C9C91CCB789CC2249": "[PH] Survive Lethal Damage!"
   },
-  "Juno_GameplayItemCraftingFormulas_Hijinks": {
-    "BaitBucket_T2_DisplayName": "دلو الطُعم",
-    "BaitBucket_T3_DisplayName": "دلو الطُعم",
-    "BaitBucket_T4_DisplayName": "دلو الطُعم",
-    "CauldronWorkBench_DisplayName": "مرجل",
-    "IceCream_Snowberry_Potion_DisplayName": "آيس كريم التوت المثلج",
-    "DeftCheese_DisplayName": "جبن فاخر",
-    "SlapPotion_DisplayName": "جرعة مسرّعة",
-    "FoodProcessorT2_DisplayName": "عصّارة",
-    "LargeHealthPotion_DisplayName": "جرعة صحة ضخمة",
-    "KlomHomePotion_DisplayName": "جرعة منزل كلوم",
-    "SnowberryPotion_DisplayName": "جرعة متقنة",
-    "SlurpPotion_DisplayName": "جرعة شراب",
-    "SmallHealthPotion_DisplayName": "جرعة صحة صغيرة",
-    "IceCream_Spicy_Potion_DisplayName": "أيس كريم حار",
-    "StormPotion_DisplayName": "جرعة ثمرة عاصفة",
-    "TropicalPotion_DisplayName": "جرعة معززة"
-  },
   "Juno_GameplayItemToTagMapping": {
     "FF57B7FC4313F112B1386F8664A02965": "آلة تصنيع تُستخدم لتحضير جرعات قوية تمنحك تعزيزات وفوائد مؤقتة."
   },

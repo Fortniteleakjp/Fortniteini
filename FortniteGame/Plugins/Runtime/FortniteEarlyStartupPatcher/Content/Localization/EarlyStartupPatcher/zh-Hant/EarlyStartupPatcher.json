@@ -115,6 +115,7 @@
     "EarlyStartupPatcher.InstallingFiles": "正在安裝",
     "EarlyStartupPatcher.Initializing": "初始化中",
     "FortniteEarlyStartupPatcher.AppMustBeInForeground": "請勿關閉 Fortnite，以便完成安裝。",
+    "FortniteEarlyStartupPatcher.AppMustBeInForeground_Evo": "請勿關閉應用程式，以便完成安裝。",
     "EarlyStartupPatcher.NotificationsPermissionModal_DeclineButton_iOS": "稍後再說",
     "EarlyStartupPatcher.BackgroundAppRefreshSettingsModal_DeclineButton": "不用了，謝了。",
     "EarlyStartupPatcher.NotificationsPermissionModal_DeclineButton": "現在不要",

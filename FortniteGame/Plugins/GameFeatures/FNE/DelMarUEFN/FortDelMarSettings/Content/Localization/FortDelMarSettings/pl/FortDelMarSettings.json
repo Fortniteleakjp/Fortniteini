@@ -135,7 +135,7 @@
     "F89541B6438960B823E282AC3680BF67": "Pojazdy – Rocket Racing"
   },
   "FortDelMarSetting": {
-    "DelMarAerialPitchActivation_Description": "Pochylenie pojazdu w locie wymaga naciśnięcia przycisku oprócz przycisków pochylenia w górę/dół, gdy gracz nie używa kontrolera (patrz Aktywacja pochylenia w locie w zakładce przypisań kontrolera). \nGdy to ustawienie jest wyłączone, pojazd będzie pochylał się w locie natychmiast po naciśnięciu przycisku pochylenia pojazdu w górę lub w dół.",
+    "DelMarAerialPitchActivation_Description": "Pochylenie pojazdu w locie wymaga naciśnięcia przycisku oprócz przycisków pochylenia w górę/dół, gdy gracz nie używa kontrolera (patrz Aktywacja pochylenia w locie w zakładce przypisań klawiatury).\nGdy to ustawienie jest wyłączone, pojazd będzie pochylał się w locie natychmiast po naciśnięciu przycisku pochylenia pojazdu w górę lub w dół.",
     "DelMarCameraDeadzone_Name": "Martwa strefa obrotu kamery",
     "DelMarTouchControlsDpad": "Pad Kierunkowy",
     "CeilingReleaseInput": "Domyślna",

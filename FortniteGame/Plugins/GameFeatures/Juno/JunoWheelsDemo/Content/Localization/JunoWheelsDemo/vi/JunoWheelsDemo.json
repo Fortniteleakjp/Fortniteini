@@ -72,15 +72,5 @@
     "D175A9924B233DE99ECF928D5093C55E": "Xoay khi nhận được một tín hiệu từ Ghế Lái. Tiêu thụ một lượng Điện Năng vừa phải mỗi giây từ một Trung Tâm Điện Năng.",
     "9D108FBF47E0E6C320FD73A2BF3331B2": "Xoay khi nhận được một tín hiệu từ Ghế Lái. Tiêu thụ một chút điện năng mỗi giây từ một Trung Tâm Điện Năng.",
     "D5634AB14129E49555EB3092D966BC2F": "Xoay khi nhận được một tín hiệu từ Ghế Lái. Tiêu thụ một chút điện năng mỗi giây từ một Trung Tâm Điện Năng."
-  },
-  "PP_CraftingFormulas_WheelPlacer": {
-    "WheelPowerLarge_DisplayName": "Bánh Xe Trợ Lực Lớn",
-    "WheelLarge_DisplayName": "Bánh Xe Đơn Giản Lớn",
-    "WheelSteerLarge_DisplayName": "Bánh Xe Chuyển Hướng (Cỡ Lớn)",
-    "WheelPowerMedium_DisplayName": "Bánh Xe Trợ Lực Vừa",
-    "WheelSteerMedium_DisplayName": "Bánh Xe Chuyển Hướng (Cỡ Vừa)",
-    "WheelPowerSmall_DisplayName": "Bánh Xe Trợ Lực Nhỏ ",
-    "Wheel_DisplayName": "Bánh Xe Đơn Giản Nhỏ",
-    "WheelSteerSmall_DisplayName": "Bánh Xe Chuyển Hướng (Cỡ Nhỏ)"
   }
 }

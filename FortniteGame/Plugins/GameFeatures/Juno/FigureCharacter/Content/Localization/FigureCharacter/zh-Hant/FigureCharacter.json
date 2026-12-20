@@ -15,5 +15,17 @@
     "AC0CB042488B2EC9F03B579A7890745D": "X",
     "4DA8CAD94CDE042DD8FE68B1DEC6D3A3": "Y",
     "33D15A6D437318D23BAA8498E8B2BA1E": "Z"
+  },
+  "UObjectToolTips": {
+    "Transform:Scale3D": "3D 縮放比例（一律套用於局部空間），以向量表示。",
+    "RigUnit_HierarchyAddControlTransform_Settings:bUsePreferredRotationOrder": "允許覆蓋偏好旋轉順序",
+    "Rotator:Pitch": "繞 Y 軸旋轉的俯仰角（度）",
+    "Rotator:Roll": "繞 X 軸旋轉的滾轉角（度）",
+    "Transform:Rotation": "此變換的旋轉量，以四元數表示。",
+    "EulerTransform:Rotation": "此變換的旋轉量",
+    "EulerTransform:Scale": "此變換的縮放比例",
+    "EulerTransform:Location": "此變換的平移量",
+    "Transform:Translation": "此變換的平移量，以向量表示。",
+    "Rotator:Yaw": "繞 Z 軸旋轉的偏航角（度）"
   }
 }

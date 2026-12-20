@@ -1,6 +1,7 @@
 {
   "": {
     "1BB5573D41B442D36C46FFAC292AF786": "<img id=\"Move\"/> Move, <img id=\"Delete\"/>Delete or <img id=\"Save\"/> Save the piece(s)",
+    "455967E7404980E4720FC18CBF6520F7": "Aim at a piece and press <keybind>MultiSelect</> to select it",
     "6D28B18A4BCD46B520CCF4B2CE98E1C6": "Cancel",
     "C05E3DEC468DD00D87D286B153F816D4": "Cancel",
     "754DE06B4489E338AF8ADDAD2A23D040": "Delete",
@@ -9,6 +10,7 @@
     "3C8A49304139E712E1EAC2B32B1F15F9": "EDIT MODE",
     "95CEB5B04F2AC886B2CD00AAB26C3D55": "EditMode",
     "6C04DF4D49D4D197DE4E5C82BFB82AB6": "Hold <img id=\"SelectBuild\"/> to select all connected pieces",
+    "BF64CDD64EAC5742B469BDA2EB4F6F32": "Hold <keybind>SelectAll</> to select all connected pieces ",
     "05563E80401908D7AFB2EEA6C117E987": "Move",
     "FD661D894EC1111051E73EB89E4735F8": "Move",
     "1FCE96764F416DB9CF96BE85B6A8AC66": "Place",

@@ -24,24 +24,6 @@
     "C47866DF4D1617BCB9170DA533B73B3D": "[PH] Steal life on kill!",
     "71A315D041D4D11C9C91CCB789CC2249": "[PH] Survive Lethal Damage!"
   },
-  "Juno_GameplayItemCraftingFormulas_Hijinks": {
-    "BaitBucket_T2_DisplayName": "エサ入りバケツ",
-    "BaitBucket_T3_DisplayName": "エサ入りバケツ",
-    "BaitBucket_T4_DisplayName": "エサ入りバケツ",
-    "CauldronWorkBench_DisplayName": "大釜",
-    "IceCream_Snowberry_Potion_DisplayName": "クールベリーアイスクリーム",
-    "DeftCheese_DisplayName": "巧みのチーズ",
-    "SlapPotion_DisplayName": "俊足のポーション",
-    "FoodProcessorT2_DisplayName": "ジューサー",
-    "LargeHealthPotion_DisplayName": "体力ポーション(大)",
-    "KlomHomePotion_DisplayName": "クロムホームポーション",
-    "SnowberryPotion_DisplayName": "熟練のポーション",
-    "SlurpPotion_DisplayName": "スラープポーション",
-    "SmallHealthPotion_DisplayName": "体力ポーション(小)",
-    "IceCream_Spicy_Potion_DisplayName": "スパイシーアイスクリーム",
-    "StormPotion_DisplayName": "ストームフルーツポーション",
-    "TropicalPotion_DisplayName": "頑丈のポーション"
-  },
   "Juno_GameplayItemToTagMapping": {
     "FF57B7FC4313F112B1386F8664A02965": "短時間の体力/能力アップや特典効果を得ることのできる、強力なポーションを醸造するためのクラフトステーション。"
   },

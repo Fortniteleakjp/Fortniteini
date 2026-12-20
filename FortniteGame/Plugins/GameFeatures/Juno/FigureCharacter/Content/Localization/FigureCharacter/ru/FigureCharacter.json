@@ -15,5 +15,17 @@
     "AC0CB042488B2EC9F03B579A7890745D": "X",
     "4DA8CAD94CDE042DD8FE68B1DEC6D3A3": "Y",
     "33D15A6D437318D23BAA8498E8B2BA1E": "Z"
+  },
+  "UObjectToolTips": {
+    "Transform:Scale3D": "Трёхмерный масштаб в виде вектора (всегда применяется в локальном пространстве).",
+    "RigUnit_HierarchyAddControlTransform_Settings:bUsePreferredRotationOrder": "Включает переопределение предпочтительного порядка вращения",
+    "Rotator:Pitch": "Наклон (в градусах) вокруг оси Y",
+    "Rotator:Roll": "Крен (в градусах) вокруг оси X",
+    "Transform:Rotation": "Поворот этого преобразования в виде кватерниона.",
+    "EulerTransform:Rotation": "Поворот этого преобразования",
+    "EulerTransform:Scale": "Масштаб этого преобразования",
+    "EulerTransform:Location": "Смещение этого преобразования",
+    "Transform:Translation": "Смещение этого преобразования в виде вектора.",
+    "Rotator:Yaw": "Рыскание (в градусах) вокруг оси Z"
   }
 }

@@ -15,5 +15,17 @@
     "AC0CB042488B2EC9F03B579A7890745D": "X",
     "4DA8CAD94CDE042DD8FE68B1DEC6D3A3": "Y",
     "33D15A6D437318D23BAA8498E8B2BA1E": "Z"
+  },
+  "UObjectToolTips": {
+    "Transform:Scale3D": "ローカル空間で常に適用される3Dスケールをベクトルで表したもの。",
+    "RigUnit_HierarchyAddControlTransform_Settings:bUsePreferredRotationOrder": "優先回転順序の上書きを有効にします",
+    "Rotator:Pitch": "Y軸周りのピッチ(度)",
+    "Rotator:Roll": "X軸周りのロール(度)",
+    "Transform:Rotation": "このトランスフォームの回転値を四元数で表したもの。",
+    "EulerTransform:Rotation": "このトランスフォームの回転",
+    "EulerTransform:Scale": "このトランスフォームのスケール",
+    "EulerTransform:Location": "このトランスフォームの移動量",
+    "Transform:Translation": "このトランスフォームの移動量をベクトルで表したもの。",
+    "Rotator:Yaw": "Z軸周りのヨー(度)"
   }
 }

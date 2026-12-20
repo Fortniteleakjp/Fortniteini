@@ -173,16 +173,7 @@
     "BuildingActor": "Нажмите E, чтобы редактировать"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "BaitBucket_T1_DisplayName": "Ведро с наживкой",
-    "FishProcessor_DisplayName": "Рыбный комбайн",
-    "SpicyFishSandwich_DisplayName": "Сэндвич из летучей рыбы",
-    "FishingRod_T4_DisplayName": "Самоцветная удочка",
-    "FishingRod_T3_DisplayName": "Металлическая удочка",
-    "SmokedFryFish_DisplayName": "Отражающая копчёная рыба",
-    "ShieldfishSushi_DisplayName": "Отражающее суши",
-    "FishingRod_T2_DisplayName": "Каменная удочка",
-    "SimpleSushi_DisplayName": "Вампирское суши",
-    "FishingRod_T1_DisplayName": "Деревянная удочка"
+    "BaitBucket_T1_DisplayName": "Ведро с наживкой"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "Разделанная чёрно-синяя рыба-щит",

@@ -173,16 +173,7 @@
     "BuildingActor": "Appuyer sur E pour modifier"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "BaitBucket_T1_DisplayName": "Seau à appâts",
-    "FishProcessor_DisplayName": "Préparateur de nourriture",
-    "SpicyFishSandwich_DisplayName": "Sandwich de la mer aérien",
-    "FishingRod_T4_DisplayName": "Canne à pêche en gemme",
-    "FishingRod_T3_DisplayName": "Canne à pêche en métal",
-    "SmokedFryFish_DisplayName": "Poisson fumé de renvoi",
-    "ShieldfishSushi_DisplayName": "Sushi de renvoi",
-    "FishingRod_T2_DisplayName": "Canne à pêche en pierre",
-    "SimpleSushi_DisplayName": "Sushi vampirique",
-    "FishingRod_T1_DisplayName": "Canne à pêche en bois"
+    "BaitBucket_T1_DisplayName": "Seau à appâts"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "Morceau de poisson-bouclier bleu-noir",

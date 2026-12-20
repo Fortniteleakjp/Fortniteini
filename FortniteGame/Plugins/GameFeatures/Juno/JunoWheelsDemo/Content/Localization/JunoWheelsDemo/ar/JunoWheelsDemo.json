@@ -72,15 +72,5 @@
     "D175A9924B233DE99ECF928D5093C55E": "تدور عند استقبال إشارة من مقعد القيادة. تستهلك قدرًا متوسطًا من الطاقة في الثانية من مركز طاقة.",
     "9D108FBF47E0E6C320FD73A2BF3331B2": "تدور عند استقبال إشارة من مقعد القيادة. تستهلك بعض الطاقة في الثانية من مركز طاقة.",
     "D5634AB14129E49555EB3092D966BC2F": "تدور عند استقبال إشارة من مقعد القيادة. تستهلك بعض الطاقة في الثانية من مركز طاقة."
-  },
-  "PP_CraftingFormulas_WheelPlacer": {
-    "WheelPowerLarge_DisplayName": "عجلة مدعومة بالطاقة كبيرة",
-    "WheelLarge_DisplayName": "عجلة بسيطة كبيرة",
-    "WheelSteerLarge_DisplayName": "عجلة قابلة للدوران كبيرة",
-    "WheelPowerMedium_DisplayName": "عجلة مدعومة بالطاقة متوسطة",
-    "WheelSteerMedium_DisplayName": "عجلة قابلة للدوران متوسطة",
-    "WheelPowerSmall_DisplayName": "عجلة مدعومة بالطاقة صغيرة ",
-    "Wheel_DisplayName": "عجلة بسيطة صغيرة",
-    "WheelSteerSmall_DisplayName": "عجلة قابلة للدوران صغيرة"
   }
 }

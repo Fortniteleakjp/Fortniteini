@@ -173,16 +173,7 @@
     "BuildingActor": "กด E เพื่อแก้ไข"
   },
   "Juno_CraftingFormulas_Fishing": {
-    "BaitBucket_T1_DisplayName": "ถังใส่เหยื่อ",
-    "FishProcessor_DisplayName": "เครื่องแปรรูปปลา",
-    "SpicyFishSandwich_DisplayName": "แซนด์วิชปลาบิน",
-    "FishingRod_T4_DisplayName": "คันเบ็ดตกปลาอัญมณี",
-    "FishingRod_T3_DisplayName": "คันเบ็ดตกปลาโลหะ",
-    "SmokedFryFish_DisplayName": "ปลารมควันสะท้อนกลับ",
-    "ShieldfishSushi_DisplayName": "ซูชิสะท้อนกลับ",
-    "FishingRod_T2_DisplayName": "คันเบ็ดตกปลาหิน",
-    "SimpleSushi_DisplayName": "ซูชิดูดเลือด",
-    "FishingRod_T1_DisplayName": "คันเบ็ดตกปลาไม้"
+    "BaitBucket_T1_DisplayName": "ถังใส่เหยื่อ"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "ปลาโล่สีดำและน้ำเงินแยกชิ้นส่วน",

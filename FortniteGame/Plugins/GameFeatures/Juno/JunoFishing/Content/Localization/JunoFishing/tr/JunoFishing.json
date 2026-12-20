@@ -173,16 +173,7 @@
     "BuildingActor": "Düzenlemek için E tuşuna bas."
   },
   "Juno_CraftingFormulas_Fishing": {
-    "BaitBucket_T1_DisplayName": "Yem Kovası",
-    "FishProcessor_DisplayName": "Balık İşleyicisi",
-    "SpicyFishSandwich_DisplayName": "Uçan Balık Sandviç",
-    "FishingRod_T4_DisplayName": "Mücevher Balık Oltası",
-    "FishingRod_T3_DisplayName": "Metal Balık Oltası",
-    "SmokedFryFish_DisplayName": "Yansıtıcı Tütsülenmiş Balık",
-    "ShieldfishSushi_DisplayName": "Yansıtıcı Suşi",
-    "FishingRod_T2_DisplayName": "Taş Balık Oltası",
-    "SimpleSushi_DisplayName": "Kanlı Suşi",
-    "FishingRod_T1_DisplayName": "Odun Balık Oltası"
+    "BaitBucket_T1_DisplayName": "Yem Kovası"
   },
   "Juno_CraftingFormulas_ManyOutput_Fishing": {
     "17B56FD545FBAB0AECE97EBFC4D4F821": "Siyah-Mavi Kalkan Balığı Yapısökümü",

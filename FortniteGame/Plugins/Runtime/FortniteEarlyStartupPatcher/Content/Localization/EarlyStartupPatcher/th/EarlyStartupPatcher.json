@@ -115,6 +115,7 @@
     "EarlyStartupPatcher.InstallingFiles": "กำลังติดตั้ง",
     "EarlyStartupPatcher.Initializing": "กำลังเริ่ม",
     "FortniteEarlyStartupPatcher.AppMustBeInForeground": "เปิด Fortnite เอาไว้เพื่อให้การติดตั้งเสร็จสิ้น",
+    "FortniteEarlyStartupPatcher.AppMustBeInForeground_Evo": "เปิดแอปไว้เพื่อให้การติดตั้งเสร็จสิ้น",
     "EarlyStartupPatcher.NotificationsPermissionModal_DeclineButton_iOS": "ไว้ภายหลัง",
     "EarlyStartupPatcher.BackgroundAppRefreshSettingsModal_DeclineButton": "ไม่ล่ะ ขอบคุณ",
     "EarlyStartupPatcher.NotificationsPermissionModal_DeclineButton": "ไม่ใช่ตอนนี้",

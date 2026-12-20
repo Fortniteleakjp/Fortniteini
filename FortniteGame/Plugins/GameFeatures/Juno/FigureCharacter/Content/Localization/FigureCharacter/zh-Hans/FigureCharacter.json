@@ -15,5 +15,17 @@
     "AC0CB042488B2EC9F03B579A7890745D": "X",
     "4DA8CAD94CDE042DD8FE68B1DEC6D3A3": "Y",
     "33D15A6D437318D23BAA8498E8B2BA1E": "Z"
+  },
+  "UObjectToolTips": {
+    "Transform:Scale3D": "三维缩放（始终应用于本地空间），为一个矢量。",
+    "RigUnit_HierarchyAddControlTransform_Settings:bUsePreferredRotationOrder": "启用覆盖首选旋转顺序",
+    "Rotator:Pitch": "绕Y轴俯仰（度）",
+    "Rotator:Roll": "绕X轴旋转（度）",
+    "Transform:Rotation": "此项转化的旋转，以四元数表示。",
+    "EulerTransform:Rotation": "此变换的旋转",
+    "EulerTransform:Scale": "变换的尺寸",
+    "EulerTransform:Location": "此变换的平移",
+    "Transform:Translation": "此转化的平移，为一个向量。",
+    "Rotator:Yaw": "绕Z轴偏航（度）"
   }
 }

@@ -72,15 +72,5 @@
     "D175A9924B233DE99ECF928D5093C55E": "Obraca się na sygnał z fotela kierowcy. Zużywa na sekundę umiarkowaną ilość energii z rozdzielnicy.",
     "9D108FBF47E0E6C320FD73A2BF3331B2": "Obraca się na sygnał z fotela kierowcy. Zużywa na sekundę nieco większą ilość energii z rozdzielnicy.",
     "D5634AB14129E49555EB3092D966BC2F": "Obraca się na sygnał z fotela kierowcy. Zużywa na sekundę nieco większą ilość energii z rozdzielnicy."
-  },
-  "PP_CraftingFormulas_WheelPlacer": {
-    "WheelPowerLarge_DisplayName": "Duże koło napędowe",
-    "WheelLarge_DisplayName": "Duże proste koło",
-    "WheelSteerLarge_DisplayName": "Duże koło skrętne",
-    "WheelPowerMedium_DisplayName": "Średnie koło napędowe",
-    "WheelSteerMedium_DisplayName": "Średnie koło skrętne",
-    "WheelPowerSmall_DisplayName": "Małe koło napędowe ",
-    "Wheel_DisplayName": "Małe proste koło",
-    "WheelSteerSmall_DisplayName": "Małe koło skrętne"
   }
 }

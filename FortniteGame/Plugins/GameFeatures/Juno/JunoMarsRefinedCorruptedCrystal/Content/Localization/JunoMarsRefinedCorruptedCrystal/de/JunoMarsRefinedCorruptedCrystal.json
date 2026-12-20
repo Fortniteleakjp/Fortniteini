@@ -18,10 +18,6 @@
     "856B4B334902DB15EEAD08B0643739F6": "Du brauchst einen <EmphA>verderbten Kristall</> und einen <EmphA>Edelsteinschneider</>.",
     "697CCDBD4BC50B13AE3E1989E2FD4D7B": "Handwerksressource"
   },
-  "Juno_GameplayItemCraftingFormulas_CutCorruptedCrystalMaterial": {
-    "CutCorruptedCrystal_DisplayName": "Geschliffener verderbter Kristall",
-    "EssenceOfSpireWrathIV_DisplayName": "Spire-Zorn IV"
-  },
   "Juno_GameplayItemToTagMapping": {
     "E785F1724CBBC79ED068FD8877E1DFE9": "Geschliffener verderbter Kristall"
   },

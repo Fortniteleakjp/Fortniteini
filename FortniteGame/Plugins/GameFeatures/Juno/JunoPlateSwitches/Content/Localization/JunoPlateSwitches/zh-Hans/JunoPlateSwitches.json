@@ -19,9 +19,7 @@
     "B007D95344C458E23652D897346A66AE": "小小的压力，大大的惊喜。"
   },
   "PP_CraftingFormulas_KlomboPhysics": {
-    "PressurePlate_DisplayName": "压力触发板",
     "670410B748AA5143FB03E093FD70F86E": "压力触发板GC",
-    "TriggerPlate_DisplayName": "按钮触发板",
     "2E94DCD446F72B8C5355FC8FBEEC74E9": "按钮触发板GC"
   }
 }

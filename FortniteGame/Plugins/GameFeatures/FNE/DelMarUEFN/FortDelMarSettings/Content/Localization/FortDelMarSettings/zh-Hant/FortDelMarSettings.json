@@ -135,7 +135,7 @@
     "F89541B6438960B823E282AC3680BF67": "載具 - Rocket Racing"
   },
   "FortDelMarSetting": {
-    "DelMarAerialPitchActivation_Description": "未使用控制器時，除了按下上仰載具/下俯載具按鈕外，還必須再按一個按鈕才能在空中調整載具俯仰（請參考控制器按鈕配置標籤中的發動空中俯仰）。\n關閉此設定後，按下上仰載具/下俯載具按鈕時，載具將立即在空中俯仰。",
+    "DelMarAerialPitchActivation_Description": "未使用控制器時，除了按下上仰載具/下俯載具按鍵外，還必須再按一個按鍵才能在空中調整載具俯仰（請參考鍵盤綁定按鍵標籤中的發動空中俯仰）。關閉此設定後，按下上仰載具/下俯載具按鍵時，載具將立即在空中俯仰。",
     "DelMarCameraDeadzone_Name": "鏡頭晃動無反應區",
     "DelMarTouchControlsDpad": "方向鍵",
     "CeilingReleaseInput": "預設",

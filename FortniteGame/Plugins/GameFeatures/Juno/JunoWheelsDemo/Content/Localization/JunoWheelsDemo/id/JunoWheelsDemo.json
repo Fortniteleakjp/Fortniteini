@@ -72,15 +72,5 @@
     "D175A9924B233DE99ECF928D5093C55E": "Berputar saat diberikan sinyal dari Kursi Pengemudi. Memakai lumayan banyak Daya per detik dari Pusat Daya",
     "9D108FBF47E0E6C320FD73A2BF3331B2": "Berputar saat diberikan sinyal dari Kursi Pengemudi. Memakai agak banyak Daya per detik dari Pusat Daya",
     "D5634AB14129E49555EB3092D966BC2F": "Berputar saat diberikan sinyal dari Kursi Pengemudi. Memakai agak banyak Daya per detik dari Pusat Daya"
-  },
-  "PP_CraftingFormulas_WheelPlacer": {
-    "WheelPowerLarge_DisplayName": "Roda Bertenaga Besar",
-    "WheelLarge_DisplayName": "Roda Sederhana Besar",
-    "WheelSteerLarge_DisplayName": "Roda Putar Besar",
-    "WheelPowerMedium_DisplayName": "Roda Bertenaga Medium",
-    "WheelSteerMedium_DisplayName": "Roda Putar Medium",
-    "WheelPowerSmall_DisplayName": "Roda Bertenaga Kecil ",
-    "Wheel_DisplayName": "Roda Sederhana Kecil",
-    "WheelSteerSmall_DisplayName": "Roda Putar Kecil"
   }
 }

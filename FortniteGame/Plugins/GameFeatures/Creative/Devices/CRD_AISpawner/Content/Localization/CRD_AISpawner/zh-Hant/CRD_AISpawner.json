@@ -49,7 +49,7 @@
     "Device_AISpawner_Base_C.AllowExceedRecommendedSpawnLimit.DisplayName": "允許超過建議生成上限",
     "Device_CharacterSpawner_C.AllowExceedRecommendedSpawnLimit.DisplayName": "允許超過建議生成上限",
     "Device_AISpawner_Base_C.AllowInfiniteSpawn.DisplayName": "允許無限生成",
-    "Device_CharacterSpawner_C.AllowInfiniteSpawn.DisplayName": "允許無限生成",
+    "Device_CharacterSpawner_C.AllowInfiniteSpawn.DisplayName": "允許無盡生成",
     "Device_AISpawner_Base_C.AllowExceedRecommendedSpawnLimit.Description": "允許此生成器突破建議的活躍 NPC 全域上限並生成 NPC。警告：超過建議上限可能會對效能產生負面影響，請謹慎使用。",
     "Device_CharacterSpawner_C.AllowExceedRecommendedSpawnLimit.Description": "允許此生成器突破建議的活躍 NPC 全域上限並生成 NPC。警告：超過建議上限可能會對效能產生負面影響，請謹慎使用。",
     "Device_CharacterSpawner_C.OnSpawnFailedWithRequestID.Description": "當使用 ID 要求的生成被拒絕時進行廣播。受 Verse 中的 npc_spawner_device.SpawnAt 限制。",

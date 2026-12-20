@@ -72,15 +72,5 @@
     "D175A9924B233DE99ECF928D5093C55E": "Gira ao receber um sinal do Banco de Motorista. Consome uma quantidade moderada de Energia, por segundo, de uma Central de Energia.",
     "9D108FBF47E0E6C320FD73A2BF3331B2": "Gira ao receber um sinal do Banco de Motorista. Consome uma certa quantidade de Energia, por segundo, de uma Central de Energia.",
     "D5634AB14129E49555EB3092D966BC2F": "Gira ao receber um sinal do Banco de Motorista. Consome uma certa quantidade de Energia, por segundo, de uma Central de Energia."
-  },
-  "PP_CraftingFormulas_WheelPlacer": {
-    "WheelPowerLarge_DisplayName": "Roda\nEnergizada Grande",
-    "WheelLarge_DisplayName": "Roda Simples Grande",
-    "WheelSteerLarge_DisplayName": "Roda Giratória Grande",
-    "WheelPowerMedium_DisplayName": "Roda\nEnergizada Média",
-    "WheelSteerMedium_DisplayName": "Roda Giratória Média",
-    "WheelPowerSmall_DisplayName": "Roda\nEnergizada Pequena ",
-    "Wheel_DisplayName": "Roda Simples Pequena",
-    "WheelSteerSmall_DisplayName": "Roda Giratória Pequena"
   }
 }

@@ -74,14 +74,6 @@
     "FB3D1F6445D9068847D0168F4CF5372A": "üretim kaynağı",
     "FB8421C04B483234C9764AA109ADEFEE": "üretim kaynağı"
   },
-  "Juno_CraftingFormulas_TabascoMaple": {
-    "NinjaScroll_Earth_T2_DisplayName": "Gelişmiş Toprak Spinjitzu Parşömeni",
-    "Focus_EarthCreation_T6_DisplayName": "Geokinezi Eseri",
-    "Focus_EarthCreation_T7_DisplayName": "Geokinezi Eseri",
-    "NinjaScroll_Earth_T3_DisplayName": "Usta Toprak Spinjitzu Parşömeni",
-    "NinjaScroll_Earth_T1_DisplayName": "Acemi Toprak Spinjitzu Parşömeni",
-    "Focus_DrillSpinjitzu_T7_DisplayName": "Tekto-tünelleme Eseri"
-  },
   "Juno_GameplayItemToTagMapping": {
     "07FDF6094226B993AEFBC58AAA2084E9": "Geokinezi Eseri",
     "990E3C234A684E3C44B478836E718456": "Geokinezi Eseri",

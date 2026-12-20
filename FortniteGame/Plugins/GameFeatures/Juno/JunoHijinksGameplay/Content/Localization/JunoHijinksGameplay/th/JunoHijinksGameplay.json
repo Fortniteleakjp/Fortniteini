@@ -24,24 +24,6 @@
     "C47866DF4D1617BCB9170DA533B73B3D": "[PH] Steal life on kill!",
     "71A315D041D4D11C9C91CCB789CC2249": "[PH] Survive Lethal Damage!"
   },
-  "Juno_GameplayItemCraftingFormulas_Hijinks": {
-    "BaitBucket_T2_DisplayName": "ถังใส่เหยื่อ",
-    "BaitBucket_T3_DisplayName": "ถังใส่เหยื่อ",
-    "BaitBucket_T4_DisplayName": "ถังใส่เหยื่อ",
-    "CauldronWorkBench_DisplayName": "หม้อปรุงยา",
-    "IceCream_Snowberry_Potion_DisplayName": "ไอศกรีมชิลล์เบอร์รี่",
-    "DeftCheese_DisplayName": "ชีสปราดเปรียว",
-    "SlapPotion_DisplayName": "น้ำยาว่องไว",
-    "FoodProcessorT2_DisplayName": "เครื่องคั้นน้ำผลไม้",
-    "LargeHealthPotion_DisplayName": "น้ำยาฟื้นพลังชีวิตจัมโบ้",
-    "KlomHomePotion_DisplayName": "น้ำยากลับบ้าน",
-    "SnowberryPotion_DisplayName": "น้ำยาเปี่ยมทักษะ",
-    "SlurpPotion_DisplayName": "น้ำยาสเลิร์ป",
-    "SmallHealthPotion_DisplayName": "น้ำยาฟื้นพลังชีวิตขวดเล็ก",
-    "IceCream_Spicy_Potion_DisplayName": "ไอศกรีมรสเผ็ด",
-    "StormPotion_DisplayName": "น้ำยาผลไม้พายุ",
-    "TropicalPotion_DisplayName": "น้ำยาทานทน"
-  },
   "Juno_GameplayItemToTagMapping": {
     "FF57B7FC4313F112B1386F8664A02965": "ที่คราฟต์ของปรุงยาทรงประสิทธิภาพเพื่อเสริมพลังและประโยชน์แบบระยะสั้น"
   },

@@ -19,9 +19,7 @@
     "B007D95344C458E23652D897346A66AE": "Cette dalle travaille mieux sous pression !"
   },
   "PP_CraftingFormulas_KlomboPhysics": {
-    "PressurePlate_DisplayName": "Dalle de pression",
     "670410B748AA5143FB03E093FD70F86E": "Dalle de pression CG",
-    "TriggerPlate_DisplayName": "Dalle de déclenchement",
     "2E94DCD446F72B8C5355FC8FBEEC74E9": "Dalle de déclenchement CG"
   }
 }

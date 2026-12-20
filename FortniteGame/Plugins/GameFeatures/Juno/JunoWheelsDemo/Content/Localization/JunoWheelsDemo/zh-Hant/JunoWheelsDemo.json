@@ -72,15 +72,5 @@
     "D175A9924B233DE99ECF928D5093C55E": "收到來自駕駛座的訊號時會旋轉。每秒從電能中心消耗中等量的電能",
     "9D108FBF47E0E6C320FD73A2BF3331B2": "收到來自駕駛座的訊號時會旋轉。每秒從電能中心消耗一些電能",
     "D5634AB14129E49555EB3092D966BC2F": "收到來自駕駛座的訊號時會旋轉。每秒從電能中心消耗一些電能"
-  },
-  "PP_CraftingFormulas_WheelPlacer": {
-    "WheelPowerLarge_DisplayName": "大型電能車輪",
-    "WheelLarge_DisplayName": "大型簡易車輪",
-    "WheelSteerLarge_DisplayName": "大型旋轉車輪",
-    "WheelPowerMedium_DisplayName": "中型電能車輪",
-    "WheelSteerMedium_DisplayName": "中型旋轉車輪",
-    "WheelPowerSmall_DisplayName": "小型電能車輪 ",
-    "Wheel_DisplayName": "小型簡易車輪",
-    "WheelSteerSmall_DisplayName": "小型旋轉車輪"
   }
 }

@@ -75,14 +75,6 @@
     "E36EEDF74A507451CCAE9A889C5CA9AD": "ресурс",
     "F5843FF5404C01051166A7AB2D816090": "ресурс"
   },
-  "Juno_CraftingFormulas_TabascoMint": {
-    "NinjaScroll_Ice_T2_DisplayName": "Продвинутый свиток кружитцу льда",
-    "Focus_IceBeam_T6_DisplayName": "Реликвия криокинеза",
-    "Focus_IceBeam_T7_DisplayName": "Реликвия криокинеза",
-    "Focus_Blizzard_T7_DisplayName": "Реликвия бурана",
-    "NinjaScroll_Ice_T3_DisplayName": "Свиток мастера кружитцу льда",
-    "NinjaScroll_Ice_T1_DisplayName": "Простой свиток кружитцу льда"
-  },
   "Juno_GameplayItemToTagMapping": {
     "29A5560B4AF985F7907259A84F9B421A": "Реликвия криокинеза",
     "92DD5AA84DDB92CF011796B72079D9FC": "Реликвия криокинеза",

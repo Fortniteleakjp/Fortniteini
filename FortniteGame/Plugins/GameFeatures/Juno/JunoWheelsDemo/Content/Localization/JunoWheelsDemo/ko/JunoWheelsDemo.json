@@ -72,15 +72,5 @@
     "D175A9924B233DE99ECF928D5093C55E": "운전석으로부터 신호를 받으면 회전합니다. 전원 공급기에서 초당 적정 수준의 전력을 사용합니다.",
     "9D108FBF47E0E6C320FD73A2BF3331B2": "운전석으로부터 신호를 받으면 회전합니다. 전원 공급기에서 초당 일부 전력을 사용합니다.",
     "D5634AB14129E49555EB3092D966BC2F": "운전석으로부터 신호를 받으면 회전합니다. 전원 공급기에서 초당 일부 전력을 사용합니다."
-  },
-  "PP_CraftingFormulas_WheelPlacer": {
-    "WheelPowerLarge_DisplayName": "대형 전동 바퀴",
-    "WheelLarge_DisplayName": "대형 기본 바퀴",
-    "WheelSteerLarge_DisplayName": "대형 회전식 바퀴",
-    "WheelPowerMedium_DisplayName": "중형 전동 바퀴",
-    "WheelSteerMedium_DisplayName": "중형 회전식 바퀴",
-    "WheelPowerSmall_DisplayName": "소형 전동 바퀴 ",
-    "Wheel_DisplayName": "소형 기본 바퀴",
-    "WheelSteerSmall_DisplayName": "소형 회전식 바퀴"
   }
 }

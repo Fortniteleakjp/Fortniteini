@@ -8,7 +8,7 @@
     "RefreshPreviewISMCsText": "[Juno] {0}プレビューマテリアルを更新"
   },
   "JunoPersistenceErrors": {
-    "TileGridUnresolvedTiles": "このワールドはロードできませんでした。"
+    "TileGridUnresolvedTiles": "このワールドを読み込めませんでした。"
   },
   "JunoProceduralWorld": {
     "AttributeClash": "解決されたアクタパスの特性 '{0}' 、解決された行の名前 '{1}' および/またはリプレゼンテーション '{2}' が他の特性の名前と衝突しています",

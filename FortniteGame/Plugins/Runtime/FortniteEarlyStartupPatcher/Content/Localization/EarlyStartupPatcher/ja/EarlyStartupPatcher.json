@@ -115,6 +115,7 @@
     "EarlyStartupPatcher.InstallingFiles": "インストール中",
     "EarlyStartupPatcher.Initializing": "初期化中",
     "FortniteEarlyStartupPatcher.AppMustBeInForeground": "インストールを完了するには、フォートナイトを開いたままにしてください。",
+    "FortniteEarlyStartupPatcher.AppMustBeInForeground_Evo": "インストールを完了するには、アプリを開いたままにしてください。",
     "EarlyStartupPatcher.NotificationsPermissionModal_DeclineButton_iOS": "あとで",
     "EarlyStartupPatcher.BackgroundAppRefreshSettingsModal_DeclineButton": "遠慮しとく",
     "EarlyStartupPatcher.NotificationsPermissionModal_DeclineButton": "今はしない",

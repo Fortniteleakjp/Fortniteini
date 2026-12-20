@@ -72,15 +72,5 @@
     "D175A9924B233DE99ECF928D5093C55E": "Gira quando riceve un segnale dal sedile del guidatore. Consuma una moderata quantità di potenza al secondo ottenuta da un centro di alimentazione",
     "9D108FBF47E0E6C320FD73A2BF3331B2": "Gira quando riceve un segnale dal sedile del guidatore. Consuma potenza al secondo ottenuta da un centro di alimentazione",
     "D5634AB14129E49555EB3092D966BC2F": "Gira quando riceve un segnale dal sedile del guidatore. Consuma potenza al secondo ottenuta da un centro di alimentazione"
-  },
-  "PP_CraftingFormulas_WheelPlacer": {
-    "WheelPowerLarge_DisplayName": "Ruota alimentata grande",
-    "WheelLarge_DisplayName": "Ruota semplice grande",
-    "WheelSteerLarge_DisplayName": "Ruota girevole grande",
-    "WheelPowerMedium_DisplayName": "Ruota alimentata media",
-    "WheelSteerMedium_DisplayName": "Ruota girevole media",
-    "WheelPowerSmall_DisplayName": "Ruota alimentata piccola ",
-    "Wheel_DisplayName": "Ruota semplice piccola",
-    "WheelSteerSmall_DisplayName": "Ruota girevole piccola"
   }
 }

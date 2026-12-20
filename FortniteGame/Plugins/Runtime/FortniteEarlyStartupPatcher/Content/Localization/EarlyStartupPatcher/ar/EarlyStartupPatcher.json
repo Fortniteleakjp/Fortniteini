@@ -115,6 +115,7 @@
     "EarlyStartupPatcher.InstallingFiles": "جارٍ التثبيت",
     "EarlyStartupPatcher.Initializing": "Initializing",
     "FortniteEarlyStartupPatcher.AppMustBeInForeground": "أبقِ Fortnite مفتوحة لإنهاء التثبيت.",
+    "FortniteEarlyStartupPatcher.AppMustBeInForeground_Evo": "أبقِ التطبيق مفتوحًا لإنهاء التثبيت.",
     "EarlyStartupPatcher.NotificationsPermissionModal_DeclineButton_iOS": "ربما لاحقًا",
     "EarlyStartupPatcher.BackgroundAppRefreshSettingsModal_DeclineButton": "لا شكرًا",
     "EarlyStartupPatcher.NotificationsPermissionModal_DeclineButton": "ليس الآن",
